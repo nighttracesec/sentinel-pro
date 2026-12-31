@@ -64,7 +64,7 @@
     "jsdom": "^29.1.1",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^4.1.7"
+    "vitest": "^5.1.2"
   },
   "description": "Sentinel Pro - local-first security dashboard and scan orchestrator (Sentinel CLI + Audit + Oracle) with optional Cloud connection."
 }
