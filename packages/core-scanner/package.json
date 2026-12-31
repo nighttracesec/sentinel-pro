@@ -1,0 +1,30 @@
+{
+  "name": "@sentinel/core-scanner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/secret_scanner.ts",
+  "exports": {
+    ".": "./src/secret_scanner.ts",
+    "./secret_scanner": "./src/secret_scanner.ts",
+    "./threat_intel": "./src/threat_intel.ts",
+    "./typo_squatting": "./src/typo_squatting.ts",
+    "./vulnerability_db": "./src/vulnerability_db.ts",
+    "./go_inspector": "./src/go_inspector.ts",
+    "./sca_engine": "./src/sca_engine.ts",
+    "./sbom": "./src/sbom.ts",
+    "./python_inspector": "./src/python_inspector.ts",
+    "./rust_inspector": "./src/rust_inspector.ts",
+    "./ast_inspector": "./src/ast_inspector.ts",
+    "./lockfile_filter": "./src/lockfile_filter.ts",
+    "./types": "./src/types.ts"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.1",
+    "tree-sitter-python": "^0.25.0",
+    "tree-sitter-rust": "^0.24.0",
+    "web-tree-sitter": "^0.26.9",
+    "acorn": "^8.14.0",
+    "acorn-walk": "^8.3.4"
+  }
+}

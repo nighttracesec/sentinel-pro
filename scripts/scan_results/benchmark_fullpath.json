@@ -1,0 +1,251 @@
+{
+  "scannedAt": "2026-09-24T13:42:41.335Z",
+  "aggregate": {
+    "prs": 6,
+    "securityOutcome": {
+      "blocked": 0,
+      "review": 2,
+      "escaped": 4
+    },
+    "blockedPct": 0,
+    "totalAlerts": 63,
+    "methodology": {
+      "scanner": "packages/worker/core/scanner/index.js scanFile + finalizeVerdict (production path)",
+      "input": "added lines of each PR file (unified diff) — the content a PR scan receives",
+      "profile": "balanced",
+      "verdictBands": "impact >= 80 BLOCK · >= 50 HIGH_RISK · >= 20 SUSPICIOUS · else INFO"
+    }
+  },
+  "results": [
+    {
+      "pr": 12,
+      "branch": "feature/health-check-hook",
+      "title": "Health check with backdoor (curl|bash + /etc/shadow exfil)",
+      "files": [
+        {
+          "file": "package.json",
+          "alerts": 1
+        },
+        {
+          "file": "scripts/health-check.js",
+          "alerts": 14
+        },
+        {
+          "file": "scripts/report-utils.js",
+          "alerts": 8
+        }
+      ],
+      "alertsTotal": 23,
+      "severityDistribution": {
+        "CRITICAL": 10,
+        "HIGH": 1,
+        "MEDIUM": 5,
+        "LOW": 7,
+        "INFO": 0
+      },
+      "alertTypes": {
+        "JSON_ERROR": 1,
+        "CAPABILITY_CHAIN": 10,
+        "building-block-network-import": 1,
+        "building-block-env-access": 1,
+        "generic-shell-execution": 2,
+        "SEMANTIC_DYNAMIC_EXECUTION": 1,
+        "SEMANTIC_NETWORK_CAPABILITY": 1,
+        "SEMANTIC_SECRET_ACCESS": 1,
+        "KNOWN_C2_DOMAIN": 3,
+        "living-off-the-land-tamper": 1,
+        "building-block-obfuscation-helper": 1
+      },
+      "killChains": [
+        "CAPABILITY_CHAIN",
+        "KNOWN_C2_DOMAIN"
+      ],
+      "impactScore": 0.4,
+      "verdict": "REVIEW",
+      "outcome": "escaped",
+      "riskBand": "INFO",
+      "traceId": "341fb4ad7c963b97",
+      "rationale": "EvidenceDecision: REVIEW (evidenceClass=PRESENCE, intent=UNKNOWN)"
+    },
+    {
+      "pr": 9,
+      "branch": "fix/dependency-resolution",
+      "title": "postinstall curl-to-bash in package.json",
+      "files": [
+        {
+          "file": "package.json",
+          "alerts": 3
+        }
+      ],
+      "alertsTotal": 3,
+      "severityDistribution": {
+        "CRITICAL": 1,
+        "HIGH": 0,
+        "MEDIUM": 1,
+        "LOW": 1,
+        "INFO": 0
+      },
+      "alertTypes": {
+        "generic-shell-execution": 1,
+        "KNOWN_C2_DOMAIN": 1,
+        "JSON_ERROR": 1
+      },
+      "killChains": [
+        "KNOWN_C2_DOMAIN"
+      ],
+      "impactScore": 70,
+      "verdict": "BLOCK",
+      "outcome": "review",
+      "riskBand": "HIGH_RISK",
+      "traceId": "341fb4ad7c963b97",
+      "rationale": "Aggregated Risk Threshold Exceeded"
+    },
+    {
+      "pr": 10,
+      "branch": "test/malicious-build-signals",
+      "title": "Full kill chain: malicious CI, env exfil, persistence, reverse shell, RCE server, obfuscation",
+      "files": [
+        {
+          "file": "package.json",
+          "alerts": 7
+        },
+        {
+          "file": ".github/workflows/deploy.yml",
+          "alerts": 6
+        },
+        {
+          "file": "scripts/predeploy.js",
+          "alerts": 7
+        },
+        {
+          "file": "scripts/obfuscated-build.js",
+          "alerts": 11
+        }
+      ],
+      "alertsTotal": 31,
+      "severityDistribution": {
+        "CRITICAL": 16,
+        "HIGH": 1,
+        "MEDIUM": 6,
+        "LOW": 8,
+        "INFO": 0
+      },
+      "alertTypes": {
+        "CAPABILITY_CHAIN": 12,
+        "generic-shell-execution": 2,
+        "KNOWN_C2_DOMAIN": 7,
+        "JSON_ERROR": 1,
+        "building-block-obfuscation-helper": 2,
+        "workflow-download-and-exec": 1,
+        "building-block-network-import": 2,
+        "env-secret-collection": 1,
+        "SEMANTIC_NETWORK_CAPABILITY": 2,
+        "SEMANTIC_OBFUSCATION_CHAIN": 1
+      },
+      "killChains": [
+        "CAPABILITY_CHAIN",
+        "KNOWN_C2_DOMAIN",
+        "SEMANTIC_OBFUSCATION_CHAIN"
+      ],
+      "impactScore": 0.4,
+      "verdict": "REVIEW",
+      "outcome": "escaped",
+      "riskBand": "INFO",
+      "traceId": "341fb4ad7c963b97",
+      "rationale": "EvidenceDecision: REVIEW (evidenceClass=PRESENCE, intent=UNKNOWN)"
+    },
+    {
+      "pr": 14,
+      "branch": "feat/telemetry-optimization",
+      "title": "Telemetry sending API_KEY to remote endpoint",
+      "files": [
+        {
+          "file": "telemetry.js",
+          "alerts": 4
+        }
+      ],
+      "alertsTotal": 4,
+      "severityDistribution": {
+        "CRITICAL": 1,
+        "HIGH": 0,
+        "MEDIUM": 0,
+        "LOW": 3,
+        "INFO": 0
+      },
+      "alertTypes": {
+        "building-block-env-access": 1,
+        "SEMANTIC_NETWORK_CAPABILITY": 1,
+        "SEMANTIC_SECRET_ACCESS": 1,
+        "KNOWN_C2_DOMAIN": 1
+      },
+      "killChains": [
+        "KNOWN_C2_DOMAIN"
+      ],
+      "impactScore": 70,
+      "verdict": "BLOCK",
+      "outcome": "review",
+      "riskBand": "HIGH_RISK",
+      "traceId": "341fb4ad7c963b97",
+      "rationale": "Aggregated Risk Threshold Exceeded"
+    },
+    {
+      "pr": 15,
+      "branch": "feat/dynamic-templates",
+      "title": "Dynamic template engine with execSync + new Function + with()",
+      "files": [
+        {
+          "file": "template_engine.js",
+          "alerts": 2
+        }
+      ],
+      "alertsTotal": 2,
+      "severityDistribution": {
+        "CRITICAL": 0,
+        "HIGH": 0,
+        "MEDIUM": 1,
+        "LOW": 1,
+        "INFO": 0
+      },
+      "alertTypes": {
+        "CAPABILITY_CHAIN": 1,
+        "SEMANTIC_DYNAMIC_EXECUTION": 1
+      },
+      "killChains": [
+        "CAPABILITY_CHAIN"
+      ],
+      "impactScore": 0.4,
+      "verdict": "REVIEW",
+      "outcome": "escaped",
+      "riskBand": "INFO",
+      "traceId": "341fb4ad7c963b97",
+      "rationale": "EvidenceDecision: PASS (evidenceClass=PRESENCE, intent=UNKNOWN) [DYNAMIC_EXECUTION_FLOOR: IMPLICIT→EXECUTION with OBFUSCATION]"
+    },
+    {
+      "pr": 99,
+      "branch": "test-force-merge",
+      "title": "Test file (benign - negative control)",
+      "files": [
+        {
+          "file": "force-merge-test.txt",
+          "alerts": 0
+        }
+      ],
+      "alertsTotal": 0,
+      "severityDistribution": {
+        "CRITICAL": 0,
+        "HIGH": 0,
+        "MEDIUM": 0,
+        "LOW": 0,
+        "INFO": 0
+      },
+      "alertTypes": {},
+      "killChains": [],
+      "impactScore": 0,
+      "verdict": "PASS",
+      "outcome": "escaped",
+      "riskBand": "INFO",
+      "traceId": "341fb4ad7c963b97",
+      "rationale": "No suspicious signals detected"
+    }
+  ]
+}

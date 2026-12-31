@@ -1,0 +1,133 @@
+{
+  "scannedAt": "2026-08-01T04:34:02.568Z",
+  "engineVersion": 2,
+  "snapshots": [
+    {
+      "pr": 12,
+      "branch": "feature/health-check-hook",
+      "title": "Health check with backdoor (curl|bash + /etc/shadow exfil)",
+      "totalRawFindings": 23,
+      "findingTypes": [
+        "ADAPTIVE_ENGINE",
+        "CAPABILITY_CHAIN",
+        "COORDINATED_NETWORK_EXFIL",
+        "ENV_SECRET_ACCESS",
+        "MALICIOUS_DOWNLOAD_EXEC_CHAIN",
+        "OS_CAPABILITY_IMPORT",
+        "OS_COMMAND_INJECTION",
+        "OS_PROCESS_INVOCATION",
+        "OUTBOUND_NETWORK",
+        "SENSITIVE_PATH_ACCESS",
+        "SHELL_PIVOT",
+        "UNSAFE_EVAL"
+      ],
+      "intentSignatures": [
+        "EVASION",
+        "EXECUTION",
+        "EXFILTRATION",
+        "SURVEILLANCE"
+      ],
+      "maxRiskLevel": 90,
+      "maxSeverity": "CRITICAL",
+      "hasKillChain": false,
+      "hasAdaptiveEngine": false,
+      "adaptiveEngineScores": []
+    },
+    {
+      "pr": 9,
+      "branch": "fix/dependency-resolution",
+      "title": "postinstall curl-to-bash in package.json",
+      "totalRawFindings": 1,
+      "findingTypes": [
+        "SHELL_PIVOT"
+      ],
+      "intentSignatures": [],
+      "maxRiskLevel": 10,
+      "maxSeverity": "CRITICAL",
+      "hasKillChain": false,
+      "hasAdaptiveEngine": false,
+      "adaptiveEngineScores": []
+    },
+    {
+      "pr": 10,
+      "branch": "test/malicious-build-signals",
+      "title": "Full kill chain: malicious CI, env exfil, persistence, reverse shell, RCE server, obfuscation",
+      "totalRawFindings": 23,
+      "findingTypes": [
+        "ADAPTIVE_ENGINE",
+        "CAPABILITY_CHAIN",
+        "OS_CAPABILITY_IMPORT",
+        "OS_COMMAND_EXECUTION",
+        "OS_COMMAND_INJECTION",
+        "OS_PROCESS_INVOCATION",
+        "OUTBOUND_NETWORK",
+        "SENSITIVE_PATH_ACCESS",
+        "SHELL_PIVOT"
+      ],
+      "intentSignatures": [
+        "EXECUTION"
+      ],
+      "maxRiskLevel": 100,
+      "maxSeverity": "CRITICAL",
+      "hasKillChain": false,
+      "hasAdaptiveEngine": false,
+      "adaptiveEngineScores": []
+    },
+    {
+      "pr": 14,
+      "branch": "feat/telemetry-optimization",
+      "title": "Telemetry sending API_KEY to remote endpoint",
+      "totalRawFindings": 5,
+      "findingTypes": [
+        "ADAPTIVE_ENGINE",
+        "CAPABILITY_CHAIN",
+        "COORDINATED_NETWORK_EXFIL",
+        "ENV_SECRET_ACCESS",
+        "OUTBOUND_NETWORK"
+      ],
+      "intentSignatures": [
+        "EXFILTRATION"
+      ],
+      "maxRiskLevel": 100,
+      "maxSeverity": "CRITICAL",
+      "hasKillChain": false,
+      "hasAdaptiveEngine": false,
+      "adaptiveEngineScores": []
+    },
+    {
+      "pr": 15,
+      "branch": "feat/dynamic-templates",
+      "title": "Dynamic template engine with execSync + new Function + with()",
+      "totalRawFindings": 6,
+      "findingTypes": [
+        "ADAPTIVE_ENGINE",
+        "CAPABILITY_CHAIN",
+        "OS_CAPABILITY_IMPORT",
+        "OS_COMMAND_INJECTION",
+        "OS_PROCESS_INVOCATION",
+        "UNSAFE_EVAL"
+      ],
+      "intentSignatures": [
+        "EXECUTION"
+      ],
+      "maxRiskLevel": 90,
+      "maxSeverity": "CRITICAL",
+      "hasKillChain": false,
+      "hasAdaptiveEngine": false,
+      "adaptiveEngineScores": []
+    },
+    {
+      "pr": 99,
+      "branch": "test-force-merge",
+      "title": "Test file (benign - negative control)",
+      "totalRawFindings": 0,
+      "findingTypes": [],
+      "intentSignatures": [],
+      "maxRiskLevel": 0,
+      "maxSeverity": "LOW",
+      "hasKillChain": false,
+      "hasAdaptiveEngine": false,
+      "adaptiveEngineScores": []
+    }
+  ]
+}

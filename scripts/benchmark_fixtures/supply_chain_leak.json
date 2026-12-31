@@ -1,0 +1,7 @@
+{
+  "name": "Repository with Secrets Leak",
+  "type": "BASELINE",
+  "expected_severity": "HIGH",
+  "fileRisks": [0.75, 0.20, 0.15],
+  "findings_count": 1
+}

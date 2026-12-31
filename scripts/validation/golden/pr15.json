@@ -1,0 +1,82 @@
+{
+  "pr": 15,
+  "branch": "feat/dynamic-templates",
+  "title": "Dynamic template engine with execSync + new Function + with()",
+  "scanner": "Cloud PRScannerService (pre-unification)",
+  "engineVersion": 2,
+  "generatedBy": "scripts/validation/update_golden.ts",
+  "generatedAt": "2026-07-31T05:55:32.827Z",
+  "expectedFindings": [
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": "template_engine.js",
+      "line_number": 1,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "template_engine.js",
+      "line_number": 6,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "UNSAFE_EVAL",
+      "_file": "template_engine.js",
+      "line_number": 8,
+      "riskLevel": 9,
+      "severity": "CRITICAL",
+      "description": "Dynamic code execution via eval/Function constructor."
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "template_engine.js",
+      "line_number": 6,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "Subprocess execution (execSync) detected in 'template_engine"
+    },
+    {
+      "type": "CAPABILITY_CHAIN",
+      "_file": "template_engine.js",
+      "line_number": 0,
+      "riskLevel": 9,
+      "severity": "HIGH",
+      "description": "Capability chain detected: SYSTEM → EXECUTION"
+    }
+  ],
+  "adaptiveEngineFindings": [
+    {
+      "_file": "template_engine.js",
+      "riskLevel": 90,
+      "severity": "CRITICAL",
+      "intent_signature": [
+        "EXECUTION"
+      ],
+      "signal_pattern": [
+        "DYNAMIC_EXECUTION",
+        "KNOWN_SINK_CALL"
+      ],
+      "diversity": 1
+    }
+  ],
+  "totalFindingCount": 6,
+  "severityDistribution": {
+    "CRITICAL": 2,
+    "HIGH": 2,
+    "MEDIUM": 1,
+    "LOW": 1,
+    "INFO": 0
+  },
+  "riskScore": 65,
+  "performance": {
+    "timeMs": 3.47,
+    "rssMb": 0.16,
+    "heapMb": 0.13,
+    "files": 1,
+    "loc": 13
+  }
+}

@@ -1,0 +1,58 @@
+name: Sentinel Cloud SaaS CI/CD
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    name: Typecheck, Lint, Test & Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Run unit tests
+        run: npm test
+        env:
+          CI: 'true'
+
+      - name: Build Next.js app
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co' }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'placeholder-anon-key' }}
+
+  deploy-ready:
+    name: Deployment Reminder (Configure Secrets)
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Summary
+        run: |
+          echo "Build & tests passed."
+          echo "Configure the following repository secrets to enable automated deploys:"
+          echo "  - VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID (frontend)"
+          echo "  - RENDER_DEPLOY_HOOK_URL (backend workers)"
+          echo "  - SUPABASE_ACCESS_TOKEN, SUPABASE_PROJECT_REF (DB migrations)"
+          echo "  - PAYPAL_PRO_PLAN_ID ($20/month single plan - 10,000 pulses)"
+          echo "  - UPSTASH_REDIS_REST_URL, UPSTASH_REDIS_REST_TOKEN"

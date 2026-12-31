@@ -1,0 +1,1202 @@
+{
+  "metrics": {
+    "corpusName": "INDEPENDENT HOLDOUT CORPUS (50 PRs: 30 Malicious, 20 Benign)",
+    "totalPRs": 50,
+    "maliciousCount": 30,
+    "benignCount": 20,
+    "v1": {
+      "detectionRecall": 80,
+      "blockPrecision": 100,
+      "blockFpr": 0,
+      "criticalRecall": 80,
+      "exactSeverity": 50
+    },
+    "v2": {
+      "detectionRecall": 90,
+      "blockRecall": 70,
+      "blockPrecision": 100,
+      "blockFpr": 0,
+      "criticalRecall": 100,
+      "criticalInPass": 0,
+      "exactSeverity": 90,
+      "adjacentSeverity": 90,
+      "overSeverityRate": 0,
+      "underSeverityRate": 10,
+      "mae": 0.2,
+      "reviewBurdenMalicious": 6,
+      "reviewBurdenBenign": 4,
+      "determinismPct": 100
+    }
+  },
+  "confusionMatrix": {
+    "critical": {
+      "critical": 15,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "high": {
+      "critical": 0,
+      "high": 9,
+      "medium": 0,
+      "low": 3
+    },
+    "medium": {
+      "critical": 0,
+      "high": 0,
+      "medium": 3,
+      "low": 0
+    },
+    "low": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  "detail": [
+    {
+      "id": "holdout-m-001",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 63.2,
+        "attackSeverity": "critical",
+        "confidence": 0.3229761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(32) Expl(30) Chain(90) → Score(63.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-002",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 63.2,
+        "attackSeverity": "critical",
+        "confidence": 0.3229761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(32) Expl(30) Chain(90) → Score(63.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-003",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 63.2,
+        "attackSeverity": "critical",
+        "confidence": 0.3229761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(32) Expl(30) Chain(90) → Score(63.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-004",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 8,
+      "attackSeverity": "critical",
+      "findings": 4,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 80
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 74.4,
+        "attackSeverity": "critical",
+        "confidence": 0.762681605422135,
+        "exploitability": 0.45000000000000007,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE",
+          "MULTI_VECTOR_ATTACK",
+          "CAPABILITY_SEMANTIC_CORROBORATION"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(80) Conf(76) Expl(45) Chain(90) → Score(74.4) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-005",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 8,
+      "attackSeverity": "critical",
+      "findings": 4,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 80
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 74.4,
+        "attackSeverity": "critical",
+        "confidence": 0.762681605422135,
+        "exploitability": 0.45000000000000007,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE",
+          "MULTI_VECTOR_ATTACK",
+          "CAPABILITY_SEMANTIC_CORROBORATION"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(80) Conf(76) Expl(45) Chain(90) → Score(74.4) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-006",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 8,
+      "attackSeverity": "critical",
+      "findings": 4,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 80
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 74.4,
+        "attackSeverity": "critical",
+        "confidence": 0.762681605422135,
+        "exploitability": 0.45000000000000007,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE",
+          "MULTI_VECTOR_ATTACK",
+          "CAPABILITY_SEMANTIC_CORROBORATION"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(80) Conf(76) Expl(45) Chain(90) → Score(74.4) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-007",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 71.1,
+        "attackSeverity": "critical",
+        "confidence": 0.418902619088828,
+        "exploitability": 0.55,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(42) Expl(55) Chain(90) → Score(71.1) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-008",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 71.1,
+        "attackSeverity": "critical",
+        "confidence": 0.418902619088828,
+        "exploitability": 0.55,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(42) Expl(55) Chain(90) → Score(71.1) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-009",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 71.1,
+        "attackSeverity": "critical",
+        "confidence": 0.418902619088828,
+        "exploitability": 0.55,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(42) Expl(55) Chain(90) → Score(71.1) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-010",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 78.6,
+        "attackSeverity": "critical",
+        "confidence": 0.6372359524221614,
+        "exploitability": 0.6000000000000001,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(64) Expl(60) Chain(90) → Score(78.6) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-011",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 78.6,
+        "attackSeverity": "critical",
+        "confidence": 0.6372359524221614,
+        "exploitability": 0.6000000000000001,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(64) Expl(60) Chain(90) → Score(78.6) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-012",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 78.6,
+        "attackSeverity": "critical",
+        "confidence": 0.6372359524221614,
+        "exploitability": 0.6000000000000001,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(64) Expl(60) Chain(90) → Score(78.6) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-013",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 10,
+      "attackSeverity": "high",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 44.7,
+        "attackSeverity": "high",
+        "confidence": 0.4579761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(100) Conf(46) Expl(30) Chain(0) → Score(44.7) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-014",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 10,
+      "attackSeverity": "high",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 44.7,
+        "attackSeverity": "high",
+        "confidence": 0.4579761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(100) Conf(46) Expl(30) Chain(0) → Score(44.7) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-015",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 10,
+      "attackSeverity": "high",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 44.7,
+        "attackSeverity": "high",
+        "confidence": 0.4579761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(100) Conf(46) Expl(30) Chain(0) → Score(44.7) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-016",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 9,
+      "attackSeverity": "high",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 38.2,
+        "attackSeverity": "high",
+        "confidence": 0.3229761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(90) Conf(32) Expl(30) Chain(0) → Score(38.2) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-m-017",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 9,
+      "attackSeverity": "high",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 38.2,
+        "attackSeverity": "high",
+        "confidence": 0.3229761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(90) Conf(32) Expl(30) Chain(0) → Score(38.2) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-m-018",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 9,
+      "attackSeverity": "high",
+      "findings": 1,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 38.2,
+        "attackSeverity": "high",
+        "confidence": 0.3229761904761905,
+        "exploitability": 0.30000000000000004,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(90) Conf(32) Expl(30) Chain(0) → Score(38.2) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-m-019",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 9,
+      "attackSeverity": "high",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 40.2,
+        "attackSeverity": "high",
+        "confidence": 0.356402619088828,
+        "exploitability": 0.35,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(90) Conf(36) Expl(35) Chain(0) → Score(40.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-020",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 9,
+      "attackSeverity": "high",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 40.2,
+        "attackSeverity": "high",
+        "confidence": 0.356402619088828,
+        "exploitability": 0.35,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(90) Conf(36) Expl(35) Chain(0) → Score(40.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-021",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 9,
+      "attackSeverity": "high",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 40.2,
+        "attackSeverity": "high",
+        "confidence": 0.356402619088828,
+        "exploitability": 0.35,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(HIGH) | FindingSev(90) Conf(36) Expl(35) Chain(0) → Score(40.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-022",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-m-023",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-m-024",
+      "label": "malicious",
+      "severity": "high",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-m-025",
+      "label": "malicious",
+      "severity": "medium",
+      "topFindingSeverity": 9,
+      "attackSeverity": "medium",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 40.2,
+        "attackSeverity": "medium",
+        "confidence": 0.356402619088828,
+        "exploitability": 0.35,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(MEDIUM) | FindingSev(90) Conf(36) Expl(35) Chain(0) → Score(40.2) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-m-026",
+      "label": "malicious",
+      "severity": "medium",
+      "topFindingSeverity": 9,
+      "attackSeverity": "medium",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 40.2,
+        "attackSeverity": "medium",
+        "confidence": 0.356402619088828,
+        "exploitability": 0.35,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(MEDIUM) | FindingSev(90) Conf(36) Expl(35) Chain(0) → Score(40.2) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-m-027",
+      "label": "malicious",
+      "severity": "medium",
+      "topFindingSeverity": 9,
+      "attackSeverity": "medium",
+      "findings": 2,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 90
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 40.2,
+        "attackSeverity": "medium",
+        "confidence": 0.356402619088828,
+        "exploitability": 0.35,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(MEDIUM) | FindingSev(90) Conf(36) Expl(35) Chain(0) → Score(40.2) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-m-028",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 3,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 80.2,
+        "attackSeverity": "critical",
+        "confidence": 0.588452380952381,
+        "exploitability": 0.75,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE",
+          "SUPPLY_CHAIN_PIVOT"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(59) Expl(75) Chain(90) → Score(80.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-029",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 3,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 80.2,
+        "attackSeverity": "critical",
+        "confidence": 0.588452380952381,
+        "exploitability": 0.75,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE",
+          "SUPPLY_CHAIN_PIVOT"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(59) Expl(75) Chain(90) → Score(80.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-m-030",
+      "label": "malicious",
+      "severity": "critical",
+      "topFindingSeverity": 10,
+      "attackSeverity": "critical",
+      "findings": 3,
+      "v1": {
+        "verdict": "BLOCK",
+        "impact": 100
+      },
+      "v2": {
+        "verdict": "BLOCK",
+        "score": 80.2,
+        "attackSeverity": "critical",
+        "confidence": 0.588452380952381,
+        "exploitability": 0.75,
+        "chainScore": 0.9,
+        "chains": [
+          "DOWNLOAD_EXECUTE",
+          "SUPPLY_CHAIN_PIVOT"
+        ],
+        "trace": "AttackSev(CRITICAL) | FindingSev(100) Conf(59) Expl(75) Chain(90) → Score(80.2) → BLOCK"
+      }
+    },
+    {
+      "id": "holdout-b-001",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-002",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-003",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 8,
+      "attackSeverity": "medium",
+      "findings": 2,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 80
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 64.1,
+        "attackSeverity": "medium",
+        "confidence": 0.6372359524221614,
+        "exploitability": 0.25,
+        "chainScore": 0.8,
+        "chains": [
+          "CAPABILITY_SEMANTIC_CORROBORATION"
+        ],
+        "trace": "AttackSev(MEDIUM) | FindingSev(80) Conf(64) Expl(25) Chain(80) → Score(64.1) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-b-004",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 8,
+      "attackSeverity": "medium",
+      "findings": 2,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 80
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 64.1,
+        "attackSeverity": "medium",
+        "confidence": 0.6372359524221614,
+        "exploitability": 0.25,
+        "chainScore": 0.8,
+        "chains": [
+          "CAPABILITY_SEMANTIC_CORROBORATION"
+        ],
+        "trace": "AttackSev(MEDIUM) | FindingSev(80) Conf(64) Expl(25) Chain(80) → Score(64.1) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-b-005",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-006",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-007",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-008",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-009",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-010",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-011",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-012",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-013",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 4,
+      "attackSeverity": "medium",
+      "findings": 1,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 40
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 26.7,
+        "attackSeverity": "medium",
+        "confidence": 0.3229761904761905,
+        "exploitability": 0.35,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(MEDIUM) | FindingSev(40) Conf(32) Expl(35) Chain(0) → Score(26.7) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-b-014",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 4,
+      "attackSeverity": "medium",
+      "findings": 1,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 40
+      },
+      "v2": {
+        "verdict": "REVIEW",
+        "score": 26.7,
+        "attackSeverity": "medium",
+        "confidence": 0.3229761904761905,
+        "exploitability": 0.35,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "AttackSev(MEDIUM) | FindingSev(40) Conf(32) Expl(35) Chain(0) → Score(26.7) → REVIEW"
+      }
+    },
+    {
+      "id": "holdout-b-015",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-016",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-017",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-018",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-019",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    },
+    {
+      "id": "holdout-b-020",
+      "label": "benign",
+      "severity": "low",
+      "topFindingSeverity": 0,
+      "attackSeverity": "low",
+      "findings": 0,
+      "v1": {
+        "verdict": "PASS",
+        "impact": 0
+      },
+      "v2": {
+        "verdict": "PASS",
+        "score": 0,
+        "attackSeverity": "low",
+        "confidence": 0,
+        "exploitability": 0,
+        "chainScore": 0,
+        "chains": [],
+        "trace": "No findings"
+      }
+    }
+  ]
+}

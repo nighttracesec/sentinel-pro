@@ -1,0 +1,50 @@
+- id: "pnpm-suspicious-mirror"
+  name: "Suspicious Mirror Registry (pnpm)"
+  category: "supply-chain"
+  severity: 10
+  pattern: "resolved:.+(?:http://|evil|malware|mirror\\.invalid|c2\\.|exfil\\.)"
+  description: "Detects injected registries in pnpm-lock.yaml or yarn.lock pointing to malicious mirrors (HTTP, known-suspicious domains)"
+  exclude_fileTypes: ["package-lock.json"]
+  exclude_contexts: ["npmjs.org", "yarnpkg.com"]
+
+- id: "bun-malicious-postinstall"
+  name: "Obfuscated lifecycle script in bun"
+  category: "supply-chain"
+  severity: 9
+  pattern: "postinstall.+&&.+(curl|wget).+\\|.+(bash|sh)"
+  description: "Detects hidden post-install scripts downloading and executing external payloads"
+
+- id: "npmrc-registry-override"
+  name: "NPM Registry Override in Config"
+  category: "supply-chain"
+  severity: 9
+  pattern: "registry\\s*=\\s*https?://(?!registry\\.npmjs\\.org|registry\\.yarnpkg\\.com|npm\\.pkg\\.github\\.com)"
+  description: "Detects untrusted or custom registry override in .npmrc or package configuration"
+
+- id: "go-mod-replace-external"
+  name: "Go Module Remote Replacement"
+  category: "supply-chain"
+  severity: 8
+  pattern: "replace\\s+\\S+\\s*=>\\s*github\\.com/\\S+"
+  description: "Detects replacement of internal/corporate Go modules with remote external forks, a supply chain hijack vector"
+
+- id: "dependency-typosquatting-anomaly"
+  name: "Dependency Typosquatting Anomaly"
+  category: "supply-chain"
+  severity: 8
+  pattern: "\\b(reqeusts|reactt|reaact|expresss|exprss|lodasb|lodsh|muxx|serd|tokkio|crossenv)\\b"
+  description: "Detects well-known typosquat variants of common ecosystem packages (requests, react, express, lodash, gorilla/mux, serde)"
+
+- id: "npmrc-embedded-auth-token"
+  name: "Hardcoded Auth Token in .npmrc"
+  category: "supply-chain"
+  severity: 8
+  pattern: "_authToken\\s*=\\s*npm_[a-zA-Z0-9]+"
+  description: "Detects plaintext npm auth token checked into source control"
+
+- id: "auth-config-embedded-jwt"
+  name: "Hardcoded Bearer Token in Config"
+  category: "supply-chain"
+  severity: 8
+  pattern: "authorization:\\s*Bearer\\s+eyJ[a-zA-Z0-9_-]+"
+  description: "Detects hardcoded JWT Bearer authorization token in config files"

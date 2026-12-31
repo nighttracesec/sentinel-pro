@@ -1,0 +1,79 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+# Unanchored so nested installs are ignored too: packages/worker/node_modules
+# is created by the worker's own `npm install`, and /node_modules alone left it
+# untracked-but-visible, one `git add -A` away from committing a dep tree.
+node_modules/
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Sentinel shared engine (cloned in CI)
+.sentinel-engine
+
+# engine validation ephemeral artifacts (regenerated each run)
+/scripts/validation/golden-review.log
+/scripts/validation/validation-report.json
+/scripts/validation/validation-report.md
+/scripts/validation/differential-report.json
+/scripts/validation/validation_trace.json
+
+# embedded scratch test repo (orphaned gitlink removed)
+/scratch/test-repo/
+
+# ground truth calibration artifacts (harness regenerates them)
+/scripts/scan_results/ground_truth/
+/scripts/scan_results/ground_truth_profiling/
+
+# Sentinel Security Research generated data (per-repo audits, PR bodies).
+# The aggregate tracker lives OUTSIDE this repo: %USERPROFILE%\.sentinel\ (see AGENTS.md).
+/scripts/research/audits/
+/scripts/research/pr_bodies/
+/scripts/research/output/
+
+
+
+# B6-B v3 P11 isolated implementation sandbox (self-verifying baseline copy)
+/.p11-sandbox/
+
+.env*.local
+
+# local runtime
+.sentinel-engine/
+packages/core-scanner/dist/

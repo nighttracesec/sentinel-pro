@@ -1,0 +1,11 @@
+﻿name: Scheduled Maintenance
+
+on:
+  workflow_dispatch:
+
+jobs:
+  cron:
+    if: false
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo disabled

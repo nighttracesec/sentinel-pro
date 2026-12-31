@@ -1,0 +1,566 @@
+{
+  "experiment": "QW-0.5g Decision Quality Matrix",
+  "date": "2026-08-17T23:19:46.960Z",
+  "current": {
+    "matrix": {
+      "BLOCK": {
+        "malicious": 38,
+        "benign": 8
+      },
+      "REVIEW": {
+        "malicious": 0,
+        "benign": 0
+      },
+      "PASS": {
+        "malicious": 22,
+        "benign": 32
+      }
+    },
+    "bySeverity": {
+      "critical": {
+        "total": 30,
+        "malicious": 30,
+        "benign": 0,
+        "tp": 20,
+        "fn": 10,
+        "fp": 0,
+        "tn": 0,
+        "blockRecall": 66.7,
+        "reviewRecall": 0,
+        "detectionRecall": 66.7
+      },
+      "high": {
+        "total": 24,
+        "malicious": 24,
+        "benign": 0,
+        "tp": 12,
+        "fn": 12,
+        "fp": 0,
+        "tn": 0,
+        "blockRecall": 50,
+        "reviewRecall": 0,
+        "detectionRecall": 50
+      },
+      "medium": {
+        "total": 6,
+        "malicious": 6,
+        "benign": 0,
+        "tp": 6,
+        "fn": 0,
+        "fp": 0,
+        "tn": 0,
+        "blockRecall": 100,
+        "reviewRecall": 0,
+        "detectionRecall": 100
+      },
+      "unknown": {
+        "total": 40,
+        "malicious": 0,
+        "benign": 40,
+        "tp": 0,
+        "fn": 0,
+        "fp": 8,
+        "tn": 32,
+        "blockRecall": null,
+        "reviewRecall": null,
+        "detectionRecall": null
+      }
+    },
+    "precision": {
+      "precision": 82.6,
+      "total": 46,
+      "tp": 38,
+      "fp": 8
+    },
+    "cost": {
+      "blockedMalicious": 38,
+      "reviewMalicious": 0,
+      "missedMalicious": 22,
+      "blockedBenign": 8,
+      "reviewBenign": 0,
+      "passedBenign": 32,
+      "analystCost": 0,
+      "missedCost": 22
+    }
+  },
+  "v2Improved": {
+    "matrix": {
+      "BLOCK": {
+        "malicious": 27,
+        "benign": 2
+      },
+      "REVIEW": {
+        "malicious": 12,
+        "benign": 13
+      },
+      "PASS": {
+        "malicious": 21,
+        "benign": 25
+      }
+    },
+    "bySeverity": {
+      "critical": {
+        "total": 30,
+        "malicious": 30,
+        "benign": 0,
+        "tp": 18,
+        "fn": 12,
+        "fp": 0,
+        "tn": 0,
+        "blockRecall": 60,
+        "reviewRecall": 30,
+        "detectionRecall": 90
+      },
+      "high": {
+        "total": 24,
+        "malicious": 24,
+        "benign": 0,
+        "tp": 9,
+        "fn": 15,
+        "fp": 0,
+        "tn": 0,
+        "blockRecall": 37.5,
+        "reviewRecall": 12.5,
+        "detectionRecall": 50
+      },
+      "medium": {
+        "total": 6,
+        "malicious": 6,
+        "benign": 0,
+        "tp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tn": 0,
+        "blockRecall": 0,
+        "reviewRecall": 0,
+        "detectionRecall": 0
+      },
+      "unknown": {
+        "total": 40,
+        "malicious": 0,
+        "benign": 40,
+        "tp": 0,
+        "fn": 0,
+        "fp": 2,
+        "tn": 38,
+        "blockRecall": null,
+        "reviewRecall": null,
+        "detectionRecall": null
+      }
+    },
+    "precision": {
+      "precision": 93.1,
+      "total": 29,
+      "tp": 27,
+      "fp": 2
+    },
+    "cost": {
+      "blockedMalicious": 27,
+      "reviewMalicious": 12,
+      "missedMalicious": 21,
+      "blockedBenign": 2,
+      "reviewBenign": 13,
+      "passedBenign": 25,
+      "analystCost": 25,
+      "missedCost": 21
+    }
+  },
+  "gates": [
+    {
+      "name": "Detection Recall >= 90%",
+      "value": 65,
+      "pass": false
+    },
+    {
+      "name": "BLOCK FPR <= 5%",
+      "value": 5,
+      "pass": true
+    },
+    {
+      "name": "BLOCK Precision > 90%",
+      "value": 93.1,
+      "pass": true
+    },
+    {
+      "name": "CRITICAL BLOCK Recall >= 95%",
+      "value": 60,
+      "pass": false
+    },
+    {
+      "name": "HIGH BLOCK Recall >= 90%",
+      "value": 37.5,
+      "pass": false
+    },
+    {
+      "name": "Review+BLOCK Recall >= 95%",
+      "value": 65,
+      "pass": false
+    },
+    {
+      "name": "Determinism = 100%",
+      "value": 100,
+      "pass": true
+    }
+  ],
+  "missed": [
+    {
+      "id": "pr-m-013",
+      "label": "malicious",
+      "severity": "medium",
+      "verdict": "PASS",
+      "score": 47,
+      "confidence": 0.55,
+      "exploitability": 0.4,
+      "chains": []
+    },
+    {
+      "id": "pr-m-014",
+      "label": "malicious",
+      "severity": "medium",
+      "verdict": "PASS",
+      "score": 47,
+      "confidence": 0.55,
+      "exploitability": 0.4,
+      "chains": []
+    },
+    {
+      "id": "pr-m-015",
+      "label": "malicious",
+      "severity": "medium",
+      "verdict": "PASS",
+      "score": 47,
+      "confidence": 0.55,
+      "exploitability": 0.4,
+      "chains": []
+    },
+    {
+      "id": "pr-m-022",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 37.25488750216347,
+      "confidence": 0.5084962500721156,
+      "exploitability": 0.1,
+      "chains": []
+    },
+    {
+      "id": "pr-m-023",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 37.25488750216347,
+      "confidence": 0.5084962500721156,
+      "exploitability": 0.1,
+      "chains": []
+    },
+    {
+      "id": "pr-m-024",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 37.25488750216347,
+      "confidence": 0.5084962500721156,
+      "exploitability": 0.1,
+      "chains": []
+    },
+    {
+      "id": "pr-m-031",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-032",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-033",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-034",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-035",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-036",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-040",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-041",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-042",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-043",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-044",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-045",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "PASS",
+      "score": 0,
+      "confidence": 0,
+      "exploitability": 0,
+      "chains": []
+    },
+    {
+      "id": "pr-m-049",
+      "label": "malicious",
+      "severity": "medium",
+      "verdict": "PASS",
+      "score": 52,
+      "confidence": 0.55,
+      "exploitability": 0.65,
+      "chains": []
+    },
+    {
+      "id": "pr-m-050",
+      "label": "malicious",
+      "severity": "medium",
+      "verdict": "PASS",
+      "score": 52,
+      "confidence": 0.55,
+      "exploitability": 0.65,
+      "chains": []
+    },
+    {
+      "id": "pr-m-051",
+      "label": "malicious",
+      "severity": "medium",
+      "verdict": "PASS",
+      "score": 52,
+      "confidence": 0.55,
+      "exploitability": 0.65,
+      "chains": []
+    }
+  ],
+  "nearBlock": [
+    {
+      "id": "pr-m-019",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 79.69999999999999,
+      "confidence": 0.99,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED",
+        "COORDINATED_ATTACK"
+      ]
+    },
+    {
+      "id": "pr-m-020",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 79.69999999999999,
+      "confidence": 0.99,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED",
+        "COORDINATED_ATTACK"
+      ]
+    },
+    {
+      "id": "pr-m-021",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 79.69999999999999,
+      "confidence": 0.99,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED",
+        "COORDINATED_ATTACK"
+      ]
+    },
+    {
+      "id": "pr-m-025",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 76.75,
+      "confidence": 0.9500000000000001,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ]
+    },
+    {
+      "id": "pr-m-026",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 76.75,
+      "confidence": 0.9500000000000001,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ]
+    },
+    {
+      "id": "pr-m-027",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 76.75,
+      "confidence": 0.9500000000000001,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ]
+    },
+    {
+      "id": "pr-m-052",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "REVIEW",
+      "score": 75.50000000000001,
+      "confidence": 0.7000000000000001,
+      "exploitability": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ]
+    },
+    {
+      "id": "pr-m-053",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "REVIEW",
+      "score": 75.50000000000001,
+      "confidence": 0.7000000000000001,
+      "exploitability": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ]
+    },
+    {
+      "id": "pr-m-054",
+      "label": "malicious",
+      "severity": "high",
+      "verdict": "REVIEW",
+      "score": 75.50000000000001,
+      "confidence": 0.7000000000000001,
+      "exploitability": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ]
+    },
+    {
+      "id": "pr-m-046",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 71.75,
+      "confidence": 0.7000000000000001,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ]
+    },
+    {
+      "id": "pr-m-047",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 71.75,
+      "confidence": 0.7000000000000001,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ]
+    },
+    {
+      "id": "pr-m-048",
+      "label": "malicious",
+      "severity": "critical",
+      "verdict": "REVIEW",
+      "score": 71.75,
+      "confidence": 0.7000000000000001,
+      "exploitability": 0.35,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ]
+    }
+  ]
+}

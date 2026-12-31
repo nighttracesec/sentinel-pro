@@ -1,0 +1,28 @@
+# Sentinel: Dependency Security Audit Configuration
+# This file controls GitHub's automated dependency scanning
+
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "America/Mexico_City"
+    open-pull-requests-limit: 5
+    reviewers:
+      - "javier20dev25"
+    labels:
+      - "dependencies"
+    commit-message:
+      prefix: "deps"
+      include: "scope"
+    ignore:
+      - dependency-name: "@sentinel/core-scanner"
+    groups:
+      minor-patch:
+        applies-to: version-updates
+        update-types:
+          - minor
+          - patch

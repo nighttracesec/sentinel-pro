@@ -1,0 +1,30 @@
+-- Migration: P0.1 — Block client-side scan_jobs INSERT (FLIP-1 regression)
+-- Date: 2026-09-17
+--
+-- Context:
+--   FLIP-1 A1 (20260916000002_flip1_a1_scan_jobs_user_id_text.sql) recreated the
+--   policy "Users can create their own jobs" FOR INSERT TO public while recreating
+--   every policy that depended on scan_jobs.user_id after the uuid -> text change.
+--   A prior hardening migration (20260803000004_scan_jobs_enqueue_hardening.sql)
+--   had deliberately dropped that policy: all legitimate enqueue paths run
+--   server-side with the service role (src/app/api/forensics/analyze,
+--   src/app/api/github-app/webhook, RPC cancel_and_create_scan_job), never the
+--   browser client.
+--
+--   Leaving the client INSERT policy in place lets any authenticated user enqueue
+--   arbitrary scan_jobs rows via PostgREST with client-controlled repo_hash /
+--   dedup_key (job-queue flooding, and a command-injection surface on the worker
+--   where repo_full_name is used by git clone).
+--
+-- Action:
+--   Drop the client INSERT policy to restore the hardened state. service_role
+--   (FOR ALL) and the SECURITY DEFINER worker RPCs are unaffected.
+--
+-- Verify after apply:
+--   anon INSERT            -> denied
+--   authenticated INSERT   -> denied
+--   service_role INSERT    -> allowed
+--   RPC enqueue            -> allowed
+--   worker claim/heartbeat -> allowed
+
+DROP POLICY IF EXISTS "Users can create their own jobs" ON scan_jobs;

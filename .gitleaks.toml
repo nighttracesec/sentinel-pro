@@ -1,0 +1,11 @@
+# Gitleaks configuration for Sentinel Cloud
+# Test files intentionally contain secret-like patterns for scanner testing
+
+title = "Sentinel Cloud Gitleaks Config"
+
+[allowlist]
+description = "Allowlisted paths for test files with intentional secret-like patterns"
+paths = [
+  '''src/__tests__/engine/lite_scanner\.test\.ts''',
+  '''packages/worker/core/scanner/test_scanner\.js''',
+]

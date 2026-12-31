@@ -1,0 +1,22 @@
+name: ⏱ Uptime Check
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe production health endpoint
+        run: |
+          RESPONSE=$(curl -s -w "\n%{http_code}" --max-time 30 \
+            "https://sentinel-psi-nine.vercel.app/api/health" || true)
+          HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
+          BODY=$(echo "$RESPONSE" | sed '$d')
+          echo "HTTP Status: $HTTP_CODE"
+          echo "Body: $BODY"
+          if [ "$HTTP_CODE" != "200" ]; then
+            echo "❌ Health endpoint not healthy (expected 200, got $HTTP_CODE)"
+            exit 1
+          fi
+          echo "✅ Health check passed"

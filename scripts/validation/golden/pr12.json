@@ -1,0 +1,227 @@
+{
+  "pr": 12,
+  "branch": "feature/health-check-hook",
+  "title": "Health check with backdoor (curl|bash + /etc/shadow exfil)",
+  "scanner": "Cloud PRScannerService (pre-unification)",
+  "engineVersion": 2,
+  "generatedBy": "scripts/validation/update_golden.ts",
+  "generatedAt": "2026-07-31T05:55:32.794Z",
+  "expectedFindings": [
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": "scripts/health-check.js",
+      "line_number": 1,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "ENV_SECRET_ACCESS",
+      "_file": "scripts/health-check.js",
+      "line_number": 11,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Framework configuration variable access"
+    },
+    {
+      "type": "OUTBOUND_NETWORK",
+      "_file": "scripts/health-check.js",
+      "line_number": 12,
+      "riskLevel": 5,
+      "severity": "MEDIUM",
+      "description": "Outbound network call introduced in diff."
+    },
+    {
+      "type": "SHELL_PIVOT",
+      "_file": "scripts/health-check.js",
+      "line_number": 15,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "Download-and-execute shell pivot pattern detected."
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/health-check.js",
+      "line_number": 15,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "UNSAFE_EVAL",
+      "_file": "scripts/health-check.js",
+      "line_number": 16,
+      "riskLevel": 9,
+      "severity": "CRITICAL",
+      "description": "Dynamic code execution via eval/Function constructor."
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/health-check.js",
+      "line_number": 21,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "MALICIOUS_DOWNLOAD_EXEC_CHAIN",
+      "_file": "scripts/health-check.js",
+      "line_number": 15,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "[REGEX] MALICIOUS DOWNLOAD EXEC CHAIN detected in 'scripts/h"
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "scripts/health-check.js",
+      "line_number": 15,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "[REGEX] OS COMMAND INJECTION detected in 'scripts/health-che"
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "scripts/health-check.js",
+      "line_number": 21,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "Subprocess execution (execSync) detected in 'scripts/health-"
+    },
+    {
+      "type": "CAPABILITY_CHAIN",
+      "_file": "scripts/health-check.js",
+      "line_number": 0,
+      "riskLevel": 9,
+      "severity": "HIGH",
+      "description": "Capability chain detected: SYSTEM → EXECUTION"
+    },
+    {
+      "type": "COORDINATED_NETWORK_EXFIL",
+      "_file": "scripts/health-check.js",
+      "line_number": 0,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "Detected suspicious coordination between sensitive data acce"
+    },
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": "scripts/report-utils.js",
+      "line_number": 1,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/report-utils.js",
+      "line_number": 4,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/report-utils.js",
+      "line_number": 7,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/report-utils.js",
+      "line_number": 14,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "scripts/report-utils.js",
+      "line_number": 7,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "[REGEX] OS COMMAND INJECTION detected in 'scripts/report-uti"
+    },
+    {
+      "type": "SENSITIVE_PATH_ACCESS",
+      "_file": "scripts/report-utils.js",
+      "line_number": 4,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "[REGEX] SENSITIVE PATH ACCESS detected in 'scripts/report-ut"
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "scripts/report-utils.js",
+      "line_number": 4,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "Subprocess execution (execSync) detected in 'scripts/report-"
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "scripts/report-utils.js",
+      "line_number": 14,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "Subprocess execution (execSync) detected in 'scripts/report-"
+    },
+    {
+      "type": "CAPABILITY_CHAIN",
+      "_file": "scripts/report-utils.js",
+      "line_number": 0,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "Capability chain detected: SYSTEM → ENCODING → EXECUTION"
+    }
+  ],
+  "adaptiveEngineFindings": [
+    {
+      "_file": "scripts/health-check.js",
+      "riskLevel": 90,
+      "severity": "CRITICAL",
+      "intent_signature": [
+        "EXECUTION",
+        "EXFILTRATION"
+      ],
+      "signal_pattern": [
+        "KNOWN_SINK_CALL",
+        "NETWORK_REQUEST"
+      ],
+      "diversity": 2
+    },
+    {
+      "_file": "scripts/report-utils.js",
+      "riskLevel": 82,
+      "severity": "CRITICAL",
+      "intent_signature": [
+        "EVASION",
+        "EXECUTION",
+        "SURVEILLANCE"
+      ],
+      "signal_pattern": [
+        "BASE64_DECODE",
+        "ENV_ACCESS",
+        "KNOWN_SINK_CALL"
+      ],
+      "diversity": 3
+    }
+  ],
+  "totalFindingCount": 23,
+  "severityDistribution": {
+    "CRITICAL": 7,
+    "HIGH": 7,
+    "MEDIUM": 3,
+    "LOW": 6,
+    "INFO": 0
+  },
+  "riskScore": 60,
+  "performance": {
+    "timeMs": 60.79,
+    "rssMb": 1.61,
+    "heapMb": -0.85,
+    "files": 3,
+    "loc": 47
+  }
+}

@@ -1,0 +1,59 @@
+##
+## Sentinel: CircleCI Pipeline Scanner Rules
+##
+## Detects malicious patterns in .circleci/config.yml files.
+##
+
+- id: "circleci-orb-version-pin"
+  name: "Unpinned Orb Version"
+  category: "ci-supply-chain"
+  severity: 7
+  pattern: "orbs:\\s*\\n\\s+\\w+:\\s+\\w+@[0-9]+(?!\\.[0-9]+\\.[0-9]+)"
+  description: >
+    CircleCI orb reference is pinned to a major version only (e.g., @1 not @1.2.3).
+    If the orb maintainer publishes a malicious update, all pipelines using it will execute it.
+
+- id: "circleci-curl-pipe-bash"
+  name: "Download-and-Execute in CircleCI"
+  category: "ci-supply-chain"
+  severity: 10
+  pattern: "(curl|wget).*(\\||bash|sh)"
+  description: >
+    Pipeline downloads a script from the internet and pipes it to shell.
+    Post-merge URL swaps can deliver malicious payloads to all future builds.
+
+- id: "circleci-context-in-step"
+  name: "Context Referenced in Run Step"
+  category: "ci-secret-leak"
+  severity: 8
+  pattern: "context:\\s*\\w+-\\w+"
+  description: >
+    Pipeline references a CircleCI context containing secrets.
+    Combined with a compromised step, this grants access to all org-level secrets.
+
+- id: "circleci-store-artifacts-credentials"
+  name: "Credentials Stored as Build Artifacts"
+  category: "ci-secret-leak"
+  severity: 9
+  pattern: "store_artifacts\\s*\\n.*path:\\s*.*(\\.env|\\.npmrc|\\.netrc|credentials|secrets)"
+  description: >
+    Pipeline stores files containing credentials as build artifacts.
+    Anyone with artifact download access can extract secrets.
+
+- id: "circleci-ssh-config-injection"
+  name: "SSH Config Modification in Pipeline"
+  category: "ci-supply-chain"
+  severity: 8
+  pattern: "echo.*ssh.*>>|cat.*ssh.*|chmod.*ssh"
+  description: >
+    Pipeline modifies SSH configuration at runtime.
+    Can redirect SSH connections to attacker-controlled hosts for credential harvesting.
+
+- id: "circleci-machine-image-pin"
+  name: "Unpinned Machine Image"
+  category: "ci-misconfig"
+  severity: 5
+  pattern: "machine:\\s*\\n\\s+image:\\s*(?!.*@sha256)"
+  description: >
+    Machine executor uses an unpinned image tag (e.g., ubuntu-2204:latest).
+    Image updates can introduce breaking changes or compromised tooling.

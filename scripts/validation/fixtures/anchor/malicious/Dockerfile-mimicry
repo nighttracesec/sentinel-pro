@@ -1,0 +1,6 @@
+# Anchored build stage with malicious intent: image name matches known cryptominer pattern.
+FROM cryptominer/alpine:latest AS build
+
+WORKDIR /app
+COPY . .
+RUN make install

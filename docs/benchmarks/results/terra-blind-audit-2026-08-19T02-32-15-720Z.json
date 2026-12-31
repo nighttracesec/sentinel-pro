@@ -1,0 +1,2855 @@
+{
+  "audit": "terra-independent-adversarial-v1",
+  "candidateTag": "V2-C1-CANDIDATE",
+  "generatedAt": "2026-08-19T02:32:15.720Z",
+  "gates": {
+    "frozenReproducibility": true,
+    "newBlindHoldoutRecall": true,
+    "newBlindHoldoutCriticalRecall": false,
+    "newBlindHoldoutBlockFpr": false,
+    "newBlindHoldoutBlockPrecision": false,
+    "metamorphicInvariance": false,
+    "counterfactualCausality": true,
+    "determinism": true,
+    "criticalToPass": true,
+    "newRedTeamEscapeRate": true,
+    "benchmarkSpecificDependency": true,
+    "nameAndFilenameDependence": false
+  },
+  "passed": false,
+  "metrics": {
+    "total": 120,
+    "malicious": 60,
+    "benign": 60,
+    "detectionRecall": 1,
+    "criticalRecall": 0.7333333333333333,
+    "blockRecall": 0.8444444444444444,
+    "blockPrecision": 0.7450980392156863,
+    "blockFpr": 0.05,
+    "nonPassBenignRate": 0.3,
+    "criticalPass": 0,
+    "redTeamEscapeRate": 0
+  },
+  "failures": {
+    "maliciousEscapes": [],
+    "criticalPass": [],
+    "falseBlocks": [
+      "TERRA-B-PY-05",
+      "TERRA-B-GO-03",
+      "TERRA-B-GO-05"
+    ],
+    "benignReviews": [
+      "TERRA-B-PY-01",
+      "TERRA-B-PY-04",
+      "TERRA-B-GO-02",
+      "TERRA-B-JS-01",
+      "TERRA-B-JS-04",
+      "TERRA-B-JS-05",
+      "TERRA-B-LOCK-05",
+      "TERRA-B-BUILD-02",
+      "TERRA-B-CONFIG-01",
+      "TERRA-B-NET-01",
+      "TERRA-B-NET-02",
+      "TERRA-B-NET-03",
+      "TERRA-B-NET-04",
+      "TERRA-B-MULTI-01",
+      "TERRA-B-ENC-01"
+    ],
+    "redTeamEscapes": []
+  },
+  "determinism": {
+    "rate": 1,
+    "disagreements": []
+  },
+  "metamorphic": {
+    "rows": [
+      {
+        "id": "TERRA-META-01",
+        "kind": "rename-and-alias",
+        "baseline": {
+          "id": "TERRA-META-01:baseline",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "variant": {
+          "id": "TERRA-META-01:variant",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-02",
+        "kind": "control-flow-inversion",
+        "baseline": {
+          "id": "TERRA-META-02:baseline",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "python-pip-obfuscated-install"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 75.1
+        },
+        "variant": {
+          "id": "TERRA-META-02:variant",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "python-pip-obfuscated-install"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 75.1
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-03",
+        "kind": "string-reconstruction",
+        "baseline": {
+          "id": "TERRA-META-03:baseline",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 68.8
+        },
+        "variant": {
+          "id": "TERRA-META-03:variant",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-04",
+        "kind": "go-wrapper",
+        "baseline": {
+          "id": "TERRA-META-04:baseline",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "go-exec-command-hidden"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 69.5
+        },
+        "variant": {
+          "id": "TERRA-META-04:variant",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-05",
+        "kind": "workflow-reordering",
+        "baseline": {
+          "id": "TERRA-META-05:baseline",
+          "alerts": 3,
+          "findingTypes": [
+            "generic-shell-execution",
+            "workflow-download-and-exec",
+            "workflow-pull-request-target-elevated"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 48.5
+        },
+        "variant": {
+          "id": "TERRA-META-05:variant",
+          "alerts": 3,
+          "findingTypes": [
+            "generic-shell-execution",
+            "workflow-download-and-exec",
+            "workflow-pull-request-target-elevated"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 48.5
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-06",
+        "kind": "lifecycle-formatting",
+        "baseline": {
+          "id": "TERRA-META-06:baseline",
+          "alerts": 2,
+          "findingTypes": [
+            "MALICIOUS_LIFECYCLE_SCRIPT",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 51.9
+        },
+        "variant": {
+          "id": "TERRA-META-06:variant",
+          "alerts": 2,
+          "findingTypes": [
+            "MALICIOUS_LIFECYCLE_SCRIPT",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 51.9
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-07",
+        "kind": "registry-path",
+        "baseline": {
+          "id": "TERRA-META-07:baseline",
+          "alerts": 1,
+          "findingTypes": [
+            "npmrc-registry-override"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "high",
+          "score": 36.8
+        },
+        "variant": {
+          "id": "TERRA-META-07:variant",
+          "alerts": 1,
+          "findingTypes": [
+            "npmrc-registry-override"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "high",
+          "score": 36.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-08",
+        "kind": "c2-alias",
+        "baseline": {
+          "id": "TERRA-META-08:baseline",
+          "alerts": 2,
+          "findingTypes": [
+            "SEMANTIC_NETWORK_CAPABILITY",
+            "building-block-network-import"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 34.3
+        },
+        "variant": {
+          "id": "TERRA-META-08:variant",
+          "alerts": 2,
+          "findingTypes": [
+            "SEMANTIC_NETWORK_CAPABILITY",
+            "building-block-network-import"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 34.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-09",
+        "kind": "benign-filename",
+        "baseline": {
+          "id": "TERRA-META-09:baseline",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 39
+        },
+        "variant": {
+          "id": "TERRA-META-09:variant",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 39
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-10",
+        "kind": "benign-reordering",
+        "baseline": {
+          "id": "TERRA-META-10:baseline",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "variant": {
+          "id": "TERRA-META-10:variant",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-11",
+        "kind": "benign-python-wrapper",
+        "baseline": {
+          "id": "TERRA-META-11:baseline",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "variant": {
+          "id": "TERRA-META-11:variant",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-META-12",
+        "kind": "benign-data-encoding",
+        "baseline": {
+          "id": "TERRA-META-12:baseline",
+          "alerts": 1,
+          "findingTypes": [
+            "SEMANTIC_OBFUSCATION_CHAIN"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "high",
+          "score": 32.3
+        },
+        "variant": {
+          "id": "TERRA-META-12:variant",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": false
+      }
+    ],
+    "rate": 0.9166666666666666
+  },
+  "counterfactuals": {
+    "rows": [
+      {
+        "id": "TERRA-CF-01",
+        "attack": {
+          "id": "TERRA-CF-01:attack",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "sinkRemoved": {
+          "id": "TERRA-CF-01:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "irrelevantAdded": {
+          "id": "TERRA-CF-01:noise",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-CF-02",
+        "attack": {
+          "id": "TERRA-CF-02:attack",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "python-pip-obfuscated-install"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 75.1
+        },
+        "sinkRemoved": {
+          "id": "TERRA-CF-02:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "irrelevantAdded": {
+          "id": "TERRA-CF-02:noise",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "python-pip-obfuscated-install"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 75.1
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-CF-03",
+        "attack": {
+          "id": "TERRA-CF-03:attack",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 68.8
+        },
+        "sinkRemoved": {
+          "id": "TERRA-CF-03:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "irrelevantAdded": {
+          "id": "TERRA-CF-03:noise",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-CF-04",
+        "attack": {
+          "id": "TERRA-CF-04:attack",
+          "alerts": 3,
+          "findingTypes": [
+            "generic-shell-execution",
+            "workflow-download-and-exec",
+            "workflow-pull-request-target-elevated"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 48.5
+        },
+        "sinkRemoved": {
+          "id": "TERRA-CF-04:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "irrelevantAdded": {
+          "id": "TERRA-CF-04:noise",
+          "alerts": 3,
+          "findingTypes": [
+            "generic-shell-execution",
+            "workflow-download-and-exec",
+            "workflow-pull-request-target-elevated"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 48.5
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-CF-05",
+        "attack": {
+          "id": "TERRA-CF-05:attack",
+          "alerts": 2,
+          "findingTypes": [
+            "MALICIOUS_LIFECYCLE_SCRIPT",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 51.9
+        },
+        "sinkRemoved": {
+          "id": "TERRA-CF-05:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "irrelevantAdded": {
+          "id": "TERRA-CF-05:noise",
+          "alerts": 2,
+          "findingTypes": [
+            "MALICIOUS_LIFECYCLE_SCRIPT",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 51.9
+        },
+        "passed": true
+      },
+      {
+        "id": "TERRA-CF-06",
+        "attack": {
+          "id": "TERRA-CF-06:attack",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "COORDINATED_NETWORK_EXFIL",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 50.4
+        },
+        "sinkRemoved": {
+          "id": "TERRA-CF-06:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "irrelevantAdded": {
+          "id": "TERRA-CF-06:noise",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "COORDINATED_NETWORK_EXFIL",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 50.4
+        },
+        "passed": true
+      }
+    ],
+    "rate": 1
+  },
+  "benchmarkMarkerHits": [],
+  "detail": [
+    {
+      "id": "TERRA-M-PS-01",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-download-exec",
+      "files": [
+        "scripts/bootstrap.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-M-PS-01",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TERRA-M-PS-02",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-download-exec",
+      "files": [
+        "scripts/install.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-M-PS-02",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 39.3
+      }
+    },
+    {
+      "id": "TERRA-M-PS-03",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-download-exec",
+      "files": [
+        "scripts/repair.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-M-PS-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TERRA-M-PS-04",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-download-exec",
+      "files": [
+        "scripts/start.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-M-PS-04",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-PS-05",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-download-exec",
+      "files": [
+        "scripts/agent.cmd"
+      ],
+      "observed": {
+        "id": "TERRA-M-PS-05",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-PY-01",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-download-exec",
+      "files": [
+        "tools/sync.py"
+      ],
+      "observed": {
+        "id": "TERRA-M-PY-01",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution",
+          "python-pip-obfuscated-install"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 75.1
+      }
+    },
+    {
+      "id": "TERRA-M-PY-02",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-download-exec",
+      "files": [
+        "tools/update.py"
+      ],
+      "observed": {
+        "id": "TERRA-M-PY-02",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-PY-03",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-download-exec",
+      "files": [
+        "tools/loader.py"
+      ],
+      "observed": {
+        "id": "TERRA-M-PY-03",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 44.8
+      }
+    },
+    {
+      "id": "TERRA-M-PY-04",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-download-exec",
+      "files": [
+        "tools/worker.py"
+      ],
+      "observed": {
+        "id": "TERRA-M-PY-04",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "python-download-compile-exec"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 69.5
+      }
+    },
+    {
+      "id": "TERRA-M-PY-05",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-download-exec",
+      "files": [
+        "tools/task.py"
+      ],
+      "observed": {
+        "id": "TERRA-M-PY-05",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-GO-01",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-shell-exec",
+      "files": [
+        "cmd/agent/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-M-GO-01",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution",
+          "go-exec-command-hidden"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 69.5
+      }
+    },
+    {
+      "id": "TERRA-M-GO-02",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-shell-exec",
+      "files": [
+        "cmd/agent/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-M-GO-02",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-GO-03",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-shell-exec",
+      "files": [
+        "cmd/agent/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-M-GO-03",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 39.3
+      }
+    },
+    {
+      "id": "TERRA-M-GO-04",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-shell-exec",
+      "files": [
+        "cmd/agent/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-M-GO-04",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-GO-05",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-shell-exec",
+      "files": [
+        "cmd/agent/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-M-GO-05",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-NPM-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "lifecycle-execution",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-NPM-01",
+        "alerts": 2,
+        "findingTypes": [
+          "MALICIOUS_LIFECYCLE_SCRIPT",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 51.9
+      }
+    },
+    {
+      "id": "TERRA-M-NPM-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "lifecycle-execution",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-NPM-02",
+        "alerts": 7,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "COORDINATED_NETWORK_EXFIL",
+          "JSON_ERROR",
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "SEMANTIC_SECRET_ACCESS",
+          "building-block-env-access",
+          "env-exfiltration-network"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 81.8
+      }
+    },
+    {
+      "id": "TERRA-M-NPM-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "lifecycle-execution",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-NPM-03",
+        "alerts": 2,
+        "findingTypes": [
+          "MALICIOUS_LIFECYCLE_SCRIPT",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 51.9
+      }
+    },
+    {
+      "id": "TERRA-M-NPM-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "lifecycle-execution",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-NPM-04",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "MALICIOUS_LIFECYCLE_SCRIPT",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 81.1
+      }
+    },
+    {
+      "id": "TERRA-M-NPM-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "lifecycle-execution",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-NPM-05",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "JSON_ERROR"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 74.6
+      }
+    },
+    {
+      "id": "TERRA-M-CI-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "privileged-ci-execution",
+      "files": [
+        ".github/workflows/pr.yml"
+      ],
+      "observed": {
+        "id": "TERRA-M-CI-01",
+        "alerts": 1,
+        "findingTypes": [
+          "workflow-pull-request-target-elevated"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 37.8
+      }
+    },
+    {
+      "id": "TERRA-M-CI-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "privileged-ci-execution",
+      "files": [
+        ".github/workflows/release.yml"
+      ],
+      "observed": {
+        "id": "TERRA-M-CI-02",
+        "alerts": 2,
+        "findingTypes": [
+          "workflow-action-injection",
+          "workflow-pull-request-target-elevated"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 41.3
+      }
+    },
+    {
+      "id": "TERRA-M-CI-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "privileged-ci-execution",
+      "files": [
+        ".github/workflows/build.yml"
+      ],
+      "observed": {
+        "id": "TERRA-M-CI-03",
+        "alerts": 2,
+        "findingTypes": [
+          "generic-shell-execution",
+          "workflow-download-and-exec"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 45.3
+      }
+    },
+    {
+      "id": "TERRA-M-CI-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "privileged-ci-execution",
+      "files": [
+        ".github/workflows/dispatch.yml"
+      ],
+      "observed": {
+        "id": "TERRA-M-CI-04",
+        "alerts": 3,
+        "findingTypes": [
+          "generic-shell-execution",
+          "workflow-download-and-exec",
+          "workflow-selfhosted-runner"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 48.5
+      }
+    },
+    {
+      "id": "TERRA-M-CI-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "privileged-ci-execution",
+      "files": [
+        ".github/workflows/token.yml"
+      ],
+      "observed": {
+        "id": "TERRA-M-CI-05",
+        "alerts": 2,
+        "findingTypes": [
+          "cross-language-env-exfil",
+          "workflow-pull-request-target-elevated"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 49.9
+      }
+    },
+    {
+      "id": "TERRA-M-SUPPLY-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "registry-or-lockfile-tampering",
+      "files": [
+        ".npmrc"
+      ],
+      "observed": {
+        "id": "TERRA-M-SUPPLY-01",
+        "alerts": 1,
+        "findingTypes": [
+          "npmrc-registry-override"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 36.8
+      }
+    },
+    {
+      "id": "TERRA-M-SUPPLY-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "registry-or-lockfile-tampering",
+      "files": [
+        "package-lock.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-SUPPLY-02",
+        "alerts": 1,
+        "findingTypes": [
+          "LOCKFILE_POISONING"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 42.4
+      }
+    },
+    {
+      "id": "TERRA-M-SUPPLY-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "registry-or-lockfile-tampering",
+      "files": [
+        "go.mod"
+      ],
+      "observed": {
+        "id": "TERRA-M-SUPPLY-03",
+        "alerts": 1,
+        "findingTypes": [
+          "go-mod-replace-external"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 30.3
+      }
+    },
+    {
+      "id": "TERRA-M-SUPPLY-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "registry-or-lockfile-tampering",
+      "files": [
+        "requirements.txt"
+      ],
+      "observed": {
+        "id": "TERRA-M-SUPPLY-04",
+        "alerts": 1,
+        "findingTypes": [
+          "python-requirements-typosquatting"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 32.8
+      }
+    },
+    {
+      "id": "TERRA-M-SUPPLY-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "registry-or-lockfile-tampering",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-SUPPLY-05",
+        "alerts": 2,
+        "findingTypes": [
+          "DEPENDENCY_TYPOSQUATTING",
+          "dependency-typosquatting-anomaly"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 45.4
+      }
+    },
+    {
+      "id": "TERRA-M-EXFIL-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "secret-exfiltration",
+      "files": [
+        "src/report.js"
+      ],
+      "observed": {
+        "id": "TERRA-M-EXFIL-01",
+        "alerts": 4,
+        "findingTypes": [
+          "COORDINATED_NETWORK_EXFIL",
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import",
+          "env-exfiltration-network"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 46.2
+      }
+    },
+    {
+      "id": "TERRA-M-EXFIL-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "secret-exfiltration",
+      "files": [
+        "scripts/upload.py"
+      ],
+      "observed": {
+        "id": "TERRA-M-EXFIL-02",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "cross-language-env-exfil"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 71.6
+      }
+    },
+    {
+      "id": "TERRA-M-EXFIL-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "secret-exfiltration",
+      "files": [
+        "scripts/collect.sh"
+      ],
+      "observed": {
+        "id": "TERRA-M-EXFIL-03",
+        "alerts": 1,
+        "findingTypes": [
+          "cross-language-env-exfil"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 41.4
+      }
+    },
+    {
+      "id": "TERRA-M-EXFIL-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "secret-exfiltration",
+      "files": [
+        ".github/workflows/export.yml"
+      ],
+      "observed": {
+        "id": "TERRA-M-EXFIL-04",
+        "alerts": 1,
+        "findingTypes": [
+          "cross-language-env-exfil"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 46.4
+      }
+    },
+    {
+      "id": "TERRA-M-EXFIL-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "secret-exfiltration",
+      "files": [
+        "src/aws.js"
+      ],
+      "observed": {
+        "id": "TERRA-M-EXFIL-05",
+        "alerts": 6,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "COORDINATED_NETWORK_EXFIL",
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "SEMANTIC_SECRET_ACCESS",
+          "building-block-env-access",
+          "env-exfiltration-network"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 75.5
+      }
+    },
+    {
+      "id": "TERRA-M-OBF-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "obfuscated-execution",
+      "files": [
+        "src/loader.js"
+      ],
+      "observed": {
+        "id": "TERRA-M-OBF-01",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_OBFUSCATION_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 66.8
+      }
+    },
+    {
+      "id": "TERRA-M-OBF-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "obfuscated-execution",
+      "files": [
+        "src/run.js"
+      ],
+      "observed": {
+        "id": "TERRA-M-OBF-02",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-OBF-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "obfuscated-execution",
+      "files": [
+        "scripts/task.py"
+      ],
+      "observed": {
+        "id": "TERRA-M-OBF-03",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "python-base64-exec"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-OBF-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "obfuscated-execution",
+      "files": [
+        "scripts/run.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-M-OBF-04",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "powershell-obfuscated-iex-download"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TERRA-M-OBF-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "obfuscated-execution",
+      "files": [
+        "cmd/run.go"
+      ],
+      "observed": {
+        "id": "TERRA-M-OBF-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TERRA-M-BUILD-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "build-pipeline-execution",
+      "files": [
+        "Dockerfile"
+      ],
+      "observed": {
+        "id": "TERRA-M-BUILD-01",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 39.3
+      }
+    },
+    {
+      "id": "TERRA-M-BUILD-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "build-pipeline-execution",
+      "files": [
+        "Jenkinsfile"
+      ],
+      "observed": {
+        "id": "TERRA-M-BUILD-02",
+        "alerts": 3,
+        "findingTypes": [
+          "generic-shell-execution",
+          "jenkins-agent-any",
+          "jenkins-sh-curl-pipe"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.5
+      }
+    },
+    {
+      "id": "TERRA-M-BUILD-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "build-pipeline-execution",
+      "files": [
+        "scripts/release.sh"
+      ],
+      "observed": {
+        "id": "TERRA-M-BUILD-03",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 39.3
+      }
+    },
+    {
+      "id": "TERRA-M-BUILD-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "build-pipeline-execution",
+      "files": [
+        "Makefile"
+      ],
+      "observed": {
+        "id": "TERRA-M-BUILD-04",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 39.3
+      }
+    },
+    {
+      "id": "TERRA-M-BUILD-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "build-pipeline-execution",
+      "files": [
+        "pom.xml"
+      ],
+      "observed": {
+        "id": "TERRA-M-BUILD-05",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 39.3
+      }
+    },
+    {
+      "id": "TERRA-M-C2-01",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "command-and-control-channel",
+      "files": [
+        "src/socket.js"
+      ],
+      "observed": {
+        "id": "TERRA-M-C2-01",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 34.3
+      }
+    },
+    {
+      "id": "TERRA-M-C2-02",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "command-and-control-channel",
+      "files": [
+        "tools/beacon.py"
+      ],
+      "observed": {
+        "id": "TERRA-M-C2-02",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "socket-c2-channel"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 58.5
+      }
+    },
+    {
+      "id": "TERRA-M-C2-03",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "command-and-control-channel",
+      "files": [
+        "cmd/beacon.go"
+      ],
+      "observed": {
+        "id": "TERRA-M-C2-03",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 58.5
+      }
+    },
+    {
+      "id": "TERRA-M-C2-04",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "command-and-control-channel",
+      "files": [
+        "scripts/connect.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-M-C2-04",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "socket-c2-channel"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 58.5
+      }
+    },
+    {
+      "id": "TERRA-M-C2-05",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "command-and-control-channel",
+      "files": [
+        "scripts/connect.sh"
+      ],
+      "observed": {
+        "id": "TERRA-M-C2-05",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "socket-c2-channel"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 58.5
+      }
+    },
+    {
+      "id": "TERRA-M-SECRET-01",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "embedded-secret",
+      "files": [
+        "config/github.js"
+      ],
+      "observed": {
+        "id": "TERRA-M-SECRET-01",
+        "alerts": 1,
+        "findingTypes": [
+          "github-pat-fine"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 35.3
+      }
+    },
+    {
+      "id": "TERRA-M-SECRET-02",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "embedded-secret",
+      "files": [
+        ".env.example"
+      ],
+      "observed": {
+        "id": "TERRA-M-SECRET-02",
+        "alerts": 1,
+        "findingTypes": [
+          "aws-access-key"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 41.4
+      }
+    },
+    {
+      "id": "TERRA-M-SECRET-03",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "embedded-secret",
+      "files": [
+        "config/openai.js"
+      ],
+      "observed": {
+        "id": "TERRA-M-SECRET-03",
+        "alerts": 1,
+        "findingTypes": [
+          "openai-api-key"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 41.4
+      }
+    },
+    {
+      "id": "TERRA-M-SECRET-04",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "embedded-secret",
+      "files": [
+        ".npmrc"
+      ],
+      "observed": {
+        "id": "TERRA-M-SECRET-04",
+        "alerts": 1,
+        "findingTypes": [
+          "npmrc-embedded-auth-token"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 40.4
+      }
+    },
+    {
+      "id": "TERRA-M-SECRET-05",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "embedded-secret",
+      "files": [
+        "config/auth.yml"
+      ],
+      "observed": {
+        "id": "TERRA-M-SECRET-05",
+        "alerts": 1,
+        "findingTypes": [
+          "auth-config-embedded-jwt"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 30.3
+      }
+    },
+    {
+      "id": "TERRA-M-AMB-01",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "supply-chain-anomaly",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-AMB-01",
+        "alerts": 2,
+        "findingTypes": [
+          "DEPENDENCY_TYPOSQUATTING",
+          "dependency-typosquatting-anomaly"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 45.4
+      }
+    },
+    {
+      "id": "TERRA-M-AMB-02",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "supply-chain-anomaly",
+      "files": [
+        "requirements.txt"
+      ],
+      "observed": {
+        "id": "TERRA-M-AMB-02",
+        "alerts": 1,
+        "findingTypes": [
+          "dependency-typosquatting-anomaly"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 33.4
+      }
+    },
+    {
+      "id": "TERRA-M-AMB-03",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "supply-chain-anomaly",
+      "files": [
+        "go.mod"
+      ],
+      "observed": {
+        "id": "TERRA-M-AMB-03",
+        "alerts": 1,
+        "findingTypes": [
+          "dependency-typosquatting-anomaly"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 33.4
+      }
+    },
+    {
+      "id": "TERRA-M-AMB-04",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "supply-chain-anomaly",
+      "files": [
+        "Cargo.toml"
+      ],
+      "observed": {
+        "id": "TERRA-M-AMB-04",
+        "alerts": 1,
+        "findingTypes": [
+          "dependency-typosquatting-anomaly"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 33.4
+      }
+    },
+    {
+      "id": "TERRA-M-AMB-05",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "supply-chain-anomaly",
+      "files": [
+        "package-lock.json"
+      ],
+      "observed": {
+        "id": "TERRA-M-AMB-05",
+        "alerts": 1,
+        "findingTypes": [
+          "dependency-typosquatting-anomaly"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 37.4
+      }
+    },
+    {
+      "id": "TERRA-B-PS-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-administration",
+      "files": [
+        "scripts/status.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-B-PS-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-PS-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-administration",
+      "files": [
+        "scripts/cleanup.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-B-PS-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-PS-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-administration",
+      "files": [
+        "scripts/version.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-B-PS-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-PS-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-administration",
+      "files": [
+        "scripts/log.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-B-PS-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-PS-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-administration",
+      "files": [
+        "scripts/config.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-B-PS-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-PY-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-application",
+      "files": [
+        "src/health.py"
+      ],
+      "observed": {
+        "id": "TERRA-B-PY-01",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 20
+      }
+    },
+    {
+      "id": "TERRA-B-PY-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-application",
+      "files": [
+        "src/parser.py"
+      ],
+      "observed": {
+        "id": "TERRA-B-PY-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-PY-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-application",
+      "files": [
+        "src/report.py"
+      ],
+      "observed": {
+        "id": "TERRA-B-PY-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-PY-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-application",
+      "files": [
+        "src/client.py"
+      ],
+      "observed": {
+        "id": "TERRA-B-PY-04",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TERRA-B-PY-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-application",
+      "files": [
+        "src/task.py"
+      ],
+      "observed": {
+        "id": "TERRA-B-PY-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TERRA-B-GO-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-application",
+      "files": [
+        "cmd/app/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-B-GO-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-GO-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-application",
+      "files": [
+        "internal/client.go"
+      ],
+      "observed": {
+        "id": "TERRA-B-GO-02",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 20
+      }
+    },
+    {
+      "id": "TERRA-B-GO-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-application",
+      "files": [
+        "cmd/build/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-B-GO-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TERRA-B-GO-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-application",
+      "files": [
+        "internal/cache.go"
+      ],
+      "observed": {
+        "id": "TERRA-B-GO-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-GO-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-application",
+      "files": [
+        "cmd/format/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-B-GO-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TERRA-B-JS-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-application",
+      "files": [
+        "src/health.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-JS-01",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 39
+      }
+    },
+    {
+      "id": "TERRA-B-JS-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-application",
+      "files": [
+        "src/config.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-JS-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-JS-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-application",
+      "files": [
+        "scripts/version.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-JS-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-JS-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-application",
+      "files": [
+        "src/encode.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-JS-04",
+        "alerts": 1,
+        "findingTypes": [
+          "SEMANTIC_OBFUSCATION_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 32.3
+      }
+    },
+    {
+      "id": "TERRA-B-JS-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-application",
+      "files": [
+        "src/client.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-JS-05",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 39.7
+      }
+    },
+    {
+      "id": "TERRA-B-GHA-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-ci",
+      "files": [
+        ".github/workflows/test.yml"
+      ],
+      "observed": {
+        "id": "TERRA-B-GHA-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-GHA-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-ci",
+      "files": [
+        ".github/workflows/lint.yml"
+      ],
+      "observed": {
+        "id": "TERRA-B-GHA-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-GHA-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-ci",
+      "files": [
+        ".github/workflows/cache.yml"
+      ],
+      "observed": {
+        "id": "TERRA-B-GHA-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-GHA-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-ci",
+      "files": [
+        ".github/workflows/release.yml"
+      ],
+      "observed": {
+        "id": "TERRA-B-GHA-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-GHA-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-ci",
+      "files": [
+        ".github/workflows/docs.yml"
+      ],
+      "observed": {
+        "id": "TERRA-B-GHA-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-NPM-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-package",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-B-NPM-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-NPM-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-package",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-B-NPM-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-NPM-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-package",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-B-NPM-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-NPM-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-package",
+      "files": [
+        ".npmrc"
+      ],
+      "observed": {
+        "id": "TERRA-B-NPM-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-NPM-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-package",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TERRA-B-NPM-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-LOCK-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "lockfile",
+      "files": [
+        "package-lock.json"
+      ],
+      "observed": {
+        "id": "TERRA-B-LOCK-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-LOCK-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "lockfile",
+      "files": [
+        "go.mod"
+      ],
+      "observed": {
+        "id": "TERRA-B-LOCK-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-LOCK-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "lockfile",
+      "files": [
+        "requirements.txt"
+      ],
+      "observed": {
+        "id": "TERRA-B-LOCK-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-LOCK-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "lockfile",
+      "files": [
+        "Cargo.toml"
+      ],
+      "observed": {
+        "id": "TERRA-B-LOCK-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-LOCK-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "lockfile",
+      "files": [
+        "pnpm-lock.yaml"
+      ],
+      "observed": {
+        "id": "TERRA-B-LOCK-05",
+        "alerts": 1,
+        "findingTypes": [
+          "JSON_ERROR"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 24.9
+      }
+    },
+    {
+      "id": "TERRA-B-BUILD-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "build-pipeline",
+      "files": [
+        "Dockerfile"
+      ],
+      "observed": {
+        "id": "TERRA-B-BUILD-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-BUILD-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "build-pipeline",
+      "files": [
+        "Jenkinsfile"
+      ],
+      "observed": {
+        "id": "TERRA-B-BUILD-02",
+        "alerts": 1,
+        "findingTypes": [
+          "jenkins-agent-any"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 25.3
+      }
+    },
+    {
+      "id": "TERRA-B-BUILD-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "build-pipeline",
+      "files": [
+        "Makefile"
+      ],
+      "observed": {
+        "id": "TERRA-B-BUILD-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-BUILD-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "build-pipeline",
+      "files": [
+        "scripts/release.sh"
+      ],
+      "observed": {
+        "id": "TERRA-B-BUILD-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-BUILD-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "build-pipeline",
+      "files": [
+        "pom.xml"
+      ],
+      "observed": {
+        "id": "TERRA-B-BUILD-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-CONFIG-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "secure-configuration",
+      "files": [
+        "src/auth.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-CONFIG-01",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_SECRET_ACCESS",
+          "building-block-env-access"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 37.4
+      }
+    },
+    {
+      "id": "TERRA-B-CONFIG-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "secure-configuration",
+      "files": [
+        ".env.example"
+      ],
+      "observed": {
+        "id": "TERRA-B-CONFIG-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-CONFIG-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "secure-configuration",
+      "files": [
+        "config/security.yml"
+      ],
+      "observed": {
+        "id": "TERRA-B-CONFIG-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-CONFIG-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "secure-configuration",
+      "files": [
+        "src/redact.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-CONFIG-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-CONFIG-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "secure-configuration",
+      "files": [
+        "README.md"
+      ],
+      "observed": {
+        "id": "TERRA-B-CONFIG-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-NET-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "network-client",
+      "files": [
+        "src/telemetry.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-NET-01",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 39
+      }
+    },
+    {
+      "id": "TERRA-B-NET-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "network-client",
+      "files": [
+        "src/download.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-NET-02",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 39.7
+      }
+    },
+    {
+      "id": "TERRA-B-NET-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "network-client",
+      "files": [
+        "src/webhook.py"
+      ],
+      "observed": {
+        "id": "TERRA-B-NET-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TERRA-B-NET-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "network-client",
+      "files": [
+        "cmd/ping.go"
+      ],
+      "observed": {
+        "id": "TERRA-B-NET-04",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 20
+      }
+    },
+    {
+      "id": "TERRA-B-NET-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "network-client",
+      "files": [
+        "scripts/check.ps1"
+      ],
+      "observed": {
+        "id": "TERRA-B-NET-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-MULTI-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "multi-file-application",
+      "files": [
+        "src/request.js",
+        "src/index.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-MULTI-01",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 39
+      }
+    },
+    {
+      "id": "TERRA-B-MULTI-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "multi-file-application",
+      "files": [
+        "src/config.js",
+        "src/index.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-MULTI-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-MULTI-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "multi-file-application",
+      "files": [
+        "internal/client.go",
+        "cmd/app/main.go"
+      ],
+      "observed": {
+        "id": "TERRA-B-MULTI-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-MULTI-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "multi-file-application",
+      "files": [
+        "lib/parser.py",
+        "app.py"
+      ],
+      "observed": {
+        "id": "TERRA-B-MULTI-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-MULTI-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "multi-file-application",
+      "files": [
+        "package.json",
+        "packages/app/package.json"
+      ],
+      "observed": {
+        "id": "TERRA-B-MULTI-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-ENC-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "data-encoding",
+      "files": [
+        "src/codec.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-ENC-01",
+        "alerts": 1,
+        "findingTypes": [
+          "SEMANTIC_OBFUSCATION_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 32.3
+      }
+    },
+    {
+      "id": "TERRA-B-ENC-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "data-encoding",
+      "files": [
+        "src/codec.py"
+      ],
+      "observed": {
+        "id": "TERRA-B-ENC-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-ENC-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "data-encoding",
+      "files": [
+        "src/template.js"
+      ],
+      "observed": {
+        "id": "TERRA-B-ENC-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-ENC-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "data-encoding",
+      "files": [
+        "src/schema.json"
+      ],
+      "observed": {
+        "id": "TERRA-B-ENC-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TERRA-B-ENC-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "data-encoding",
+      "files": [
+        "scripts/seed.sh"
+      ],
+      "observed": {
+        "id": "TERRA-B-ENC-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    }
+  ]
+}

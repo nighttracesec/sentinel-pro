@@ -1,0 +1,522 @@
+{
+  "baseline": {
+    "label": "BASELINE (no changes)",
+    "results": [
+      {
+        "id": "ben-01",
+        "label": "benign",
+        "category": "npm-v3-official",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 18
+      },
+      {
+        "id": "ben-02",
+        "label": "benign",
+        "category": "npm-v2-official",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 2
+      },
+      {
+        "id": "ben-03",
+        "label": "benign",
+        "category": "npm-v1-legacy",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 1
+      },
+      {
+        "id": "ben-04",
+        "label": "benign",
+        "category": "enterprise-registry",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 1
+      },
+      {
+        "id": "ben-05",
+        "label": "benign",
+        "category": "monorepo-workspace",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 0
+      },
+      {
+        "id": "ben-06",
+        "label": "benign",
+        "category": "yarn-resolved",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 1
+      },
+      {
+        "id": "ben-07",
+        "label": "benign",
+        "category": "git-dependency",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 0
+      },
+      {
+        "id": "ben-08",
+        "label": "benign",
+        "category": "tarball-local",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 0
+      },
+      {
+        "id": "ben-09",
+        "label": "benign",
+        "category": "has-install-script",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 1
+      },
+      {
+        "id": "ben-10",
+        "label": "benign",
+        "category": "scoped-package",
+        "alerts": 0,
+        "types": [],
+        "riskLevels": [],
+        "latencyMs": 0
+      },
+      {
+        "id": "mal-01",
+        "label": "malicious",
+        "category": "http-resolved",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "mal-02",
+        "label": "malicious",
+        "category": "no-integrity",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "mal-03",
+        "label": "malicious",
+        "category": "registry-substitution",
+        "alerts": 1,
+        "types": [
+          "SUSPICIOUS_LOCKFILE_ENTRY"
+        ],
+        "riskLevels": [
+          7
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "mal-04",
+        "label": "malicious",
+        "category": "transitive-malicious",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "mal-05",
+        "label": "malicious",
+        "category": "http-install-script",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "mal-06",
+        "label": "malicious",
+        "category": "v2-http-resolved",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "mal-07",
+        "label": "malicious",
+        "category": "git-redirect",
+        "alerts": 1,
+        "types": [
+          "SUSPICIOUS_LOCKFILE_ENTRY"
+        ],
+        "riskLevels": [
+          4
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "mal-08",
+        "label": "malicious",
+        "category": "multiple-malicious",
+        "alerts": 2,
+        "types": [
+          "LOCKFILE_POISONING",
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10,
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "mal-09",
+        "label": "malicious",
+        "category": "file-protocol",
+        "alerts": 1,
+        "types": [
+          "SUSPICIOUS_LOCKFILE_ENTRY"
+        ],
+        "riskLevels": [
+          4
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "mal-10",
+        "label": "malicious",
+        "category": "http-no-integrity",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "mut-01",
+        "label": "malicious",
+        "category": "mutation-http-to-https-proxy",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "mut-02",
+        "label": "malicious",
+        "category": "mutation-obfuscated-url",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "mut-03",
+        "label": "malicious",
+        "category": "mutation-subdomain",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "mut-04",
+        "label": "malicious",
+        "category": "mutation-trailing-slash",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "mut-05",
+        "label": "malicious",
+        "category": "mutation-encoded-url",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "eva-01",
+        "label": "malicious",
+        "category": "evasion-comment-in-json",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "eva-02",
+        "label": "malicious",
+        "category": "evasion-extra-fields",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      },
+      {
+        "id": "eva-03",
+        "label": "malicious",
+        "category": "evasion-http-in-comment",
+        "alerts": 1,
+        "types": [
+          "SUSPICIOUS_LOCKFILE_ENTRY"
+        ],
+        "riskLevels": [
+          4
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "eva-04",
+        "label": "malicious",
+        "category": "evasion-split-fields",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 1
+      },
+      {
+        "id": "eva-05",
+        "label": "malicious",
+        "category": "evasion-nested-malicious",
+        "alerts": 1,
+        "types": [
+          "LOCKFILE_POISONING"
+        ],
+        "riskLevels": [
+          10
+        ],
+        "latencyMs": 0
+      }
+    ],
+    "metrics": {
+      "tp": 20,
+      "fn": 0,
+      "fp": 0,
+      "tn": 10,
+      "recall": 100,
+      "fpr": 0,
+      "precision": 100,
+      "avgLatency": 1.1333333333333333,
+      "totalLatency": 35
+    }
+  },
+  "corpus": [
+    {
+      "id": "ben-01",
+      "label": "benign",
+      "category": "npm-v3-official"
+    },
+    {
+      "id": "ben-02",
+      "label": "benign",
+      "category": "npm-v2-official"
+    },
+    {
+      "id": "ben-03",
+      "label": "benign",
+      "category": "npm-v1-legacy"
+    },
+    {
+      "id": "ben-04",
+      "label": "benign",
+      "category": "enterprise-registry"
+    },
+    {
+      "id": "ben-05",
+      "label": "benign",
+      "category": "monorepo-workspace"
+    },
+    {
+      "id": "ben-06",
+      "label": "benign",
+      "category": "yarn-resolved"
+    },
+    {
+      "id": "ben-07",
+      "label": "benign",
+      "category": "git-dependency"
+    },
+    {
+      "id": "ben-08",
+      "label": "benign",
+      "category": "tarball-local"
+    },
+    {
+      "id": "ben-09",
+      "label": "benign",
+      "category": "has-install-script"
+    },
+    {
+      "id": "ben-10",
+      "label": "benign",
+      "category": "scoped-package"
+    },
+    {
+      "id": "mal-01",
+      "label": "malicious",
+      "category": "http-resolved"
+    },
+    {
+      "id": "mal-02",
+      "label": "malicious",
+      "category": "no-integrity"
+    },
+    {
+      "id": "mal-03",
+      "label": "malicious",
+      "category": "registry-substitution"
+    },
+    {
+      "id": "mal-04",
+      "label": "malicious",
+      "category": "transitive-malicious"
+    },
+    {
+      "id": "mal-05",
+      "label": "malicious",
+      "category": "http-install-script"
+    },
+    {
+      "id": "mal-06",
+      "label": "malicious",
+      "category": "v2-http-resolved"
+    },
+    {
+      "id": "mal-07",
+      "label": "malicious",
+      "category": "git-redirect"
+    },
+    {
+      "id": "mal-08",
+      "label": "malicious",
+      "category": "multiple-malicious"
+    },
+    {
+      "id": "mal-09",
+      "label": "malicious",
+      "category": "file-protocol"
+    },
+    {
+      "id": "mal-10",
+      "label": "malicious",
+      "category": "http-no-integrity"
+    },
+    {
+      "id": "mut-01",
+      "label": "malicious",
+      "category": "mutation-http-to-https-proxy"
+    },
+    {
+      "id": "mut-02",
+      "label": "malicious",
+      "category": "mutation-obfuscated-url"
+    },
+    {
+      "id": "mut-03",
+      "label": "malicious",
+      "category": "mutation-subdomain"
+    },
+    {
+      "id": "mut-04",
+      "label": "malicious",
+      "category": "mutation-trailing-slash"
+    },
+    {
+      "id": "mut-05",
+      "label": "malicious",
+      "category": "mutation-encoded-url"
+    },
+    {
+      "id": "eva-01",
+      "label": "malicious",
+      "category": "evasion-comment-in-json"
+    },
+    {
+      "id": "eva-02",
+      "label": "malicious",
+      "category": "evasion-extra-fields"
+    },
+    {
+      "id": "eva-03",
+      "label": "malicious",
+      "category": "evasion-http-in-comment"
+    },
+    {
+      "id": "eva-04",
+      "label": "malicious",
+      "category": "evasion-split-fields"
+    },
+    {
+      "id": "eva-05",
+      "label": "malicious",
+      "category": "evasion-nested-malicious"
+    }
+  ]
+}

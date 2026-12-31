@@ -1,0 +1,26 @@
+{
+  "nameMutation": {
+    "namePassed": 100,
+    "total": 100,
+    "passRate": 100,
+    "status": "PASS"
+  },
+  "filenameMutation": {
+    "filenamePassed": 100,
+    "total": 100,
+    "passRate": 100,
+    "status": "PASS"
+  },
+  "semanticMutation": {
+    "semanticPassed": 57,
+    "total": 60,
+    "passRate": 95,
+    "status": "PASS"
+  },
+  "counterfactual": {
+    "sinkDrop": true,
+    "benignInvariance": true,
+    "status": "PASS"
+  },
+  "allPassed": true
+}

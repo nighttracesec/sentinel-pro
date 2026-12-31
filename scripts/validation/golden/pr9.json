@@ -1,0 +1,36 @@
+{
+  "pr": 9,
+  "branch": "fix/dependency-resolution",
+  "title": "postinstall curl-to-bash in package.json",
+  "scanner": "Cloud PRScannerService (pre-unification)",
+  "engineVersion": 2,
+  "generatedBy": "scripts/validation/update_golden.ts",
+  "generatedAt": "2026-07-31T05:55:32.799Z",
+  "expectedFindings": [
+    {
+      "type": "SHELL_PIVOT",
+      "_file": "package.json",
+      "line_number": 10,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "Download-and-execute shell pivot pattern detected."
+    }
+  ],
+  "adaptiveEngineFindings": [],
+  "totalFindingCount": 1,
+  "severityDistribution": {
+    "CRITICAL": 1,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0,
+    "INFO": 0
+  },
+  "riskScore": 100,
+  "performance": {
+    "timeMs": 0.25,
+    "rssMb": 0,
+    "heapMb": 0.02,
+    "files": 1,
+    "loc": 2
+  }
+}

@@ -1,0 +1,11 @@
+﻿name: Backup
+
+on:
+  workflow_dispatch:
+
+jobs:
+  backup:
+    if: false
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo disabled

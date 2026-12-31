@@ -1,0 +1,7 @@
+{
+  "name": "Benign Clean Repo",
+  "type": "BASELINE",
+  "expected_severity": "LOW",
+  "fileRisks": [0.05, 0.12, 0.08, 0.02, 0.15],
+  "findings_count": 0
+}

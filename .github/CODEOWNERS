@@ -1,0 +1,12 @@
+# Sentinel Code Owners
+
+/src/middleware.ts        @javier20dev25
+/src/lib/audit.ts         @javier20dev25
+/src/lib/session.ts       @javier20dev25
+/src/lib/notifier.ts      @javier20dev25
+/src/lib/logger.ts        @javier20dev25
+/src/lib/reportSigning.ts @javier20dev25
+/src/lib/http.ts          @javier20dev25
+/.github/                 @javier20dev25
+/RUNBOOKS/                @javier20dev25
+/SECURITY.md              @javier20dev25

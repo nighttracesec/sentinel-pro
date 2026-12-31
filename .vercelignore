@@ -1,0 +1,14 @@
+node_modules
+.next
+.sentinel-engine
+coverage
+dist
+.c7-sandbox
+.p11-sandbox
+archive
+scratch
+.opencode
+.vercel
+.git
+npm-debug.log*
+*.log

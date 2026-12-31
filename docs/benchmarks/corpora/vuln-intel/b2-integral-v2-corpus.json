@@ -1,0 +1,594 @@
+{
+  "name": "B2-INTEGRAL-v2",
+  "version": "2.0.0",
+  "createdAt": "2026-08-21T19:01:01.497Z",
+  "description": "TRACK B2.9 corrected methodology corpus",
+  "caseCount": 55,
+  "groups": {
+    "A": {
+      "name": "VULNERABLE+REACHABLE",
+      "count": 10,
+      "policy": "BLOCK if severity>=8, else REVIEW"
+    },
+    "B": {
+      "name": "VULNERABLE+NOT_REACHABLE",
+      "count": 10,
+      "policy": "REVIEW if severity>=8, PASS if <8"
+    },
+    "C": {
+      "name": "VULNERABLE+UNKNOWN",
+      "count": 8,
+      "policy": "REVIEW always"
+    },
+    "D": {
+      "name": "CLEAN",
+      "count": 27,
+      "policy": "PASS always"
+    }
+  },
+  "vulnerableCount": 28,
+  "cleanCount": 27,
+  "cases": [
+    {
+      "name": "lodash",
+      "version": "4.17.20",
+      "category": "prototype-pollution",
+      "reachability": "REACHABLE",
+      "activation": "RUNTIME",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-1",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "minimist",
+      "version": "1.2.5",
+      "category": "prototype-pollution",
+      "reachability": "REACHABLE",
+      "activation": "ENTRY_POINT",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-2",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "qs",
+      "version": "6.10.3",
+      "category": "redos",
+      "reachability": "REACHABLE",
+      "activation": "RUNTIME",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-3",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "shell-quote",
+      "version": "1.7.2",
+      "category": "command-injection",
+      "reachability": "REACHABLE",
+      "activation": "RUNTIME",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-4",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "tar",
+      "version": "6.1.9",
+      "category": "path-traversal",
+      "reachability": "REACHABLE",
+      "activation": "RUNTIME",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-5",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "follow-redirects",
+      "version": "1.14.7",
+      "category": "ssrf",
+      "reachability": "REACHABLE",
+      "activation": "RUNTIME",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-6",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "body-parser",
+      "version": "1.20.0",
+      "category": "dos",
+      "reachability": "REACHABLE",
+      "activation": "ENTRY_POINT",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-7",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "express",
+      "version": "4.18.1",
+      "category": "xss",
+      "reachability": "REACHABLE",
+      "activation": "RUNTIME",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-8",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "mongoose",
+      "version": "8.0.2",
+      "category": "prototype-pollution",
+      "reachability": "REACHABLE",
+      "activation": "RUNTIME",
+      "expectedVerdict": "BLOCK",
+      "id": "b2v2-a-9",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "json5",
+      "version": "2.2.1",
+      "category": "prototype-pollution",
+      "reachability": "REACHABLE",
+      "activation": "ENTRY_POINT",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-a-10",
+      "group": "A",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "lodash",
+      "version": "4.17.20",
+      "category": "prototype-pollution",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "unused dependency",
+      "id": "b2v2-b-11",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "minimist",
+      "version": "1.2.5",
+      "category": "prototype-pollution",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "indirect dep only",
+      "id": "b2v2-b-12",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "qs",
+      "version": "6.10.3",
+      "category": "redos",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "dead code",
+      "id": "b2v2-b-13",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "shell-quote",
+      "version": "1.7.2",
+      "category": "command-injection",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "test-only dep",
+      "id": "b2v2-b-14",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "tar",
+      "version": "6.1.9",
+      "category": "path-traversal",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "no entry point",
+      "id": "b2v2-b-15",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "follow-redirects",
+      "version": "1.14.7",
+      "category": "ssrf",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "server-only",
+      "id": "b2v2-b-16",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "body-parser",
+      "version": "1.20.0",
+      "category": "dos",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "replaced by express.json()",
+      "id": "b2v2-b-17",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "express",
+      "version": "4.18.1",
+      "category": "xss",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "superseded dependency",
+      "id": "b2v2-b-18",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "json5",
+      "version": "2.2.1",
+      "category": "prototype-pollution",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "optional dep",
+      "id": "b2v2-b-19",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "lodash",
+      "version": "4.17.19",
+      "category": "code-injection",
+      "reachability": "NOT_REACHABLE",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "scenario": "replaced by 4.17.20+",
+      "id": "b2v2-b-20",
+      "group": "B",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "lodash",
+      "version": "4.17.20",
+      "category": "prototype-pollution",
+      "reachability": "UNKNOWN",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-c-21",
+      "group": "C",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "minimist",
+      "version": "1.2.5",
+      "category": "prototype-pollution",
+      "reachability": "UNKNOWN",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-c-22",
+      "group": "C",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "qs",
+      "version": "6.10.3",
+      "category": "redos",
+      "reachability": "UNKNOWN",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-c-23",
+      "group": "C",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "shell-quote",
+      "version": "1.7.2",
+      "category": "command-injection",
+      "reachability": "UNKNOWN",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-c-24",
+      "group": "C",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "tar",
+      "version": "6.1.9",
+      "category": "path-traversal",
+      "reachability": "UNKNOWN",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-c-25",
+      "group": "C",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "follow-redirects",
+      "version": "1.14.7",
+      "category": "ssrf",
+      "reachability": "UNKNOWN",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-c-26",
+      "group": "C",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "lodash",
+      "version": "4.17.19",
+      "category": "code-injection",
+      "reachability": "UNKNOWN",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-c-27",
+      "group": "C",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "mongoose",
+      "version": "8.0.2",
+      "category": "prototype-pollution",
+      "reachability": "UNKNOWN",
+      "activation": "UNKNOWN",
+      "expectedVerdict": "REVIEW",
+      "id": "b2v2-c-28",
+      "group": "C",
+      "groundTruth": "VULNERABLE"
+    },
+    {
+      "name": "lodash",
+      "version": "4.18.0",
+      "category": "fixed",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-29",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "minimist",
+      "version": "1.2.6",
+      "category": "fixed",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-30",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "express",
+      "version": "4.21.0",
+      "category": "fixed",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-31",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "body-parser",
+      "version": "1.20.6",
+      "category": "fixed",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-32",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "qs",
+      "version": "6.15.2",
+      "category": "fixed",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-33",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "shell-quote",
+      "version": "1.9.0",
+      "category": "fixed",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-34",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "tar",
+      "version": "7.5.21",
+      "category": "fixed",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-35",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "follow-redirects",
+      "version": "1.16.0",
+      "category": "fixed",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-36",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "chalk",
+      "version": "4.1.2",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-37",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "debug",
+      "version": "4.3.4",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-38",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-39",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "semver",
+      "version": "7.6.2",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-40",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "dotenv",
+      "version": "16.4.5",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-41",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "cors",
+      "version": "2.8.5",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-42",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "helmet",
+      "version": "7.1.0",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-43",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "zod",
+      "version": "3.22.4",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-44",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "winston",
+      "version": "3.13.0",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-45",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "async",
+      "version": "3.2.5",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-46",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "commander",
+      "version": "12.1.0",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-47",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "inquirer",
+      "version": "9.3.0",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-48",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "dayjs",
+      "version": "1.11.13",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-49",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "fast-glob",
+      "version": "3.3.2",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-50",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "rimraf",
+      "version": "5.0.10",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-51",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "glob",
+      "version": "10.4.5",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-52",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "chalk",
+      "version": "5.3.0",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-53",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "ora",
+      "version": "8.1.0",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-54",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    },
+    {
+      "name": "p-limit",
+      "version": "6.1.0",
+      "category": "clean",
+      "expectedVerdict": "PASS",
+      "id": "b2v2-d-55",
+      "group": "D",
+      "groundTruth": "CLEAN"
+    }
+  ]
+}

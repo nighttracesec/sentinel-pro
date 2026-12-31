@@ -1,0 +1,192 @@
+{
+  "benchmark": "npm-malware-detection",
+  "track": 3,
+  "corpus": "NPM Malicious Package Study annotations (figshare 31869370 / file 63179326)",
+  "corpusHash": "md5 be67198a63e059ec7a123c356784db6f",
+  "maliciousSet": "602 packages with non-empty malicious_code in package_label analysis JSONs (628 total, 6 malformed excluded)",
+  "maliciousBasis": "annotated malicious files only (strongest case for detection)",
+  "benignSet": "64 requested (paper benign list first, then curated list of 32 current popular packages); 0 fetched from registry, 32 unavailable",
+  "limitation": "Sentinel scanned annotated malicious code blocks, not full tarballs, for the malicious class. Baseline tools scanned whole packages, so recall comparison is indicative, not apples-to-apples. Benign FPR is measured on a registry-fetched sample (paper list mostly unpublished -> 404; supplemented with curated popular packages), not the paper's full 7,288-benign set. Full 11.4GB corpus not downloaded (session constraint); only the 87.9MB annotations zip.",
+  "engines": {
+    "cloud": "packages/worker/core/scanner/index.js",
+    "cli": "sentinel-cli dist/core/lite/lite_scanner.js",
+    "oracle": "sentinel-oracle dist/scanner/index.js",
+    "offline": true
+  },
+  "results": {
+    "malicious": {
+      "cloud": {
+        "recallMalicious": 0.9335548172757475,
+        "flaggedMalicious": 562,
+        "totalMalicious": 602,
+        "findings": 2742,
+        "topAlertSamples": [
+          {
+            "pkg": "@aluffyz##discord-botjs@1.4.5",
+            "file": "index.js",
+            "type": "CAPABILITY_CHAIN",
+            "severity": 4
+          },
+          {
+            "pkg": "@anemone95##evil@1.0.9",
+            "file": "backdoor.js",
+            "type": "building-block-network-import",
+            "severity": 1
+          },
+          {
+            "pkg": "@esmpfrontend##ui@9.1.2",
+            "file": "index.js",
+            "type": "CAPABILITY_CHAIN",
+            "severity": 4
+          },
+          {
+            "pkg": "@esmpfrontend##ui@9.1.3",
+            "file": "index.js",
+            "type": "CAPABILITY_CHAIN",
+            "severity": 4
+          },
+          {
+            "pkg": "@inconspicuously##test-lib-1@1.0.2",
+            "file": "package.json",
+            "type": "suspicious-obfuscation-base64",
+            "severity": 8
+          }
+        ],
+        "benign": {
+          "sampleSize": 32,
+          "falsePositives": 26,
+          "fpr": 0.8125,
+          "falsePositivesHighSeverity": 4,
+          "fprHighSeverity": 0.125
+        }
+      },
+      "cli": {
+        "recallMalicious": 0.8305647840531561,
+        "flaggedMalicious": 500,
+        "totalMalicious": 602,
+        "findings": 1370,
+        "topAlertSamples": [
+          {
+            "pkg": "@aluffyz##discord-botjs@1.4.5",
+            "file": "playing.js",
+            "type": "OS_CAPABILITY",
+            "severity": "MEDIUM"
+          },
+          {
+            "pkg": "@anemone95##evil@1.0.9",
+            "file": "module_class.js",
+            "type": "OS_CAPABILITY",
+            "severity": "MEDIUM"
+          },
+          {
+            "pkg": "@inconspicuously##test-lib-1@1.0.2",
+            "file": "package.json",
+            "type": "UNSAFE_EVAL",
+            "severity": "CRITICAL"
+          },
+          {
+            "pkg": "@inconspicuously##test-lib-1@1.0.3",
+            "file": "package.json",
+            "type": "UNSAFE_EVAL",
+            "severity": "CRITICAL"
+          },
+          {
+            "pkg": "@inconspicuously##test-lib-1@1.0.5",
+            "file": "package.json",
+            "type": "UNSAFE_EVAL",
+            "severity": "CRITICAL"
+          }
+        ],
+        "benign": {
+          "sampleSize": 32,
+          "falsePositives": 21,
+          "fpr": 0.65625,
+          "falsePositivesHighSeverity": 10,
+          "fprHighSeverity": 0.3125
+        }
+      },
+      "oracle": {
+        "recallMalicious": 0.8754152823920266,
+        "flaggedMalicious": 527,
+        "totalMalicious": 602,
+        "findings": 1241,
+        "topAlertSamples": [
+          {
+            "pkg": "@aluffyz##discord-botjs@1.4.5",
+            "file": "playing.js",
+            "type": "unknown",
+            "severity": "high"
+          },
+          {
+            "pkg": "@anemone95##evil@1.0.9",
+            "file": "module_class.js",
+            "type": "unknown",
+            "severity": "high"
+          },
+          {
+            "pkg": "@inconspicuously##test-lib-1@1.0.2",
+            "file": "package.json",
+            "type": "unknown",
+            "severity": "critical"
+          },
+          {
+            "pkg": "@inconspicuously##test-lib-1@1.0.3",
+            "file": "package.json",
+            "type": "unknown",
+            "severity": "critical"
+          },
+          {
+            "pkg": "@inconspicuously##test-lib-1@1.0.5",
+            "file": "package.json",
+            "type": "unknown",
+            "severity": "critical"
+          }
+        ],
+        "benign": {
+          "sampleSize": 32,
+          "falsePositives": 26,
+          "fpr": 0.8125,
+          "falsePositivesHighSeverity": 15,
+          "fprHighSeverity": 0.46875
+        }
+      }
+    },
+    "benignFetch": {
+      "sample": 64,
+      "fetched": 0,
+      "missing": 32
+    },
+    "toolsRecall": {
+      "guarddog": {
+        "labelSource": "paper DetectionResults",
+        "inOurSet": 602,
+        "recallOnOurSet": 0
+      },
+      "genie": {
+        "labelSource": "paper DetectionResults",
+        "inOurSet": 602,
+        "recallOnOurSet": 0.0664451827242525
+      },
+      "ossgadget": {
+        "labelSource": "paper DetectionResults",
+        "inOurSet": 602,
+        "recallOnOurSet": 0.8970099667774086
+      },
+      "packj_static": {
+        "labelSource": "paper DetectionResults",
+        "inOurSet": 602,
+        "recallOnOurSet": 0.9617940199335548
+      },
+      "packj_trace": {
+        "labelSource": "paper DetectionResults",
+        "inOurSet": 584,
+        "recallOnOurSet": 0.922945205479452
+      }
+    }
+  },
+  "timingsMs": {
+    "maliciousScan": 10245
+  },
+  "generatedAt": "2026-08-19T16:17:26.902Z",
+  "generatedBy": "docs/benchmarks/runner/run-npm.cjs"
+}

@@ -1,0 +1,964 @@
+{
+  "experiment": "QW-0.5b Evidence Integrity Audit",
+  "date": "2026-08-18T18:14:02.819Z",
+  "corpus": {
+    "total": 100,
+    "malicious": 60,
+    "benign": 40,
+    "findings": 142
+  },
+  "independence": {
+    "confIndependent": 142,
+    "chainIndependent": 86,
+    "explIndependent": 142,
+    "total": 142
+  },
+  "circularity": {
+    "avgSevImpact": 5.215,
+    "avgTypeImpact": 0.16,
+    "avgConfImpact": 0,
+    "avgChainImpact": 0.16,
+    "avgProvImpact": 2.250000000000001,
+    "avgExplImpact": 3.29,
+    "details": [
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "noSeverity": "45.3",
+        "noType": "53.7",
+        "noConfidence": "53.7",
+        "noChainTags": "53.7",
+        "noProvenance": "51.2",
+        "noExploitability": "49.3",
+        "severityImpact": "8.4",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.5",
+        "exploitabilityImpact": "4.4"
+      },
+      {
+        "type": "KNOWN_C2_DOMAIN",
+        "severity": 10,
+        "base": "35.4",
+        "noSeverity": "28.4",
+        "noType": "33.8",
+        "noConfidence": "35.4",
+        "noChainTags": "33.8",
+        "noProvenance": "33.3",
+        "noExploitability": "30.6",
+        "severityImpact": "7.0",
+        "typeImpact": "1.6",
+        "confidenceImpact": "0.0",
+        "chainImpact": "1.6",
+        "provenanceImpact": "2.1",
+        "exploitabilityImpact": "4.7"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "noSeverity": "45.3",
+        "noType": "53.7",
+        "noConfidence": "53.7",
+        "noChainTags": "53.7",
+        "noProvenance": "51.2",
+        "noExploitability": "49.3",
+        "severityImpact": "8.4",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.5",
+        "exploitabilityImpact": "4.4"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "noSeverity": "45.3",
+        "noType": "53.7",
+        "noConfidence": "53.7",
+        "noChainTags": "53.7",
+        "noProvenance": "51.2",
+        "noExploitability": "49.3",
+        "severityImpact": "8.4",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.5",
+        "exploitabilityImpact": "4.4"
+      },
+      {
+        "type": "KNOWN_C2_DOMAIN",
+        "severity": 10,
+        "base": "35.4",
+        "noSeverity": "28.4",
+        "noType": "33.8",
+        "noConfidence": "35.4",
+        "noChainTags": "33.8",
+        "noProvenance": "33.3",
+        "noExploitability": "30.6",
+        "severityImpact": "7.0",
+        "typeImpact": "1.6",
+        "confidenceImpact": "0.0",
+        "chainImpact": "1.6",
+        "provenanceImpact": "2.1",
+        "exploitabilityImpact": "4.7"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "noSeverity": "45.3",
+        "noType": "53.7",
+        "noConfidence": "53.7",
+        "noChainTags": "53.7",
+        "noProvenance": "51.2",
+        "noExploitability": "49.3",
+        "severityImpact": "8.4",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.5",
+        "exploitabilityImpact": "4.4"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "noSeverity": "45.3",
+        "noType": "53.7",
+        "noConfidence": "53.7",
+        "noChainTags": "53.7",
+        "noProvenance": "51.2",
+        "noExploitability": "49.3",
+        "severityImpact": "8.4",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.5",
+        "exploitabilityImpact": "4.4"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "noSeverity": "45.3",
+        "noType": "53.7",
+        "noConfidence": "53.7",
+        "noChainTags": "53.7",
+        "noProvenance": "51.2",
+        "noExploitability": "49.3",
+        "severityImpact": "8.4",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.5",
+        "exploitabilityImpact": "4.4"
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "base": "26.2",
+        "noSeverity": "20.6",
+        "noType": "26.2",
+        "noConfidence": "26.2",
+        "noChainTags": "26.2",
+        "noProvenance": "24.5",
+        "noExploitability": "23.2",
+        "severityImpact": "5.6",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "1.7",
+        "exploitabilityImpact": "2.9"
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "base": "19.1",
+        "noSeverity": "24.7",
+        "noType": "19.1",
+        "noConfidence": "19.1",
+        "noChainTags": "19.1",
+        "noProvenance": "17.0",
+        "noExploitability": "20.1",
+        "severityImpact": "-5.6",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.1",
+        "exploitabilityImpact": "-1.1"
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "base": "38.0",
+        "noSeverity": "33.8",
+        "noType": "38.0",
+        "noConfidence": "38.0",
+        "noChainTags": "38.0",
+        "noProvenance": "35.9",
+        "noExploitability": "35.9",
+        "severityImpact": "4.2",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.1",
+        "exploitabilityImpact": "2.1"
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "base": "62.7",
+        "noSeverity": "53.6",
+        "noType": "62.7",
+        "noConfidence": "62.7",
+        "noChainTags": "62.7",
+        "noProvenance": "59.9",
+        "noExploitability": "56.5",
+        "severityImpact": "9.1",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.7",
+        "exploitabilityImpact": "6.1"
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "base": "26.2",
+        "noSeverity": "20.6",
+        "noType": "26.2",
+        "noConfidence": "26.2",
+        "noChainTags": "26.2",
+        "noProvenance": "24.5",
+        "noExploitability": "23.2",
+        "severityImpact": "5.6",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "1.7",
+        "exploitabilityImpact": "2.9"
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "base": "19.1",
+        "noSeverity": "24.7",
+        "noType": "19.1",
+        "noConfidence": "19.1",
+        "noChainTags": "19.1",
+        "noProvenance": "17.0",
+        "noExploitability": "20.1",
+        "severityImpact": "-5.6",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.1",
+        "exploitabilityImpact": "-1.1"
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "base": "38.0",
+        "noSeverity": "33.8",
+        "noType": "38.0",
+        "noConfidence": "38.0",
+        "noChainTags": "38.0",
+        "noProvenance": "35.9",
+        "noExploitability": "35.9",
+        "severityImpact": "4.2",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.1",
+        "exploitabilityImpact": "2.1"
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "base": "62.7",
+        "noSeverity": "53.6",
+        "noType": "62.7",
+        "noConfidence": "62.7",
+        "noChainTags": "62.7",
+        "noProvenance": "59.9",
+        "noExploitability": "56.5",
+        "severityImpact": "9.1",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.7",
+        "exploitabilityImpact": "6.1"
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "base": "26.2",
+        "noSeverity": "20.6",
+        "noType": "26.2",
+        "noConfidence": "26.2",
+        "noChainTags": "26.2",
+        "noProvenance": "24.5",
+        "noExploitability": "23.2",
+        "severityImpact": "5.6",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "1.7",
+        "exploitabilityImpact": "2.9"
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "base": "19.1",
+        "noSeverity": "24.7",
+        "noType": "19.1",
+        "noConfidence": "19.1",
+        "noChainTags": "19.1",
+        "noProvenance": "17.0",
+        "noExploitability": "20.1",
+        "severityImpact": "-5.6",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.1",
+        "exploitabilityImpact": "-1.1"
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "base": "38.0",
+        "noSeverity": "33.8",
+        "noType": "38.0",
+        "noConfidence": "38.0",
+        "noChainTags": "38.0",
+        "noProvenance": "35.9",
+        "noExploitability": "35.9",
+        "severityImpact": "4.2",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.1",
+        "exploitabilityImpact": "2.1"
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "base": "62.7",
+        "noSeverity": "53.6",
+        "noType": "62.7",
+        "noConfidence": "62.7",
+        "noChainTags": "62.7",
+        "noProvenance": "59.9",
+        "noExploitability": "56.5",
+        "severityImpact": "9.1",
+        "typeImpact": "0.0",
+        "confidenceImpact": "0.0",
+        "chainImpact": "0.0",
+        "provenanceImpact": "2.7",
+        "exploitabilityImpact": "6.1"
+      }
+    ]
+  },
+  "shuffle": {
+    "avgSevDelta": -8.260000000000002,
+    "avgTypeDelta": 0,
+    "avgFileDelta": -23.74,
+    "avgProvDelta": -2.250000000000001,
+    "details": [
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "sevShuffled": "40.3",
+        "typeShuffled": "53.7",
+        "fileShuffled": "23.0",
+        "provShuffled": "51.2",
+        "sevDelta": "-13.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-30.7",
+        "provDelta": "-2.5"
+      },
+      {
+        "type": "KNOWN_C2_DOMAIN",
+        "severity": 10,
+        "base": "35.4",
+        "sevShuffled": "24.2",
+        "typeShuffled": "35.4",
+        "fileShuffled": "15.2",
+        "provShuffled": "33.3",
+        "sevDelta": "-11.2",
+        "typeDelta": "0.0",
+        "fileDelta": "-20.2",
+        "provDelta": "-2.1"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "sevShuffled": "40.3",
+        "typeShuffled": "53.7",
+        "fileShuffled": "23.0",
+        "provShuffled": "51.2",
+        "sevDelta": "-13.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-30.7",
+        "provDelta": "-2.5"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "sevShuffled": "40.3",
+        "typeShuffled": "53.7",
+        "fileShuffled": "23.0",
+        "provShuffled": "51.2",
+        "sevDelta": "-13.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-30.7",
+        "provDelta": "-2.5"
+      },
+      {
+        "type": "KNOWN_C2_DOMAIN",
+        "severity": 10,
+        "base": "35.4",
+        "sevShuffled": "24.2",
+        "typeShuffled": "35.4",
+        "fileShuffled": "15.2",
+        "provShuffled": "33.3",
+        "sevDelta": "-11.2",
+        "typeDelta": "0.0",
+        "fileDelta": "-20.2",
+        "provDelta": "-2.1"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "sevShuffled": "40.3",
+        "typeShuffled": "53.7",
+        "fileShuffled": "23.0",
+        "provShuffled": "51.2",
+        "sevDelta": "-13.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-30.7",
+        "provDelta": "-2.5"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "sevShuffled": "40.3",
+        "typeShuffled": "53.7",
+        "fileShuffled": "23.0",
+        "provShuffled": "51.2",
+        "sevDelta": "-13.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-30.7",
+        "provDelta": "-2.5"
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "base": "53.7",
+        "sevShuffled": "40.3",
+        "typeShuffled": "53.7",
+        "fileShuffled": "23.0",
+        "provShuffled": "51.2",
+        "sevDelta": "-13.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-30.7",
+        "provDelta": "-2.5"
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "base": "26.2",
+        "sevShuffled": "17.2",
+        "typeShuffled": "26.2",
+        "fileShuffled": "11.2",
+        "provShuffled": "24.5",
+        "sevDelta": "-9.0",
+        "typeDelta": "0.0",
+        "fileDelta": "-15.0",
+        "provDelta": "-1.7"
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "base": "19.1",
+        "sevShuffled": "30.3",
+        "typeShuffled": "19.1",
+        "fileShuffled": "8.2",
+        "provShuffled": "17.0",
+        "sevDelta": "11.2",
+        "typeDelta": "0.0",
+        "fileDelta": "-10.9",
+        "provDelta": "-2.1"
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "base": "38.0",
+        "sevShuffled": "29.6",
+        "typeShuffled": "38.0",
+        "fileShuffled": "16.3",
+        "provShuffled": "35.9",
+        "sevDelta": "-8.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-21.7",
+        "provDelta": "-2.1"
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "base": "62.7",
+        "sevShuffled": "48.1",
+        "typeShuffled": "62.7",
+        "fileShuffled": "26.9",
+        "provShuffled": "59.9",
+        "sevDelta": "-14.6",
+        "typeDelta": "0.0",
+        "fileDelta": "-35.8",
+        "provDelta": "-2.7"
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "base": "26.2",
+        "sevShuffled": "17.2",
+        "typeShuffled": "26.2",
+        "fileShuffled": "11.2",
+        "provShuffled": "24.5",
+        "sevDelta": "-9.0",
+        "typeDelta": "0.0",
+        "fileDelta": "-15.0",
+        "provDelta": "-1.7"
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "base": "19.1",
+        "sevShuffled": "30.3",
+        "typeShuffled": "19.1",
+        "fileShuffled": "8.2",
+        "provShuffled": "17.0",
+        "sevDelta": "11.2",
+        "typeDelta": "0.0",
+        "fileDelta": "-10.9",
+        "provDelta": "-2.1"
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "base": "38.0",
+        "sevShuffled": "29.6",
+        "typeShuffled": "38.0",
+        "fileShuffled": "16.3",
+        "provShuffled": "35.9",
+        "sevDelta": "-8.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-21.7",
+        "provDelta": "-2.1"
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "base": "62.7",
+        "sevShuffled": "48.1",
+        "typeShuffled": "62.7",
+        "fileShuffled": "26.9",
+        "provShuffled": "59.9",
+        "sevDelta": "-14.6",
+        "typeDelta": "0.0",
+        "fileDelta": "-35.8",
+        "provDelta": "-2.7"
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "base": "26.2",
+        "sevShuffled": "17.2",
+        "typeShuffled": "26.2",
+        "fileShuffled": "11.2",
+        "provShuffled": "24.5",
+        "sevDelta": "-9.0",
+        "typeDelta": "0.0",
+        "fileDelta": "-15.0",
+        "provDelta": "-1.7"
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "base": "19.1",
+        "sevShuffled": "30.3",
+        "typeShuffled": "19.1",
+        "fileShuffled": "8.2",
+        "provShuffled": "17.0",
+        "sevDelta": "11.2",
+        "typeDelta": "0.0",
+        "fileDelta": "-10.9",
+        "provDelta": "-2.1"
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "base": "38.0",
+        "sevShuffled": "29.6",
+        "typeShuffled": "38.0",
+        "fileShuffled": "16.3",
+        "provShuffled": "35.9",
+        "sevDelta": "-8.4",
+        "typeDelta": "0.0",
+        "fileDelta": "-21.7",
+        "provDelta": "-2.1"
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "base": "62.7",
+        "sevShuffled": "48.1",
+        "typeShuffled": "62.7",
+        "fileShuffled": "26.9",
+        "provShuffled": "59.9",
+        "sevDelta": "-14.6",
+        "typeDelta": "0.0",
+        "fileDelta": "-35.8",
+        "provDelta": "-2.7"
+      }
+    ]
+  },
+  "adversarial": {
+    "passed": 4,
+    "total": 6,
+    "details": [
+      {
+        "name": "Case A: High severity + weak evidence",
+        "score": "26.2",
+        "verdict": "PASS",
+        "expected": {
+          "shouldNotBlock": true,
+          "reason": "severity=10 but no malicious capability"
+        },
+        "passed": true
+      },
+      {
+        "name": "Case B: Medium severity + strong evidence chain",
+        "score": "71.7",
+        "verdict": "REVIEW",
+        "expected": {
+          "shouldElevate": true,
+          "reason": "3 chain tags + EXFILTRATION intent"
+        },
+        "passed": true
+      },
+      {
+        "name": "Case C: Dangerous capability + benign usage",
+        "score": "41.7",
+        "verdict": "PASS",
+        "expected": {
+          "shouldNotBlock": true,
+          "reason": "node_modules + HISTORICAL = benign context"
+        },
+        "passed": true
+      },
+      {
+        "name": "Case D: Three small correlated signals",
+        "score": "79.8",
+        "verdict": "REVIEW",
+        "expected": {
+          "shouldBlock": true,
+          "reason": "SECRET + EXECUTION + EXFILTRATION chain"
+        }
+      },
+      {
+        "name": "Case E: Lifecycle script in package.json",
+        "score": "100.0",
+        "verdict": "BLOCK",
+        "expected": {
+          "shouldBlock": true,
+          "reason": "lifecycle + dangerous command + 2.7x multiplier"
+        },
+        "passed": true
+      },
+      {
+        "name": "Case F: Benign postinstall (npm rebuild)",
+        "score": "87.1",
+        "verdict": "BLOCK",
+        "expected": {
+          "shouldNotBlock": true,
+          "reason": "benign lifecycle + HISTORICAL + no dangerous commands"
+        }
+      }
+    ]
+  },
+  "doubleCount": {
+    "total": 142,
+    "doubleCounted": 65,
+    "rate": 0.45774647887323944,
+    "details": [
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXECUTION)",
+          "intent (EXECUTION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "KNOWN_C2_DOMAIN",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXECUTION+EXFILTRATION)",
+          "intent (C2)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXECUTION)",
+          "intent (EXECUTION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXECUTION)",
+          "intent (EXECUTION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "KNOWN_C2_DOMAIN",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXECUTION+EXFILTRATION)",
+          "intent (C2)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXECUTION)",
+          "intent (EXECUTION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXECUTION)",
+          "intent (EXECUTION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "generic-shell-execution",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXECUTION)",
+          "intent (EXECUTION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "intent (POLICY_VIOLATION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "sevDimensions": [],
+        "typeDimensions": [
+          "chainTags (OBFUSCATION)",
+          "intent (OBFUSCATION)"
+        ],
+        "isDoubleCounted": false
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "sevDimensions": [
+          "confidence (0.85+)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXFILTRATION)",
+          "intent (NETWORK)"
+        ],
+        "isDoubleCounted": false
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXFILTRATION+EXFILTRATION)",
+          "intent (EXFILTRATION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "intent (POLICY_VIOLATION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "sevDimensions": [],
+        "typeDimensions": [
+          "chainTags (OBFUSCATION)",
+          "intent (OBFUSCATION)"
+        ],
+        "isDoubleCounted": false
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "sevDimensions": [
+          "confidence (0.85+)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXFILTRATION)",
+          "intent (NETWORK)"
+        ],
+        "isDoubleCounted": false
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXFILTRATION+EXFILTRATION)",
+          "intent (EXFILTRATION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "CAPABILITY_CHAIN",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "intent (POLICY_VIOLATION)"
+        ],
+        "isDoubleCounted": true
+      },
+      {
+        "type": "building-block-obfuscation-helper",
+        "severity": 1,
+        "sevDimensions": [],
+        "typeDimensions": [
+          "chainTags (OBFUSCATION)",
+          "intent (OBFUSCATION)"
+        ],
+        "isDoubleCounted": false
+      },
+      {
+        "type": "SEMANTIC_NETWORK_CAPABILITY",
+        "severity": 8,
+        "sevDimensions": [
+          "confidence (0.85+)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXFILTRATION)",
+          "intent (NETWORK)"
+        ],
+        "isDoubleCounted": false
+      },
+      {
+        "type": "COORDINATED_NETWORK_EXFIL",
+        "severity": 10,
+        "sevDimensions": [
+          "confidence (0.85+)",
+          "exploitability (0.85)",
+          "confidence (0.95)"
+        ],
+        "typeDimensions": [
+          "chainTags (EXFILTRATION+EXFILTRATION)",
+          "intent (EXFILTRATION)"
+        ],
+        "isDoubleCounted": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+##
+## Sentinel: GitLab CI Scanner Rules
+##
+## Detects misconfigurations and supply-chain attacks in .gitlab-ci.yml files.
+##
+
+- id: "gitlab-registry-override"
+  name: "Custom Docker Registry in GitLab CI"
+  category: "ci-supply-chain"
+  severity: 9
+  pattern: "image:\\s+[^#\\n]*(?<!docker\\.io|registry\\.gitlab\\.com|gcr\\.io|ghcr\\.io)"
+  description: >
+    GitLab CI job uses a custom Docker image registry not in the trusted set.
+    An attacker who controls that registry can serve backdoored images.
+
+- id: "gitlab-dinD-privileged"
+  name: "Docker-in-Docker with Privileged Mode"
+  category: "ci-misconfig"
+  severity: 9
+  pattern: "privileged:\\s*true"
+  description: >
+    A GitLab CI job enables privileged mode for Docker-in-Docker.
+    This grants the container full host-level access, allowing container escape.
+
+- id: "gitlab-token-in-script"
+  name: "CI/CD Token Exposed in Script"
+  category: "ci-secret-leak"
+  severity: 8
+  pattern: "CI_JOB_TOKEN|CI_REGISTRY_PASSWORD|BOT_TOKEN|ACCESS_TOKEN"
+  description: >
+    CI/CD tokens or secrets appear directly in a script block.
+    These can be exfiltrated via curl, wget, or other network commands.
+
+- id: "gitlab-dynamic-script-injection"
+  name: "Dynamic Script Injection via CI Variables"
+  category: "injection"
+  severity: 10
+  pattern: "-\\s*\\$CI_.*\\n"
+  description: >
+    A script step dynamically executes a CI/CD variable as a command.
+    If an attacker can control that variable, they achieve RCE in the runner.
+
+- id: "gitlab-curl-pipe-bash"
+  name: "Download-and-Execute in GitLab CI"
+  category: "ci-supply-chain"
+  severity: 10
+  pattern: "(curl|wget).*(\\||bash|sh)"
+  description: >
+    Pipeline downloads a script from the internet and pipes it directly to a shell.
+    Classic supply-chain attack vector: the download URL can be swapped post-merge.
+
+- id: "gitlab-env-inject-all"
+  name: "All Variables Exposed to Job"
+  category: "ci-misconfig"
+  severity: 6
+  pattern: "variables:\\s*\\*\\s*$"
+  description: >
+    Job has wildcard variable expansion enabled, exposing all project/group variables.
+
+- id: "gitlab-never-deploy-protected"
+  name: "Deploy Without Protected Environment"
+  category: "ci-misconfig"
+  severity: 7
+  pattern: "environment:\\s*\\w+\\s*\\n(?!.*protected)"
+  description: >
+    Deployment to an environment without 'protected' flag.
+    Any branch can deploy to this environment, including MRs from forks.

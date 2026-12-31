@@ -1,0 +1,204 @@
+{
+  "flip": "FLIP-1",
+  "phase": "A",
+  "generatedAt": "2026-09-16T00:00:00.000Z",
+  "source": {
+    "sqlite": "src/lib/local-db.ts (initSchema + ALTER backfills)",
+    "code": "src/app/api/** route.ts + src/lib/** + packages/worker/**",
+    "supabaseLive": "PostgREST OpenAPI + live probes (service_role)"
+  },
+  "perTable": {
+    "repositories": {
+      "phase": "sqlite",
+      "liveExists": true,
+      "PASS": false,
+      "schemaDifferences": [
+        {
+          "column": "id",
+          "sqlite": "TEXT PRIMARY KEY (randomId hex 24)",
+          "supabase": "uuid PK (gen_random_uuid)",
+          "risk": "BLOCKER — adapter upsertRepository({id: randomId()}) falls with 22P02; Supabase-generated ids never match SQLite ids"
+        },
+        {
+          "column": "owner_id",
+          "sqlite": "TEXT nullable",
+          "supabase": "uuid nullable (FK auth.users)",
+          "risk": "medium — legacy PayPal external ids are not uuid; insert would reject"
+        },
+        {
+          "column": "baseline_breakdown",
+          "sqlite": "TEXT",
+          "supabase": "JSONB",
+          "risk": "low — adapter supported (toSupabaseJson/fromSupabaseJson)"
+        },
+        {
+          "column": "baseline_risk",
+          "sqlite": "REAL DEFAULT 0",
+          "supabase": "double precision",
+          "risk": "low"
+        },
+        {
+          "column": "created_at",
+          "sqlite": "TEXT datetime('now')",
+          "supabase": "TIMESTAMPTZ default now()",
+          "risk": "low — adapter normalizes"
+        },
+        {
+          "column": "installation_id",
+          "sqlite": "absent",
+          "supabase": "BIGINT (GitHub App)",
+          "risk": "none — sqlite never needs it"
+        }
+      ],
+      "readerWriterInventory": [
+        { "file": "src/lib/db/stores/repositories-store.ts", "kind": "read+write", "path": "dual (SQLite + Supabase best-effort)" },
+        { "file": "src/app/api/repos/route.ts:66", "kind": "write", "path": "SQLite INSERT only — bypasses adapter; no Supabase write" },
+        { "file": "src/app/api/forensics/analyze/route.ts:137", "kind": "write", "path": "Supabase INSERT only (best-effort, inside try/catch)" },
+        { "file": "src/app/api/github-app/webhook/route.ts:18,185", "kind": "write", "path": "Supabase upsert onConflict github_id (registerRepos/install)" },
+        { "file": "src/lib/repo-ownership.ts:32,53", "kind": "write", "path": "via upsertRepository (belongs to resolveOwnedRepo)" },
+        { "file": "src/app/api/github-app/webhook/route.ts:66", "kind": "read", "path": "Supabase select id by github_full_name" },
+        { "file": "src/lib/repo-ownership.ts:47", "kind": "read", "path": "Supabase ilike github_full_name" },
+        { "file": "src/lib/plan-gate.ts", "kind": "read", "path": "countReposByOwner (store)" },
+        { "file": "src/app/api/security-contract/route.ts", "kind": "read", "path": "findOwnedRepo (store)" },
+        { "file": "src/app/api/scan/diff/route.ts, scan/correlate/route.ts", "kind": "read", "path": "findOwnedRepoById (store)" }
+      ]
+    },
+    "scan_jobs": {
+      "phase": "sqlite",
+      "liveExists": true,
+      "PASS": false,
+      "schemaDifferences": [
+        {
+          "column": "id",
+          "sqlite": "TEXT PRIMARY KEY (randomId hex 24)",
+          "supabase": "uuid PK (uuid_generate_v4)",
+          "risk": "BLOCKER — forensics/analyze inserts id:randomId() to Supabase; rejects 22P02"
+        },
+        {
+          "column": "user_id",
+          "sqlite": "TEXT NOT NULL (accepts 'github-app')",
+          "supabase": "uuid NOT NULL (FK auth.users implied)",
+          "risk": "BLOCKER — webhook path writes user_id='github-app' (repo-scan-scope GITHUB_APP_SCAN_OWNER); live probe eq.github-app -> 22P02; e2e test flags DEPLOYMENT PARITY FAILURE"
+        },
+        {
+          "column": "status",
+          "sqlite": "TEXT free-form (PENDING/PROCESSING/COMPLETED/FAILED/CANCELLED)",
+          "supabase": "job_status_enum('PENDING','PROCESSING','COMPLETED','FAILED')",
+          "risk": "BLOCKER — CANCELLED is NOT in the live enum; RPC cancel_and_create_scan_job + webhook cancel set status='CANCELLED' and would fail with 22P02 the moment a live row needs cancelling"
+        },
+        {
+          "column": "repo_hash",
+          "sqlite": "TEXT NOT NULL",
+          "supabase": "TEXT nullable",
+          "risk": "none for parity (webhook may insert null; forensics always sets)"
+        },
+        {
+          "column": "dedup_key",
+          "sqlite": "TEXT UNIQUE",
+          "supabase": "TEXT + partial unique index (WHERE dedup_key IS NOT NULL)",
+          "risk": "low — semantics match"
+        },
+        {
+          "column": "is_pinned",
+          "sqlite": "INTEGER 0/1",
+          "supabase": "boolean",
+          "risk": "low — adapter supported"
+        },
+        {
+          "column": "metadata",
+          "sqlite": "TEXT JSON string",
+          "supabase": "JSONB",
+          "risk": "low — adapter supported"
+        },
+        {
+          "column": "scan_priority",
+          "sqlite": "TEXT DEFAULT 'P2'",
+          "supabase": "TEXT NOT NULL DEFAULT 'P2'",
+          "risk": "low"
+        },
+        {
+          "column": "worker lease cols (branch, commit_sha, error_message, attempts, claimed_at, started_at, completed_at, claimed_until, result_event_id)",
+          "sqlite": "absent",
+          "supabase": "present",
+          "risk": "none — sqlite never needs them; RPCs own them"
+        }
+      ],
+      "readerWriterInventory": [
+        { "file": "packages/worker/queue/job-queue.js", "kind": "read+write", "path": "Supabase-only (RPC claim/heartbeat, atomic complete, fail/retry, isProcessing)" },
+        { "file": "src/app/api/github-app/webhook/route.ts", "kind": "write", "path": "Supabase-only (createScanJob, cancelExistingJobs, RPC cancel_and_create)" },
+        { "file": "src/app/api/forensics/analyze/route.ts", "kind": "write", "path": "Dual: SQLite insert + Supabase insert (best-effort), progress update SQLite + Supabase update" },
+        { "file": "src/app/api/cron/downgrades/route.ts", "kind": "write", "path": "Supabase select/requeue/purge + SQLite DELETE retention" },
+        { "file": "src/app/api/forensics/delete/route.ts", "kind": "write", "path": "SQLite DELETE then best-effort Supabase DELETE" },
+        { "file": "src/app/api/account/delete/route.ts:113", "kind": "write", "path": "SQLite DELETE" },
+        { "file": "src/app/api/scan-jobs/route.ts:20,23", "kind": "write", "path": "SQLite UPDATE is_pinned/user_note only" },
+        { "file": "src/lib/repo-scan-scope.ts:44", "kind": "read", "path": "Supabase-only (two-scope fetch)" },
+        { "file": "src/app/api/scan/diff/route.ts:88, scan/correlate/route.ts", "kind": "read", "path": "Supabase + repo-scan-scope" },
+        { "file": "src/app/api/scan/pr/route.ts:220,238", "kind": "read", "path": "Supabase via fetchOwnedRepoScans (diff + correlation)" },
+        { "file": "src/app/api/dashboard/trends/route.ts:42", "kind": "read", "path": "SQLite SELECT raw" },
+        { "file": "src/app/api/forensics/feedback/route.ts:54", "kind": "read", "path": "SQLite SELECT id,user_id" },
+        { "file": "src/app/api/access/[token]/jobs/route.ts:35", "kind": "read", "path": "SQLite SELECT" }
+      ]
+    },
+    "scan_cache": {
+      "phase": "sqlite",
+      "liveExists": false,
+      "liveNote": "repositories migration 20260529000004_create_scan_cache.sql created the table; 20260802000002_architecture_cleanup.sql DROPPED it (comment: 'only used via local SQLite'). Table does NOT exist live today (PostgREST 404).",
+      "PASS": false,
+      "schemaDifferences": [
+        {
+          "column": "(whole table)",
+          "sqlite": "CREATE TABLE scan_cache (id TEXT PK, repo_full_name TEXT NOT NULL, commit_hash TEXT NOT NULL, pr_number INTEGER, report_json TEXT NOT NULL, created_at TEXT DEFAULT (datetime('now')), UNIQUE(repo_full_name, commit_hash))",
+          "supabase": "absent (must create via migration)",
+          "risk": "needs explicit expected schema before any migration"
+        },
+        {
+          "column": "origin_migration",
+          "origin": "20260529000004_create_scan_cache.sql",
+          "supabase": "id uuid gen_random_uuid, repo_full_name TEXT NOT NULL, commit_hash TEXT NOT NULL, pr_number INTEGER, report_json JSONB NOT NULL, created_at TIMESTAMPTZ default now(), UNIQUE(repo_full_name,commit_hash); RLS enabled; policy 'Users can view own scan cache' SELECT USING(true) — removed later by security_hotfix (world-readable). Recreate WITHOUT world-readable SELECT; service_role-only management.",
+          "risk": "do not resurrect the dropped USING(true) policy"
+        }
+      ],
+      "readerWriterInventory": [
+        { "file": "src/app/api/scan/pr/route.ts:76", "kind": "read", "path": "SQLite SELECT report_json, created_at by repo_full_name+commit_hash (age < 24h HIT)" },
+        { "file": "src/app/api/scan/pr/route.ts:214", "kind": "write", "path": "SQLite INSERT OR REPLACE scan_cache(id hex, repo, headSha, pr, report_json, now)" },
+        { "file": "packages/worker/core/scanner/cache_engine.js", "kind": "read+write", "path": "FILE-BASED JSON cache (scan_cache.json) in worker sandbox dir — NOT the DB table; out of FLIP-1 scope (different mechanism)" }
+      ]
+    }
+  },
+  "summary": {
+    "PASS": false,
+    "blockingSemanticDifferences": [
+      {
+        "domain": "repositories",
+        "problem": "adapter writes id = randomId() (hex 24) into uuid PK",
+        "evidence": "live probe id=eq.0123456789abcdef01234567 -> 22P02",
+        "resolution": "REQUIRED_BEFORE_FLIP: adapter must map SQLite hex ids -> uuid (stable deterministic uuid v5 from hex, or switch to Postgres-generated ids with dual-side mapping), and reverse-map on read"
+      },
+      {
+        "domain": "scan_jobs",
+        "problem": "user_id uuid rejects GITHUB_APP_SCAN_OWNER 'github-app'",
+        "evidence": "live probe user_id=eq.github-app -> 22P02; e2e supabase_lease_concurrency.test.ts:231-235",
+        "resolution": "REQUIRED_BEFORE_FLIP: align schema (user_id TEXT) or stop writing 'github-app' and use a dedicated app user uuid. This also fixes RLS policy that compares installation_id already"
+      },
+      {
+        "domain": "scan_jobs",
+        "problem": "job_status_enum lacks CANCELLED but webhook/RPC write it",
+        "evidence": "live probe status=eq.CANCELLED -> 22P02 'invalid input value for enum job_status_enum'; RPC 20260703000014 sets status='CANCELLED'",
+        "resolution": "REQUIRED_BEFORE_FLIP: ALTER TYPE job_status_enum ADD VALUE 'CANCELLED' (migration) — otherwise cancel path fails in production during dual-write"
+      },
+      {
+        "domain": "scan_cache",
+        "problem": "table dropped live; migration exists but must be re-created without world-readable policy",
+        "evidence": "PostgREST /scan_cache -> 404; 20260802000002 drop + 20260802000000 policy removal",
+        "resolution": "REQUIRED_BEFORE_FLIP: write 2026-09-16 migration recreating scan_cache (uuid id, timestamptz, jsonb report_json, service_role-only RLS, keep partial unique) matching SQLite contract, then apply live"
+      }
+    ],
+    "nonBlocking": [
+      "scan_jobs.attempts/possibly worker cols — owned by RPCs; no code change needed",
+      "repositories.installation_id only in Supabase — fine",
+      "scan_cache file-based worker cache_engine.js is out of scope",
+      "dashboard/trends + feedback + access/[token]/jobs read SQLite directly; must route through a dual-aware store in FASE C/D"
+    ],
+    "verdict": "FLIP-1 FASE A: DETENIDO. 4 diferencias semánticas sin resolver encontradas. Resolver las REQUIRED_BEFORE_FLIP antes de avanzar a FASE B."
+  }
+}

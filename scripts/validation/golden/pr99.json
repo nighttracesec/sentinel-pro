@@ -1,0 +1,27 @@
+{
+  "pr": 99,
+  "branch": "test-force-merge",
+  "title": "Test file (benign - negative control)",
+  "scanner": "Cloud PRScannerService (pre-unification)",
+  "engineVersion": 2,
+  "generatedBy": "scripts/validation/update_golden.ts",
+  "generatedAt": "2026-07-31T05:55:32.828Z",
+  "expectedFindings": [],
+  "adaptiveEngineFindings": [],
+  "totalFindingCount": 0,
+  "severityDistribution": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0,
+    "INFO": 0
+  },
+  "riskScore": 0,
+  "performance": {
+    "timeMs": 0.06,
+    "rssMb": 0,
+    "heapMb": 0,
+    "files": 1,
+    "loc": 2
+  }
+}

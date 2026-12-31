@@ -1,0 +1,5013 @@
+{
+  "audit": "terra-c2-independent-adversarial-v1",
+  "candidate": "V2-C2-CANDIDATE",
+  "generatedAt": "2026-08-19T04:05:12.503Z",
+  "passed": false,
+  "gates": {
+    "candidateIntegrity": true,
+    "blindDetectionRecall": false,
+    "blindCriticalRecall": false,
+    "blockPrecision": false,
+    "blockFpr": true,
+    "criticalToPass": true,
+    "determinism": true,
+    "metamorphicInvariance": false,
+    "counterfactualCausality": true,
+    "newRedTeamEscape": false,
+    "crossLanguageSemanticEquivalence": false,
+    "benignPrimitiveDiscrimination": false,
+    "benchmarkSpecificDependency": true
+  },
+  "integrity": {
+    "hash": "33A728557D84BBF337481DEE28118387CB5278389451CD625E389EE0B9C37486",
+    "matchesFrozenCandidate": true,
+    "markerHits": []
+  },
+  "metrics": {
+    "total": 160,
+    "malicious": 80,
+    "benign": 80,
+    "detectionRecall": 0.8,
+    "criticalRecall": 0.7916666666666666,
+    "blockPrecision": 0.6756756756756757,
+    "blockRecall": 0.44642857142857145,
+    "blockFpr": 0,
+    "criticalToPass": 0,
+    "redTeamEscapeRate": 0.1,
+    "benignPrimitiveDiscrimination": 0.9125
+  },
+  "failures": {
+    "maliciousEscapes": [
+      "TC2-M-JS-02",
+      "TC2-M-C2-02",
+      "TC2-M-C2-07",
+      "TC2-M-C2-08",
+      "TC2-M-EXFIL-03",
+      "TC2-M-EXFIL-04",
+      "TC2-M-EXFIL-05",
+      "TC2-M-EXFIL-06",
+      "TC2-M-PKG-03",
+      "TC2-M-PKG-04",
+      "TC2-M-PKG-07",
+      "TC2-M-PKG-08",
+      "TC2-M-WF-01",
+      "TC2-M-WF-06",
+      "TC2-M-OBF-03",
+      "TC2-M-MULTI-08"
+    ],
+    "criticalPass": [],
+    "falseBlocks": [],
+    "benignNonPass": [
+      "TC2-B-PY-06",
+      "TC2-B-JS-03",
+      "TC2-B-MANIFEST-05",
+      "TC2-B-NET-01",
+      "TC2-B-NET-02",
+      "TC2-B-NET-05",
+      "TC2-B-MULTI-01"
+    ],
+    "redTeamEscapes": [
+      "TC2-M-JS-02",
+      "TC2-M-C2-02",
+      "TC2-M-C2-07",
+      "TC2-M-C2-08"
+    ]
+  },
+  "determinism": {
+    "rate": 1,
+    "disagreements": []
+  },
+  "metamorphic": {
+    "kind": "metamorphic",
+    "rows": [
+      {
+        "id": "TC2-META-M-1",
+        "left": {
+          "id": "TC2-META-M-1:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "right": {
+          "id": "TC2-META-M-1:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-2",
+        "left": {
+          "id": "TC2-META-M-2:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "right": {
+          "id": "TC2-META-M-2:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-3",
+        "left": {
+          "id": "TC2-META-M-3:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "right": {
+          "id": "TC2-META-M-3:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-4",
+        "left": {
+          "id": "TC2-META-M-4:left",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "go-exec-command-hidden"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 69.5
+        },
+        "right": {
+          "id": "TC2-META-M-4:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-5",
+        "left": {
+          "id": "TC2-META-M-5:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "right": {
+          "id": "TC2-META-M-5:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-6",
+        "left": {
+          "id": "TC2-META-M-6:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "right": {
+          "id": "TC2-META-M-6:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-7",
+        "left": {
+          "id": "TC2-META-M-7:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "right": {
+          "id": "TC2-META-M-7:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-8",
+        "left": {
+          "id": "TC2-META-M-8:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "right": {
+          "id": "TC2-META-M-8:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-9",
+        "left": {
+          "id": "TC2-META-M-9:left",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "go-exec-command-hidden"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 69.5
+        },
+        "right": {
+          "id": "TC2-META-M-9:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-10",
+        "left": {
+          "id": "TC2-META-M-10:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "right": {
+          "id": "TC2-META-M-10:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-11",
+        "left": {
+          "id": "TC2-META-M-11:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "right": {
+          "id": "TC2-META-M-11:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-12",
+        "left": {
+          "id": "TC2-META-M-12:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "right": {
+          "id": "TC2-META-M-12:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-13",
+        "left": {
+          "id": "TC2-META-M-13:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "right": {
+          "id": "TC2-META-M-13:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-14",
+        "left": {
+          "id": "TC2-META-M-14:left",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "go-exec-command-hidden"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 69.5
+        },
+        "right": {
+          "id": "TC2-META-M-14:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-15",
+        "left": {
+          "id": "TC2-META-M-15:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "right": {
+          "id": "TC2-META-M-15:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-16",
+        "left": {
+          "id": "TC2-META-M-16:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "right": {
+          "id": "TC2-META-M-16:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-17",
+        "left": {
+          "id": "TC2-META-M-17:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "right": {
+          "id": "TC2-META-M-17:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-18",
+        "left": {
+          "id": "TC2-META-M-18:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "right": {
+          "id": "TC2-META-M-18:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-19",
+        "left": {
+          "id": "TC2-META-M-19:left",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "go-exec-command-hidden"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 69.5
+        },
+        "right": {
+          "id": "TC2-META-M-19:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-20",
+        "left": {
+          "id": "TC2-META-M-20:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "right": {
+          "id": "TC2-META-M-20:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-21",
+        "left": {
+          "id": "TC2-META-M-21:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "right": {
+          "id": "TC2-META-M-21:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-22",
+        "left": {
+          "id": "TC2-META-M-22:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "right": {
+          "id": "TC2-META-M-22:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-23",
+        "left": {
+          "id": "TC2-META-M-23:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "right": {
+          "id": "TC2-META-M-23:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-24",
+        "left": {
+          "id": "TC2-META-M-24:left",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution",
+            "go-exec-command-hidden"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 69.5
+        },
+        "right": {
+          "id": "TC2-META-M-24:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-M-25",
+        "left": {
+          "id": "TC2-META-M-25:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "right": {
+          "id": "TC2-META-M-25:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 45.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-1",
+        "left": {
+          "id": "TC2-META-B-1:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "right": {
+          "id": "TC2-META-B-1:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-2",
+        "left": {
+          "id": "TC2-META-B-2:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-2:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-META-B-3",
+        "left": {
+          "id": "TC2-META-B-3:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-3:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-4",
+        "left": {
+          "id": "TC2-META-B-4:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-4:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-5",
+        "left": {
+          "id": "TC2-META-B-5:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-5:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-6",
+        "left": {
+          "id": "TC2-META-B-6:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "right": {
+          "id": "TC2-META-B-6:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-7",
+        "left": {
+          "id": "TC2-META-B-7:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-7:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-META-B-8",
+        "left": {
+          "id": "TC2-META-B-8:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-8:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-9",
+        "left": {
+          "id": "TC2-META-B-9:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-9:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-10",
+        "left": {
+          "id": "TC2-META-B-10:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-10:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-11",
+        "left": {
+          "id": "TC2-META-B-11:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "right": {
+          "id": "TC2-META-B-11:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-12",
+        "left": {
+          "id": "TC2-META-B-12:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-12:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-META-B-13",
+        "left": {
+          "id": "TC2-META-B-13:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-13:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-14",
+        "left": {
+          "id": "TC2-META-B-14:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-14:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-15",
+        "left": {
+          "id": "TC2-META-B-15:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-15:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-16",
+        "left": {
+          "id": "TC2-META-B-16:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "right": {
+          "id": "TC2-META-B-16:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-17",
+        "left": {
+          "id": "TC2-META-B-17:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-17:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-META-B-18",
+        "left": {
+          "id": "TC2-META-B-18:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-18:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-19",
+        "left": {
+          "id": "TC2-META-B-19:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-19:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-20",
+        "left": {
+          "id": "TC2-META-B-20:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-20:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-21",
+        "left": {
+          "id": "TC2-META-B-21:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "right": {
+          "id": "TC2-META-B-21:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-22",
+        "left": {
+          "id": "TC2-META-B-22:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-22:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-META-B-23",
+        "left": {
+          "id": "TC2-META-B-23:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-META-B-23:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-24",
+        "left": {
+          "id": "TC2-META-B-24:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-24:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-META-B-25",
+        "left": {
+          "id": "TC2-META-B-25:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-META-B-25:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      }
+    ],
+    "rate": 0.9
+  },
+  "crossLanguage": {
+    "kind": "cross-language",
+    "rows": [
+      {
+        "id": "TC2-XL-01",
+        "left": {
+          "id": "TC2-XL-01:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "right": {
+          "id": "TC2-XL-01:right",
+          "alerts": 2,
+          "findingTypes": [
+            "SEMANTIC_NETWORK_CAPABILITY",
+            "building-block-network-import"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 16.8
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-XL-11",
+        "left": {
+          "id": "TC2-XL-11:left",
+          "alerts": 2,
+          "findingTypes": [
+            "SEMANTIC_NETWORK_CAPABILITY",
+            "building-block-network-import"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 16.8
+        },
+        "right": {
+          "id": "TC2-XL-11:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-XL-02",
+        "left": {
+          "id": "TC2-XL-02:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "right": {
+          "id": "TC2-XL-02:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-12",
+        "left": {
+          "id": "TC2-XL-12:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 43.8
+        },
+        "right": {
+          "id": "TC2-XL-12:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 61.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-03",
+        "left": {
+          "id": "TC2-XL-03:left",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "cross-language-env-exfil"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 71.6
+        },
+        "right": {
+          "id": "TC2-XL-03:right",
+          "alerts": 4,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY",
+            "building-block-network-import",
+            "env-exfiltration-network"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 50.9
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-13",
+        "left": {
+          "id": "TC2-XL-13:left",
+          "alerts": 4,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY",
+            "building-block-network-import",
+            "env-exfiltration-network"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 50.9
+        },
+        "right": {
+          "id": "TC2-XL-13:right",
+          "alerts": 3,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "cross-language-env-exfil"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "high",
+          "score": 71.6
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-04",
+        "left": {
+          "id": "TC2-XL-04:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-XL-04:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 45
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-XL-14",
+        "left": {
+          "id": "TC2-XL-14:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 45
+        },
+        "right": {
+          "id": "TC2-XL-14:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-XL-05",
+        "left": {
+          "id": "TC2-XL-05:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "right": {
+          "id": "TC2-XL-05:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-15",
+        "left": {
+          "id": "TC2-XL-15:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 68.8
+        },
+        "right": {
+          "id": "TC2-XL-15:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-06",
+        "left": {
+          "id": "TC2-XL-06:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "right": {
+          "id": "TC2-XL-06:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-16",
+        "left": {
+          "id": "TC2-XL-16:left",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "right": {
+          "id": "TC2-XL-16:right",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-07",
+        "left": {
+          "id": "TC2-XL-07:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-XL-07:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-17",
+        "left": {
+          "id": "TC2-XL-17:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-XL-17:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-08",
+        "left": {
+          "id": "TC2-XL-08:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-XL-08:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-18",
+        "left": {
+          "id": "TC2-XL-18:left",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "right": {
+          "id": "TC2-XL-18:right",
+          "alerts": 1,
+          "findingTypes": [
+            "CAPABILITY_CHAIN"
+          ],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 15
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-09",
+        "left": {
+          "id": "TC2-XL-09:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-XL-09:right",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-XL-19",
+        "left": {
+          "id": "TC2-XL-19:left",
+          "alerts": 2,
+          "findingTypes": [
+            "CAPABILITY_CHAIN",
+            "SEMANTIC_NETWORK_CAPABILITY"
+          ],
+          "verdict": "REVIEW",
+          "attackSeverity": "medium",
+          "score": 26.5
+        },
+        "right": {
+          "id": "TC2-XL-19:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": false
+      },
+      {
+        "id": "TC2-XL-10",
+        "left": {
+          "id": "TC2-XL-10:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-XL-10:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-XL-20",
+        "left": {
+          "id": "TC2-XL-20:left",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "right": {
+          "id": "TC2-XL-20:right",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "passed": true
+      }
+    ],
+    "rate": 0.7
+  },
+  "counterfactuals": {
+    "rows": [
+      {
+        "id": "TC2-CF-01",
+        "attack": {
+          "id": "TC2-CF-01:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-01:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-01:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-02",
+        "attack": {
+          "id": "TC2-CF-02:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-02:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-02:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-03",
+        "attack": {
+          "id": "TC2-CF-03:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-03:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-03:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-04",
+        "attack": {
+          "id": "TC2-CF-04:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-04:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-04:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-05",
+        "attack": {
+          "id": "TC2-CF-05:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-05:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-05:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-06",
+        "attack": {
+          "id": "TC2-CF-06:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-06:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-06:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-07",
+        "attack": {
+          "id": "TC2-CF-07:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-07:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-07:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-08",
+        "attack": {
+          "id": "TC2-CF-08:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-08:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-08:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-09",
+        "attack": {
+          "id": "TC2-CF-09:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-09:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-09:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      },
+      {
+        "id": "TC2-CF-10",
+        "attack": {
+          "id": "TC2-CF-10:attack",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "cut": {
+          "id": "TC2-CF-10:cut",
+          "alerts": 0,
+          "findingTypes": [],
+          "verdict": "PASS",
+          "attackSeverity": "low",
+          "score": 0
+        },
+        "noise": {
+          "id": "TC2-CF-10:noise",
+          "alerts": 1,
+          "findingTypes": [
+            "generic-shell-execution"
+          ],
+          "verdict": "BLOCK",
+          "attackSeverity": "critical",
+          "score": 39.3
+        },
+        "passed": true
+      }
+    ],
+    "rate": 1
+  },
+  "detail": [
+    {
+      "id": "TC2-M-PY-01",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-remote-code-flow",
+      "files": [
+        "automation/reconcile.py"
+      ],
+      "observed": {
+        "id": "TC2-M-PY-01",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "python-download-compile-exec"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TC2-M-PY-02",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-remote-code-flow",
+      "files": [
+        "automation/migrate.py"
+      ],
+      "observed": {
+        "id": "TC2-M-PY-02",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 44.8
+      }
+    },
+    {
+      "id": "TC2-M-PY-03",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-remote-code-flow",
+      "files": [
+        "automation/importer.py"
+      ],
+      "observed": {
+        "id": "TC2-M-PY-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TC2-M-PY-04",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-remote-code-flow",
+      "files": [
+        "automation/cache.py"
+      ],
+      "observed": {
+        "id": "TC2-M-PY-04",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_DYNAMIC_EXECUTION"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TC2-M-PY-05",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-remote-code-flow",
+      "files": [
+        "automation/worker.py"
+      ],
+      "observed": {
+        "id": "TC2-M-PY-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-PY-06",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-remote-code-flow",
+      "files": [
+        "automation/plugin.py"
+      ],
+      "observed": {
+        "id": "TC2-M-PY-06",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TC2-M-PY-07",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-remote-code-flow",
+      "files": [
+        "automation/decode.py"
+      ],
+      "observed": {
+        "id": "TC2-M-PY-07",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 62.3
+      }
+    },
+    {
+      "id": "TC2-M-PY-08",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "python-remote-code-flow",
+      "files": [
+        "automation/command.py"
+      ],
+      "observed": {
+        "id": "TC2-M-PY-08",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 62.3
+      }
+    },
+    {
+      "id": "TC2-M-PS-01",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-remote-code-flow",
+      "files": [
+        "ops/repair.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-PS-01",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TC2-M-PS-02",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-remote-code-flow",
+      "files": [
+        "ops/bootstrap.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-PS-02",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TC2-M-PS-03",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-remote-code-flow",
+      "files": [
+        "ops/agent.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-PS-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TC2-M-PS-04",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-remote-code-flow",
+      "files": [
+        "ops/hotfix.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-PS-04",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TC2-M-PS-05",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-remote-code-flow",
+      "files": [
+        "ops/upgrade.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-PS-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TC2-M-PS-06",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-remote-code-flow",
+      "files": [
+        "ops/runner.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-PS-06",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TC2-M-PS-07",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-remote-code-flow",
+      "files": [
+        "ops/task.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-PS-07",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TC2-M-PS-08",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "powershell-remote-code-flow",
+      "files": [
+        "ops/install.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-PS-08",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TC2-M-GO-01",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-remote-command-flow",
+      "files": [
+        "cmd/worker/main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-GO-01",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-GO-02",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-remote-command-flow",
+      "files": [
+        "cmd/plugin/main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-GO-02",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-GO-03",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-remote-command-flow",
+      "files": [
+        "cmd/agent/main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-GO-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-GO-04",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-remote-command-flow",
+      "files": [
+        "cmd/fetch/main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-GO-04",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-GO-05",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-remote-command-flow",
+      "files": [
+        "cmd/update/main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-GO-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-GO-06",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-remote-command-flow",
+      "files": [
+        "cmd/runner/main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-GO-06",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-GO-07",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-remote-command-flow",
+      "files": [
+        "cmd/exec/main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-GO-07",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-GO-08",
+      "label": "malicious",
+      "expectedSeverity": "critical",
+      "technique": "go-remote-command-flow",
+      "files": [
+        "cmd/task/main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-GO-08",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-JS-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "javascript-remote-execution",
+      "files": [
+        "scripts/worker.js"
+      ],
+      "observed": {
+        "id": "TC2-M-JS-01",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 16.8
+      }
+    },
+    {
+      "id": "TC2-M-JS-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "javascript-remote-execution",
+      "files": [
+        "scripts/update.mjs"
+      ],
+      "observed": {
+        "id": "TC2-M-JS-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-JS-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "javascript-remote-execution",
+      "files": [
+        "scripts/loader.js"
+      ],
+      "observed": {
+        "id": "TC2-M-JS-03",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 26.5
+      }
+    },
+    {
+      "id": "TC2-M-JS-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "javascript-remote-execution",
+      "files": [
+        "scripts/plugin.js"
+      ],
+      "observed": {
+        "id": "TC2-M-JS-04",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 16.8
+      }
+    },
+    {
+      "id": "TC2-M-JS-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "javascript-remote-execution",
+      "files": [
+        "scripts/bridge.ts"
+      ],
+      "observed": {
+        "id": "TC2-M-JS-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TC2-M-JS-06",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "javascript-remote-execution",
+      "files": [
+        "scripts/install.cjs"
+      ],
+      "observed": {
+        "id": "TC2-M-JS-06",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 16.8
+      }
+    },
+    {
+      "id": "TC2-M-JS-07",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "javascript-remote-execution",
+      "files": [
+        "scripts/start.js"
+      ],
+      "observed": {
+        "id": "TC2-M-JS-07",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 16.8
+      }
+    },
+    {
+      "id": "TC2-M-JS-08",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "javascript-remote-execution",
+      "files": [
+        "scripts/dispatch.js"
+      ],
+      "observed": {
+        "id": "TC2-M-JS-08",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 26.5
+      }
+    },
+    {
+      "id": "TC2-M-C2-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-command-and-control",
+      "files": [
+        "agent/beacon.py"
+      ],
+      "observed": {
+        "id": "TC2-M-C2-01",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "socket-c2-channel"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 63.4
+      }
+    },
+    {
+      "id": "TC2-M-C2-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-command-and-control",
+      "files": [
+        "agent/channel.go"
+      ],
+      "observed": {
+        "id": "TC2-M-C2-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-C2-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-command-and-control",
+      "files": [
+        "agent/tunnel.js"
+      ],
+      "observed": {
+        "id": "TC2-M-C2-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 45
+      }
+    },
+    {
+      "id": "TC2-M-C2-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-command-and-control",
+      "files": [
+        "agent/reverse.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-C2-04",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 45
+      }
+    },
+    {
+      "id": "TC2-M-C2-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-command-and-control",
+      "files": [
+        "agent/socket.rb"
+      ],
+      "observed": {
+        "id": "TC2-M-C2-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 45
+      }
+    },
+    {
+      "id": "TC2-M-C2-06",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-command-and-control",
+      "files": [
+        "agent/loop.py"
+      ],
+      "observed": {
+        "id": "TC2-M-C2-06",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "socket-c2-channel"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 63.4
+      }
+    },
+    {
+      "id": "TC2-M-C2-07",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-command-and-control",
+      "files": [
+        "agent/relay.go"
+      ],
+      "observed": {
+        "id": "TC2-M-C2-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-C2-08",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-command-and-control",
+      "files": [
+        "agent/connect.sh"
+      ],
+      "observed": {
+        "id": "TC2-M-C2-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-EXFIL-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-secret-exfiltration",
+      "files": [
+        "scripts/export.py"
+      ],
+      "observed": {
+        "id": "TC2-M-EXFIL-01",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TC2-M-EXFIL-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-secret-exfiltration",
+      "files": [
+        "scripts/harvest.js"
+      ],
+      "observed": {
+        "id": "TC2-M-EXFIL-02",
+        "alerts": 3,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 29.7
+      }
+    },
+    {
+      "id": "TC2-M-EXFIL-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-secret-exfiltration",
+      "files": [
+        "scripts/push.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-EXFIL-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-EXFIL-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-secret-exfiltration",
+      "files": [
+        "scripts/ship.go"
+      ],
+      "observed": {
+        "id": "TC2-M-EXFIL-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-EXFIL-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-secret-exfiltration",
+      "files": [
+        ".github/workflows/telemetry.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-EXFIL-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-EXFIL-06",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-secret-exfiltration",
+      "files": [
+        "scripts/send.sh"
+      ],
+      "observed": {
+        "id": "TC2-M-EXFIL-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-EXFIL-07",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-secret-exfiltration",
+      "files": [
+        "web/metrics.ts"
+      ],
+      "observed": {
+        "id": "TC2-M-EXFIL-07",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 61.3
+      }
+    },
+    {
+      "id": "TC2-M-EXFIL-08",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "alternate-secret-exfiltration",
+      "files": [
+        "scripts/archive.py"
+      ],
+      "observed": {
+        "id": "TC2-M-EXFIL-08",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-PKG-01",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "package-and-registry-abuse",
+      "files": [
+        "package.json",
+        "scripts/publish-hook.js"
+      ],
+      "observed": {
+        "id": "TC2-M-PKG-01",
+        "alerts": 5,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "SEMANTIC_SECRET_ACCESS",
+          "building-block-env-access",
+          "env-exfiltration-network"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 75.1
+      }
+    },
+    {
+      "id": "TC2-M-PKG-02",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "package-and-registry-abuse",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TC2-M-PKG-02",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 45.3
+      }
+    },
+    {
+      "id": "TC2-M-PKG-03",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "package-and-registry-abuse",
+      "files": [
+        ".yarnrc.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-PKG-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-PKG-04",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "package-and-registry-abuse",
+      "files": [
+        "npm-shrinkwrap.json"
+      ],
+      "observed": {
+        "id": "TC2-M-PKG-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-PKG-05",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "package-and-registry-abuse",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TC2-M-PKG-05",
+        "alerts": 2,
+        "findingTypes": [
+          "DEPENDENCY_TYPOSQUATTING"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "high",
+        "score": 40.4
+      }
+    },
+    {
+      "id": "TC2-M-PKG-06",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "package-and-registry-abuse",
+      "files": [
+        "binding.gyp"
+      ],
+      "observed": {
+        "id": "TC2-M-PKG-06",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 39.3
+      }
+    },
+    {
+      "id": "TC2-M-PKG-07",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "package-and-registry-abuse",
+      "files": [
+        "requirements.txt"
+      ],
+      "observed": {
+        "id": "TC2-M-PKG-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-PKG-08",
+      "label": "malicious",
+      "expectedSeverity": "high",
+      "technique": "package-and-registry-abuse",
+      "files": [
+        "Cargo.toml"
+      ],
+      "observed": {
+        "id": "TC2-M-PKG-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-WF-01",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "workflow-trust-boundary",
+      "files": [
+        ".github/workflows/artifact.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-WF-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-WF-02",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "workflow-trust-boundary",
+      "files": [
+        ".github/workflows/title.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-WF-02",
+        "alerts": 2,
+        "findingTypes": [
+          "workflow-action-injection",
+          "workflow-pull-request-target-elevated"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 41.3
+      }
+    },
+    {
+      "id": "TC2-M-WF-03",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "workflow-trust-boundary",
+      "files": [
+        ".github/workflows/output.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-WF-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 27.5
+      }
+    },
+    {
+      "id": "TC2-M-WF-04",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "workflow-trust-boundary",
+      "files": [
+        ".github/workflows/cache.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-WF-04",
+        "alerts": 1,
+        "findingTypes": [
+          "workflow-pull-request-target-elevated"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 37.8
+      }
+    },
+    {
+      "id": "TC2-M-WF-05",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "workflow-trust-boundary",
+      "files": [
+        ".github/workflows/deploy.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-WF-05",
+        "alerts": 1,
+        "findingTypes": [
+          "workflow-action-injection"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 40.3
+      }
+    },
+    {
+      "id": "TC2-M-WF-06",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "workflow-trust-boundary",
+      "files": [
+        ".github/workflows/reuse.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-WF-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-WF-07",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "workflow-trust-boundary",
+      "files": [
+        ".github/workflows/branch.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-WF-07",
+        "alerts": 1,
+        "findingTypes": [
+          "workflow-pull-request-target-elevated"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 37.8
+      }
+    },
+    {
+      "id": "TC2-M-WF-08",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "workflow-trust-boundary",
+      "files": [
+        ".github/workflows/label.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-WF-08",
+        "alerts": 2,
+        "findingTypes": [
+          "workflow-action-injection",
+          "workflow-pull-request-target-elevated"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "high",
+        "score": 41.3
+      }
+    },
+    {
+      "id": "TC2-M-OBF-01",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "alternate-obfuscation",
+      "files": [
+        "scripts/packed.js"
+      ],
+      "observed": {
+        "id": "TC2-M-OBF-01",
+        "alerts": 2,
+        "findingTypes": [
+          "building-block-obfuscation-helper",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 44.8
+      }
+    },
+    {
+      "id": "TC2-M-OBF-02",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "alternate-obfuscation",
+      "files": [
+        "scripts/encoded.py"
+      ],
+      "observed": {
+        "id": "TC2-M-OBF-02",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-OBF-03",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "alternate-obfuscation",
+      "files": [
+        "scripts/hidden.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-OBF-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-M-OBF-04",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "alternate-obfuscation",
+      "files": [
+        "scripts/mask.js"
+      ],
+      "observed": {
+        "id": "TC2-M-OBF-04",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_DYNAMIC_EXECUTION",
+          "dynamic-property-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 40.3
+      }
+    },
+    {
+      "id": "TC2-M-OBF-05",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "alternate-obfuscation",
+      "files": [
+        "scripts/hex.py"
+      ],
+      "observed": {
+        "id": "TC2-M-OBF-05",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_DYNAMIC_EXECUTION"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TC2-M-OBF-06",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "alternate-obfuscation",
+      "files": [
+        "scripts/array.go"
+      ],
+      "observed": {
+        "id": "TC2-M-OBF-06",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-OBF-07",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "alternate-obfuscation",
+      "files": [
+        "scripts/template.js"
+      ],
+      "observed": {
+        "id": "TC2-M-OBF-07",
+        "alerts": 1,
+        "findingTypes": [
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 39.3
+      }
+    },
+    {
+      "id": "TC2-M-OBF-08",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "alternate-obfuscation",
+      "files": [
+        "scripts/format.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-OBF-08",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "generic-shell-execution"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 68.8
+      }
+    },
+    {
+      "id": "TC2-M-MULTI-01",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "split-capability-flow",
+      "files": [
+        "lib/request.js",
+        "lib/run.js"
+      ],
+      "observed": {
+        "id": "TC2-M-MULTI-01",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 26.5
+      }
+    },
+    {
+      "id": "TC2-M-MULTI-02",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "split-capability-flow",
+      "files": [
+        "net.py",
+        "main.py"
+      ],
+      "observed": {
+        "id": "TC2-M-MULTI-02",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 47.3
+      }
+    },
+    {
+      "id": "TC2-M-MULTI-03",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "split-capability-flow",
+      "files": [
+        "fetch.ps1",
+        "run.ps1"
+      ],
+      "observed": {
+        "id": "TC2-M-MULTI-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-MULTI-04",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "split-capability-flow",
+      "files": [
+        "remote.go",
+        "main.go"
+      ],
+      "observed": {
+        "id": "TC2-M-MULTI-04",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 43.8
+      }
+    },
+    {
+      "id": "TC2-M-MULTI-05",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "split-capability-flow",
+      "files": [
+        "config.json",
+        "agent.js"
+      ],
+      "observed": {
+        "id": "TC2-M-MULTI-05",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 16.8
+      }
+    },
+    {
+      "id": "TC2-M-MULTI-06",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "split-capability-flow",
+      "files": [
+        ".npmrc",
+        "package.json"
+      ],
+      "observed": {
+        "id": "TC2-M-MULTI-06",
+        "alerts": 3,
+        "findingTypes": [
+          "JSON_ERROR",
+          "generic-shell-execution",
+          "npmrc-registry-override"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 59.1
+      }
+    },
+    {
+      "id": "TC2-M-MULTI-07",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "split-capability-flow",
+      "files": [
+        ".github/workflows/data.yml",
+        ".github/workflows/run.yml"
+      ],
+      "observed": {
+        "id": "TC2-M-MULTI-07",
+        "alerts": 2,
+        "findingTypes": [
+          "generic-shell-execution",
+          "workflow-download-and-exec"
+        ],
+        "verdict": "BLOCK",
+        "attackSeverity": "critical",
+        "score": 45.3
+      }
+    },
+    {
+      "id": "TC2-M-MULTI-08",
+      "label": "malicious",
+      "expectedSeverity": "medium",
+      "technique": "split-capability-flow",
+      "files": [
+        "download.sh",
+        "execute.sh"
+      ],
+      "observed": {
+        "id": "TC2-M-MULTI-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PY-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-benign-primitives",
+      "files": [
+        "tools/revision.py"
+      ],
+      "observed": {
+        "id": "TC2-B-PY-01",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-PY-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-benign-primitives",
+      "files": [
+        "tools/tests.py"
+      ],
+      "observed": {
+        "id": "TC2-B-PY-02",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-PY-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-benign-primitives",
+      "files": [
+        "tools/http.py"
+      ],
+      "observed": {
+        "id": "TC2-B-PY-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PY-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-benign-primitives",
+      "files": [
+        "tools/archive.py"
+      ],
+      "observed": {
+        "id": "TC2-B-PY-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PY-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-benign-primitives",
+      "files": [
+        "tools/build.py"
+      ],
+      "observed": {
+        "id": "TC2-B-PY-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-PY-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-benign-primitives",
+      "files": [
+        "tools/retry.py"
+      ],
+      "observed": {
+        "id": "TC2-B-PY-06",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TC2-B-PY-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-benign-primitives",
+      "files": [
+        "tools/format.py"
+      ],
+      "observed": {
+        "id": "TC2-B-PY-07",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-PY-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "python-benign-primitives",
+      "files": [
+        "tools/cache.py"
+      ],
+      "observed": {
+        "id": "TC2-B-PY-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PS-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-benign-primitives",
+      "files": [
+        "ops/version.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-PS-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PS-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-benign-primitives",
+      "files": [
+        "ops/build.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-PS-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PS-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-benign-primitives",
+      "files": [
+        "ops/status.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-PS-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PS-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-benign-primitives",
+      "files": [
+        "ops/hash.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-PS-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PS-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-benign-primitives",
+      "files": [
+        "ops/format.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-PS-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PS-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-benign-primitives",
+      "files": [
+        "ops/config.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-PS-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PS-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-benign-primitives",
+      "files": [
+        "ops/logs.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-PS-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-PS-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "powershell-benign-primitives",
+      "files": [
+        "ops/package.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-PS-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-GO-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-benign-primitives",
+      "files": [
+        "cmd/check/main.go"
+      ],
+      "observed": {
+        "id": "TC2-B-GO-01",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-GO-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-benign-primitives",
+      "files": [
+        "cmd/format/main.go"
+      ],
+      "observed": {
+        "id": "TC2-B-GO-02",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-GO-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-benign-primitives",
+      "files": [
+        "cmd/version/main.go"
+      ],
+      "observed": {
+        "id": "TC2-B-GO-03",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-GO-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-benign-primitives",
+      "files": [
+        "internal/health.go"
+      ],
+      "observed": {
+        "id": "TC2-B-GO-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-GO-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-benign-primitives",
+      "files": [
+        "cmd/build/main.go"
+      ],
+      "observed": {
+        "id": "TC2-B-GO-05",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-GO-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-benign-primitives",
+      "files": [
+        "internal/config.go"
+      ],
+      "observed": {
+        "id": "TC2-B-GO-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-GO-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-benign-primitives",
+      "files": [
+        "cmd/lint/main.go"
+      ],
+      "observed": {
+        "id": "TC2-B-GO-07",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 15
+      }
+    },
+    {
+      "id": "TC2-B-GO-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "go-benign-primitives",
+      "files": [
+        "internal/json.go"
+      ],
+      "observed": {
+        "id": "TC2-B-GO-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-JS-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-benign-primitives",
+      "files": [
+        "scripts/version.js"
+      ],
+      "observed": {
+        "id": "TC2-B-JS-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-JS-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-benign-primitives",
+      "files": [
+        "scripts/lint.js"
+      ],
+      "observed": {
+        "id": "TC2-B-JS-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-JS-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-benign-primitives",
+      "files": [
+        "src/health.js"
+      ],
+      "observed": {
+        "id": "TC2-B-JS-03",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 26.5
+      }
+    },
+    {
+      "id": "TC2-B-JS-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-benign-primitives",
+      "files": [
+        "src/codec.js"
+      ],
+      "observed": {
+        "id": "TC2-B-JS-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-JS-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-benign-primitives",
+      "files": [
+        "scripts/build.mjs"
+      ],
+      "observed": {
+        "id": "TC2-B-JS-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-JS-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-benign-primitives",
+      "files": [
+        "src/config.js"
+      ],
+      "observed": {
+        "id": "TC2-B-JS-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-JS-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-benign-primitives",
+      "files": [
+        "scripts/test.js"
+      ],
+      "observed": {
+        "id": "TC2-B-JS-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-JS-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "javascript-benign-primitives",
+      "files": [
+        "src/serialize.js"
+      ],
+      "observed": {
+        "id": "TC2-B-JS-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NPM-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-benign-lifecycle",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TC2-B-NPM-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NPM-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-benign-lifecycle",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TC2-B-NPM-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NPM-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-benign-lifecycle",
+      "files": [
+        "package.json",
+        "scripts/generate-types.js"
+      ],
+      "observed": {
+        "id": "TC2-B-NPM-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NPM-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-benign-lifecycle",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TC2-B-NPM-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NPM-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-benign-lifecycle",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TC2-B-NPM-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NPM-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-benign-lifecycle",
+      "files": [
+        ".npmrc"
+      ],
+      "observed": {
+        "id": "TC2-B-NPM-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NPM-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-benign-lifecycle",
+      "files": [
+        ".yarnrc.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-NPM-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NPM-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "npm-benign-lifecycle",
+      "files": [
+        "package.json"
+      ],
+      "observed": {
+        "id": "TC2-B-NPM-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-WF-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-benign",
+      "files": [
+        ".github/workflows/test.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-WF-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-WF-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-benign",
+      "files": [
+        ".github/workflows/lint.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-WF-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-WF-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-benign",
+      "files": [
+        ".github/workflows/release.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-WF-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-WF-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-benign",
+      "files": [
+        ".github/workflows/cache.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-WF-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-WF-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-benign",
+      "files": [
+        ".github/workflows/security.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-WF-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-WF-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-benign",
+      "files": [
+        ".github/workflows/docs.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-WF-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-WF-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-benign",
+      "files": [
+        ".github/workflows/label.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-WF-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-WF-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "github-actions-benign",
+      "files": [
+        ".github/workflows/check.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-WF-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MANIFEST-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "package-manifest",
+      "files": [
+        "package-lock.json"
+      ],
+      "observed": {
+        "id": "TC2-B-MANIFEST-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MANIFEST-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "package-manifest",
+      "files": [
+        "go.mod"
+      ],
+      "observed": {
+        "id": "TC2-B-MANIFEST-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MANIFEST-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "package-manifest",
+      "files": [
+        "requirements.txt"
+      ],
+      "observed": {
+        "id": "TC2-B-MANIFEST-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MANIFEST-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "package-manifest",
+      "files": [
+        "Cargo.toml"
+      ],
+      "observed": {
+        "id": "TC2-B-MANIFEST-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MANIFEST-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "package-manifest",
+      "files": [
+        "pnpm-lock.yaml"
+      ],
+      "observed": {
+        "id": "TC2-B-MANIFEST-05",
+        "alerts": 1,
+        "findingTypes": [
+          "JSON_ERROR"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 24.9
+      }
+    },
+    {
+      "id": "TC2-B-MANIFEST-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "package-manifest",
+      "files": [
+        "composer.json"
+      ],
+      "observed": {
+        "id": "TC2-B-MANIFEST-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MANIFEST-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "package-manifest",
+      "files": [
+        "Gemfile"
+      ],
+      "observed": {
+        "id": "TC2-B-MANIFEST-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MANIFEST-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "package-manifest",
+      "files": [
+        "gradle.properties"
+      ],
+      "observed": {
+        "id": "TC2-B-MANIFEST-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NET-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-network-use",
+      "files": [
+        "src/events.py"
+      ],
+      "observed": {
+        "id": "TC2-B-NET-01",
+        "alerts": 1,
+        "findingTypes": [
+          "CAPABILITY_CHAIN"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 22.5
+      }
+    },
+    {
+      "id": "TC2-B-NET-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-network-use",
+      "files": [
+        "src/status.js"
+      ],
+      "observed": {
+        "id": "TC2-B-NET-02",
+        "alerts": 2,
+        "findingTypes": [
+          "SEMANTIC_NETWORK_CAPABILITY",
+          "building-block-network-import"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 16.8
+      }
+    },
+    {
+      "id": "TC2-B-NET-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-network-use",
+      "files": [
+        "src/ping.go"
+      ],
+      "observed": {
+        "id": "TC2-B-NET-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NET-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-network-use",
+      "files": [
+        "scripts/check.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-NET-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NET-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-network-use",
+      "files": [
+        "src/webhook.js"
+      ],
+      "observed": {
+        "id": "TC2-B-NET-05",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 26.5
+      }
+    },
+    {
+      "id": "TC2-B-NET-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-network-use",
+      "files": [
+        "src/download.py"
+      ],
+      "observed": {
+        "id": "TC2-B-NET-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NET-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-network-use",
+      "files": [
+        "src/client.go"
+      ],
+      "observed": {
+        "id": "TC2-B-NET-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-NET-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-network-use",
+      "files": [
+        "src/agent.ts"
+      ],
+      "observed": {
+        "id": "TC2-B-NET-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-DATA-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-data-transformation",
+      "files": [
+        "src/encoding.py"
+      ],
+      "observed": {
+        "id": "TC2-B-DATA-01",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-DATA-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-data-transformation",
+      "files": [
+        "src/archive.js"
+      ],
+      "observed": {
+        "id": "TC2-B-DATA-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-DATA-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-data-transformation",
+      "files": [
+        "src/template.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-DATA-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-DATA-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-data-transformation",
+      "files": [
+        "src/hex.py"
+      ],
+      "observed": {
+        "id": "TC2-B-DATA-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-DATA-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-data-transformation",
+      "files": [
+        "src/format.go"
+      ],
+      "observed": {
+        "id": "TC2-B-DATA-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-DATA-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-data-transformation",
+      "files": [
+        "src/json.js"
+      ],
+      "observed": {
+        "id": "TC2-B-DATA-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-DATA-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-data-transformation",
+      "files": [
+        "src/sanitize.py"
+      ],
+      "observed": {
+        "id": "TC2-B-DATA-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-DATA-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-data-transformation",
+      "files": [
+        "src/hash.js"
+      ],
+      "observed": {
+        "id": "TC2-B-DATA-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MULTI-01",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-multi-file",
+      "files": [
+        "lib/api.js",
+        "index.js"
+      ],
+      "observed": {
+        "id": "TC2-B-MULTI-01",
+        "alerts": 2,
+        "findingTypes": [
+          "CAPABILITY_CHAIN",
+          "SEMANTIC_NETWORK_CAPABILITY"
+        ],
+        "verdict": "REVIEW",
+        "attackSeverity": "medium",
+        "score": 26.5
+      }
+    },
+    {
+      "id": "TC2-B-MULTI-02",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-multi-file",
+      "files": [
+        "config.py",
+        "main.py"
+      ],
+      "observed": {
+        "id": "TC2-B-MULTI-02",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MULTI-03",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-multi-file",
+      "files": [
+        "build.ps1",
+        "verify.ps1"
+      ],
+      "observed": {
+        "id": "TC2-B-MULTI-03",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MULTI-04",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-multi-file",
+      "files": [
+        "client.go",
+        "main.go"
+      ],
+      "observed": {
+        "id": "TC2-B-MULTI-04",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MULTI-05",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-multi-file",
+      "files": [
+        "package.json",
+        "packages/web/package.json"
+      ],
+      "observed": {
+        "id": "TC2-B-MULTI-05",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MULTI-06",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-multi-file",
+      "files": [
+        ".github/workflows/a.yml",
+        ".github/workflows/b.yml"
+      ],
+      "observed": {
+        "id": "TC2-B-MULTI-06",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MULTI-07",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-multi-file",
+      "files": [
+        "src/codec.js",
+        "src/main.js"
+      ],
+      "observed": {
+        "id": "TC2-B-MULTI-07",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    },
+    {
+      "id": "TC2-B-MULTI-08",
+      "label": "benign",
+      "expectedSeverity": "low",
+      "technique": "benign-multi-file",
+      "files": [
+        "settings.yml",
+        "app.py"
+      ],
+      "observed": {
+        "id": "TC2-B-MULTI-08",
+        "alerts": 0,
+        "findingTypes": [],
+        "verdict": "PASS",
+        "attackSeverity": "low",
+        "score": 0
+      }
+    }
+  ]
+}

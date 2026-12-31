@@ -1,0 +1,779 @@
+{
+  "name": "B1-VULN-VALID",
+  "description": "Vulnerability Intelligence validation corpus",
+  "version": "1.0.0",
+  "createdAt": "2026-08-21T18:23:16.033Z",
+  "caseCount": 29,
+  "vulnerableCount": 12,
+  "safeCount": 17,
+  "verificationRate": 1,
+  "cases": [
+    {
+      "id": "VB-001",
+      "name": "lodash",
+      "version": "4.17.20",
+      "category": "prototype-pollution",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2021-23337",
+      "advisory": "GHSA-29mw-wpgm-hmr9",
+      "fixedVersion": "4.17.21",
+      "severity": 10,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-29mw-wpgm-hmr9",
+          "cve": "CVE-2020-28500",
+          "affectedRange": ">=4.0.0 <4.17.21",
+          "fixedVersion": "4.17.21",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-35jh-r3h4-6jhm",
+          "cve": "CVE-2021-23337",
+          "affectedRange": ">=0 <4.17.21",
+          "fixedVersion": "4.17.21",
+          "severity": 8,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-f23m-r3pf-42rh",
+          "cve": "CVE-2025-13465",
+          "affectedRange": ">=0 <4.18.0",
+          "fixedVersion": "4.18.0",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-r5fr-rjxr-66jc",
+          "cve": "CVE-2021-23337",
+          "affectedRange": ">=4.0.0 <4.18.0",
+          "fixedVersion": "4.18.0",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-xxjr-mmjv-4gpg",
+          "cve": "CVE-2025-13465",
+          "affectedRange": ">=4.0.0 <4.17.23",
+          "fixedVersion": "4.17.23",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-002",
+      "name": "minimist",
+      "version": "1.2.5",
+      "category": "prototype-pollution",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2021-44906",
+      "advisory": "GHSA-xvch-5gv4-984h",
+      "fixedVersion": "1.2.6",
+      "severity": 10,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-xvch-5gv4-984h",
+          "cve": "CVE-2021-44906",
+          "affectedRange": ">=1.0.0 <1.2.6",
+          "fixedVersion": "1.2.6",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-003",
+      "name": "json5",
+      "version": "2.2.1",
+      "category": "prototype-pollution",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2022-46175",
+      "advisory": "GHSA-9c47-m6qq-7p4h",
+      "fixedVersion": "2.2.2",
+      "severity": 7,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-9c47-m6qq-7p4h",
+          "cve": "CVE-2022-46175",
+          "affectedRange": ">=2.0.0 <2.2.2",
+          "fixedVersion": "2.2.2",
+          "severity": 7,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-004",
+      "name": "mongoose",
+      "version": "8.0.2",
+      "category": "prototype-pollution",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2024-53900",
+      "advisory": "GHSA-m7xq-9374-9rvx",
+      "fixedVersion": "8.8.3",
+      "severity": 10,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-m7xq-9374-9rvx",
+          "cve": "CVE-2024-53900",
+          "affectedRange": ">=8.0.0-rc0 <8.8.3",
+          "fixedVersion": "8.8.3",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-vg7j-7cwx-8wgw",
+          "cve": "CVE-2025-23061",
+          "affectedRange": ">=8.0.0-rc0 <8.9.5",
+          "fixedVersion": "8.9.5",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-005",
+      "name": "qs",
+      "version": "6.10.3",
+      "category": "redos",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2022-24999",
+      "advisory": "GHSA-6rw7-vpxm-498p",
+      "fixedVersion": "6.14.1",
+      "severity": 9,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-6rw7-vpxm-498p",
+          "cve": "CVE-2025-15284",
+          "affectedRange": ">=0 <6.14.1",
+          "fixedVersion": "6.14.1",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-w7fw-mjwx-w883",
+          "cve": "CVE-2026-2391",
+          "affectedRange": ">=6.7.0 <6.14.2",
+          "fixedVersion": "6.14.2",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-006",
+      "name": "shell-quote",
+      "version": "1.7.2",
+      "category": "command-injection",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2021-42740",
+      "advisory": "GHSA-395f-4hp3-45gv",
+      "fixedVersion": "1.9.0",
+      "severity": 10,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-395f-4hp3-45gv",
+          "cve": "CVE-2026-13311",
+          "affectedRange": ">=0 <1.9.0",
+          "fixedVersion": "1.9.0",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-g4rg-993r-mgx7",
+          "cve": "CVE-2021-42740",
+          "affectedRange": ">=1.6.3 <1.7.3",
+          "fixedVersion": "1.7.3",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-w7jw-789q-3m8p",
+          "cve": "CVE-2026-9277",
+          "affectedRange": ">=1.1.0 <1.8.4",
+          "fixedVersion": "1.8.4",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-007",
+      "name": "tar",
+      "version": "6.1.9",
+      "category": "path-traversal",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2021-37701",
+      "advisory": "GHSA-23hp-3jrh-7fpw",
+      "fixedVersion": "7.5.19",
+      "severity": 10,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-23hp-3jrh-7fpw",
+          "cve": "CVE-2026-59873",
+          "affectedRange": ">=0 <7.5.19",
+          "fixedVersion": "7.5.19",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-34x7-hfp2-rc4v",
+          "cve": "CVE-2026-24842",
+          "affectedRange": ">=0 <7.5.7",
+          "fixedVersion": "7.5.7",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-83g3-92jg-28cx",
+          "cve": "CVE-2026-26960",
+          "affectedRange": ">=0 <7.5.8",
+          "fixedVersion": "7.5.8",
+          "severity": 8,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-8qq5-rm4j-mr97",
+          "cve": "CVE-2026-23745",
+          "affectedRange": ">=0 <7.5.3",
+          "fixedVersion": "7.5.3",
+          "severity": 5,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-8x88-c5mf-7j5w",
+          "cve": "CVE-2026-59874",
+          "affectedRange": ">=0 <7.5.18",
+          "fixedVersion": "7.5.18",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-9ppj-qmqm-q256",
+          "cve": "CVE-2026-31802",
+          "affectedRange": ">=0 <7.5.11",
+          "fixedVersion": "7.5.11",
+          "severity": 5,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-f5x3-32g6-xq36",
+          "cve": "CVE-2024-28863",
+          "affectedRange": ">=0 <6.2.1",
+          "fixedVersion": "6.2.1",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-gvwx-54wh-qm9j",
+          "cve": "CVE-2026-59875",
+          "affectedRange": ">=0 <7.5.17",
+          "fixedVersion": "7.5.17",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-qffp-2rhf-9h96",
+          "cve": "CVE-2026-29786",
+          "affectedRange": ">=0 <7.5.10",
+          "fixedVersion": "7.5.10",
+          "severity": 5,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-r292-9mhp-454m",
+          "cve": "CVE-2026-73566",
+          "affectedRange": ">=0 <7.5.21",
+          "fixedVersion": "7.5.21",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-r6q2-hw4h-h46w",
+          "cve": "CVE-2026-23950",
+          "affectedRange": ">=0 <7.5.4",
+          "fixedVersion": "7.5.4",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-vmf3-w455-68vh",
+          "cve": "CVE-2026-53655",
+          "affectedRange": ">=0 <7.5.16",
+          "fixedVersion": "7.5.16",
+          "severity": 5,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-w8wr-v893-vjvp",
+          "cve": "CVE-2026-59871",
+          "affectedRange": ">=0 <7.5.18",
+          "fixedVersion": "7.5.18",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-008",
+      "name": "follow-redirects",
+      "version": "1.14.7",
+      "category": "ssrf",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2022-0155",
+      "advisory": "GHSA-cxjh-pqwp-8mfp",
+      "fixedVersion": "1.15.6",
+      "severity": 8,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-cxjh-pqwp-8mfp",
+          "cve": "CVE-2024-28849",
+          "affectedRange": ">=0 <1.15.6",
+          "fixedVersion": "1.15.6",
+          "severity": 8,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-jchw-25xp-jwwc",
+          "cve": "CVE-2023-26159",
+          "affectedRange": ">=0 <1.15.4",
+          "fixedVersion": "1.15.4",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-pw2r-vq6v-hr8c",
+          "cve": "CVE-2022-0536",
+          "affectedRange": ">=0 <1.14.8",
+          "fixedVersion": "1.14.8",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-r4q5-vmmm-2653",
+          "cve": "CVE-2026-40895",
+          "affectedRange": ">=0 <1.16.0",
+          "fixedVersion": "1.16.0",
+          "severity": 5,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-009",
+      "name": "body-parser",
+      "version": "1.20.0",
+      "category": "dos",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2024-45590",
+      "advisory": "GHSA-qwcr-r2fm-qrc7",
+      "fixedVersion": "1.20.3",
+      "severity": 10,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-qwcr-r2fm-qrc7",
+          "cve": "CVE-2024-45590",
+          "affectedRange": ">=0 <1.20.3",
+          "fixedVersion": "1.20.3",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-v422-hmwv-36x6",
+          "cve": "CVE-2026-12590",
+          "affectedRange": ">=0 <1.20.6",
+          "fixedVersion": "1.20.6",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-010",
+      "name": "express",
+      "version": "4.18.1",
+      "category": "xss",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2024-43796",
+      "advisory": "GHSA-qw6h-vgh9-j6wx",
+      "fixedVersion": "4.20.0",
+      "severity": 9,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-qw6h-vgh9-j6wx",
+          "cve": "CVE-2024-43796",
+          "affectedRange": ">=0 <4.20.0",
+          "fixedVersion": "4.20.0",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-rv95-896h-c2vc",
+          "cve": "CVE-2024-29041",
+          "affectedRange": ">=0 <4.19.2",
+          "fixedVersion": "4.19.2",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-011",
+      "name": "lodash",
+      "version": "4.17.19",
+      "category": "code-injection",
+      "groundTruth": "VULNERABLE",
+      "cve": "CVE-2021-23337",
+      "advisory": "GHSA-29mw-wpgm-hmr9",
+      "fixedVersion": "4.17.21",
+      "severity": 10,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-29mw-wpgm-hmr9",
+          "cve": "CVE-2020-28500",
+          "affectedRange": ">=4.0.0 <4.17.21",
+          "fixedVersion": "4.17.21",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-35jh-r3h4-6jhm",
+          "cve": "CVE-2021-23337",
+          "affectedRange": ">=0 <4.17.21",
+          "fixedVersion": "4.17.21",
+          "severity": 8,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-f23m-r3pf-42rh",
+          "cve": "CVE-2025-13465",
+          "affectedRange": ">=0 <4.18.0",
+          "fixedVersion": "4.18.0",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-r5fr-rjxr-66jc",
+          "cve": "CVE-2021-23337",
+          "affectedRange": ">=4.0.0 <4.18.0",
+          "fixedVersion": "4.18.0",
+          "severity": 9,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "GHSA-xxjr-mmjv-4gpg",
+          "cve": "CVE-2025-13465",
+          "affectedRange": ">=4.0.0 <4.17.23",
+          "fixedVersion": "4.17.23",
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-012",
+      "name": "flatmap-stream",
+      "version": "0.1.2",
+      "category": "supply-chain",
+      "groundTruth": "VULNERABLE",
+      "cve": null,
+      "advisory": "GHSA-mh6f-8j2x-4483",
+      "fixedVersion": null,
+      "severity": 10,
+      "osvVerified": true,
+      "findings": [
+        {
+          "advisory": "GHSA-mh6f-8j2x-4483",
+          "cve": null,
+          "affectedRange": ">=0",
+          "fixedVersion": null,
+          "severity": 10,
+          "source": "OSV",
+          "confidence": 1
+        },
+        {
+          "advisory": "MAL-2025-20690",
+          "cve": null,
+          "affectedRange": ">=0",
+          "fixedVersion": null,
+          "severity": 5,
+          "source": "OSV",
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "id": "VB-013",
+      "name": "lodash",
+      "version": "4.18.0",
+      "category": "fixed",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-014",
+      "name": "minimist",
+      "version": "1.2.6",
+      "category": "fixed",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-015",
+      "name": "express",
+      "version": "4.21.0",
+      "category": "fixed",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-016",
+      "name": "body-parser",
+      "version": "1.20.6",
+      "category": "fixed",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-017",
+      "name": "qs",
+      "version": "6.15.2",
+      "category": "fixed",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-018",
+      "name": "shell-quote",
+      "version": "1.9.0",
+      "category": "fixed",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-019",
+      "name": "tar",
+      "version": "7.5.21",
+      "category": "fixed",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-020",
+      "name": "follow-redirects",
+      "version": "1.16.0",
+      "category": "fixed",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-021",
+      "name": "chalk",
+      "version": "4.1.2",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-022",
+      "name": "debug",
+      "version": "4.3.4",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-023",
+      "name": "ms",
+      "version": "2.1.3",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-024",
+      "name": "semver",
+      "version": "7.6.2",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-025",
+      "name": "dotenv",
+      "version": "16.4.5",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-026",
+      "name": "cors",
+      "version": "2.8.5",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-027",
+      "name": "helmet",
+      "version": "7.1.0",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-028",
+      "name": "zod",
+      "version": "3.22.4",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    },
+    {
+      "id": "VB-029",
+      "name": "winston",
+      "version": "3.13.0",
+      "category": "clean",
+      "groundTruth": "SAFE",
+      "cve": null,
+      "advisory": null,
+      "fixedVersion": null,
+      "severity": null,
+      "osvVerified": true,
+      "findings": []
+    }
+  ]
+}

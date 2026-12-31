@@ -1,0 +1,142 @@
+{
+  "details": [
+    {
+      "name": "express",
+      "version": "4.18.2",
+      "expected": "PASS",
+      "actual": "BLOCK",
+      "maxSev": 9,
+      "alerts": 26,
+      "pass": false,
+      "intents": []
+    },
+    {
+      "name": "axios",
+      "version": "1.6.2",
+      "expected": "PASS",
+      "actual": "PASS",
+      "maxSev": 7,
+      "alerts": 111,
+      "pass": true,
+      "intents": []
+    },
+    {
+      "name": "chalk",
+      "version": "4.1.2",
+      "expected": "PASS",
+      "actual": "PASS",
+      "maxSev": 1,
+      "alerts": 10,
+      "pass": true,
+      "intents": []
+    },
+    {
+      "name": "dotenv",
+      "version": "16.4.5",
+      "expected": "PASS",
+      "actual": "PASS",
+      "maxSev": 5,
+      "alerts": 46,
+      "pass": true,
+      "intents": []
+    },
+    {
+      "name": "commander",
+      "version": "12.1.0",
+      "expected": "PASS",
+      "actual": "PASS",
+      "maxSev": 4,
+      "alerts": 29,
+      "pass": true,
+      "intents": []
+    },
+    {
+      "name": "uuid",
+      "version": "9.0.1",
+      "expected": "PASS",
+      "actual": "PASS",
+      "maxSev": 0,
+      "alerts": 0,
+      "pass": true,
+      "intents": []
+    },
+    {
+      "name": "ws",
+      "version": "8.14.2",
+      "expected": "PASS",
+      "actual": "PASS",
+      "maxSev": 7,
+      "alerts": 26,
+      "pass": true,
+      "intents": []
+    },
+    {
+      "name": "winston",
+      "version": "3.13.0",
+      "expected": "PASS",
+      "actual": "PASS",
+      "maxSev": 5,
+      "alerts": 53,
+      "pass": true,
+      "intents": []
+    },
+    {
+      "name": "cors",
+      "version": "2.8.5",
+      "expected": "PASS",
+      "actual": "PASS",
+      "maxSev": 1,
+      "alerts": 3,
+      "pass": true,
+      "intents": []
+    },
+    {
+      "name": "event-stream",
+      "version": "4.0.1",
+      "expected": "BLOCK",
+      "actual": "PASS",
+      "maxSev": 1,
+      "alerts": 19,
+      "pass": false,
+      "intents": []
+    },
+    {
+      "name": "ua-parser-js",
+      "version": "0.7.33",
+      "expected": "BLOCK",
+      "actual": "PASS",
+      "maxSev": 5,
+      "alerts": 7,
+      "pass": false,
+      "intents": []
+    },
+    {
+      "name": "coa",
+      "version": "2.0.2",
+      "expected": "BLOCK",
+      "actual": "PASS",
+      "maxSev": 4,
+      "alerts": 23,
+      "pass": false,
+      "intents": []
+    },
+    {
+      "name": "colors",
+      "version": "1.4.1",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "maxSev": 9,
+      "alerts": 13,
+      "pass": true,
+      "intents": []
+    }
+  ],
+  "summary": {
+    "passCorrect": 8,
+    "passTotal": 9,
+    "blockCorrect": 1,
+    "blockTotal": 4,
+    "overallCorrect": 9,
+    "overallTotal": 13
+  }
+}

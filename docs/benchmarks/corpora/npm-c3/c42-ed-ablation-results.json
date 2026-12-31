@@ -1,0 +1,7529 @@
+{
+  "results": [
+    {
+      "id": "MW-001",
+      "name": "event-stream",
+      "version": "4.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-injected",
+      "verdict": "UNKNOWN",
+      "evidenceDecision": null
+    },
+    {
+      "id": "MW-002",
+      "name": "flatmap-stream",
+      "version": "0.1.2",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-payload",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:46.982Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "MW-003",
+      "name": "ua-parser-js",
+      "version": "0.7.33",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-injected",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:48.722Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-004",
+      "name": "coa",
+      "version": "2.0.2",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-injected",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:49.297Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-005",
+      "name": "rc",
+      "version": "1.2.8",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-injected",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:49.812Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-006",
+      "name": "colors",
+      "version": "1.4.1",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-sabotage",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:50.417Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-007",
+      "name": "faker",
+      "version": "6.6.6",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-sabotage",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:50.951Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-008",
+      "name": "purejs",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:52.084Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-009",
+      "name": "jdb.js",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:53.327Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "MW-010",
+      "name": "botnet",
+      "version": "0.1.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-botnet",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:55.334Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-011",
+      "name": "net-proxy",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:55.824Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-012",
+      "name": "node-tls",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "UNKNOWN",
+      "evidenceDecision": null
+    },
+    {
+      "id": "MW-013",
+      "name": "npm-updater",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:58.138Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "MW-014",
+      "name": "proxy-server",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:58.638Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-015",
+      "name": "stringutils",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:59.139Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-016",
+      "name": "uuid-validate",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:01:59.647Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-017",
+      "name": "xml-parser",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:02:00.153Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "MW-018",
+      "name": "yaml-parser",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:02:00.719Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-019",
+      "name": "zip-local",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-obfuscated",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:02:01.247Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-020",
+      "name": "loady",
+      "version": "1.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-native",
+      "verdict": "UNKNOWN",
+      "evidenceDecision": null
+    },
+    {
+      "id": "MW-021",
+      "name": "crossenv",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "typosquatting",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:02:03.926Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "MW-022",
+      "name": "crossenv",
+      "version": "1.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "typosquatting",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:02:04.857Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "MW-023",
+      "name": "mongose",
+      "version": "1.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "typosquatting",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:02:05.722Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "MW-024",
+      "name": "qs",
+      "version": "6.11.0",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:02:45.232Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-025",
+      "name": "minimist",
+      "version": "1.2.6",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:02:59.776Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-026",
+      "name": "node-fetch",
+      "version": "2.6.7",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:21.538Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-027",
+      "name": "shell-quote",
+      "version": "1.7.3",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:22.347Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-028",
+      "name": "tar",
+      "version": "6.1.11",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:25.861Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-029",
+      "name": "glob-parent",
+      "version": "5.1.2",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:27.082Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-030",
+      "name": "crypto-js",
+      "version": "4.1.1",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:28.383Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "MW-031",
+      "name": "node-forge",
+      "version": "1.3.0",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:33.245Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-032",
+      "name": "follow-redirects",
+      "version": "1.15.2",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:36.253Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-033",
+      "name": "xml2js",
+      "version": "0.4.23",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:37.539Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-034",
+      "name": "ssri",
+      "version": "8.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:38.511Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-035",
+      "name": "y18n",
+      "version": "5.0.8",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:39.339Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-036",
+      "name": "ini",
+      "version": "1.3.8",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:40.023Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-037",
+      "name": "node-notifier",
+      "version": "8.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:48.660Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-038",
+      "name": "trim",
+      "version": "0.0.3",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:49.124Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-039",
+      "name": "trim-newlines",
+      "version": "3.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:49.694Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-040",
+      "name": "nth-check",
+      "version": "2.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:50.267Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-041",
+      "name": "css-what",
+      "version": "5.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:51.104Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-042",
+      "name": "simple-get",
+      "version": "4.0.1",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:51.704Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-043",
+      "name": "json5",
+      "version": "2.2.2",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "UNKNOWN",
+      "evidenceDecision": null
+    },
+    {
+      "id": "MW-044",
+      "name": "loader-utils",
+      "version": "2.0.4",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:53.748Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-045",
+      "name": "word-wrap",
+      "version": "1.2.4",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:03:54.435Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-046",
+      "name": "terser",
+      "version": "5.14.2",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:00.547Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-047",
+      "name": "colors",
+      "version": "1.4.0",
+      "groundTruth": "MALICIOUS",
+      "category": "lifecycle-script",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:01.237Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-048",
+      "name": "cross-fetch",
+      "version": "3.1.5",
+      "groundTruth": "MALICIOUS",
+      "category": "dependency-confusion",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:02.314Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-049",
+      "name": "cross-fetch",
+      "version": "3.1.4",
+      "groundTruth": "MALICIOUS",
+      "category": "dependency-confusion",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:03.277Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-050",
+      "name": "ua-parser-js",
+      "version": "0.7.29",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-injected",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:09.048Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-051",
+      "name": "ua-parser-js",
+      "version": "0.8.1",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-injected",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:11.232Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-052",
+      "name": "coa",
+      "version": "1.1.3",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-injected",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:11.743Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-053",
+      "name": "nodemailer",
+      "version": "6.9.7",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:14.518Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-054",
+      "name": "http-proxy-middleware",
+      "version": "2.0.6",
+      "groundTruth": "MALICIOUS",
+      "category": "supply-chain-cve",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:15.985Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "MW-055",
+      "name": "event-stream",
+      "version": "4.0.0",
+      "groundTruth": "MALICIOUS",
+      "category": "malicious-injected",
+      "verdict": "UNKNOWN",
+      "evidenceDecision": null
+    },
+    {
+      "id": "BN-001",
+      "name": "express",
+      "version": "4.18.2",
+      "groundTruth": "BENIGN",
+      "category": "framework",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:18.920Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "BN-002",
+      "name": "socket.io",
+      "version": "4.7.2",
+      "groundTruth": "BENIGN",
+      "category": "framework",
+      "verdict": "UNKNOWN",
+      "evidenceDecision": null
+    },
+    {
+      "id": "BN-003",
+      "name": "axios",
+      "version": "1.6.2",
+      "groundTruth": "BENIGN",
+      "category": "http-client",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:26.674Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-004",
+      "name": "node-fetch",
+      "version": "2.7.0",
+      "groundTruth": "BENIGN",
+      "category": "http-client",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:29.961Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-005",
+      "name": "whatwg-fetch",
+      "version": "3.6.2",
+      "groundTruth": "BENIGN",
+      "category": "http-client",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:30.782Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-006",
+      "name": "form-data",
+      "version": "4.0.0",
+      "groundTruth": "BENIGN",
+      "category": "http-client",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:31.539Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-007",
+      "name": "chalk",
+      "version": "4.1.2",
+      "groundTruth": "BENIGN",
+      "category": "cli",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:32.274Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-008",
+      "name": "commander",
+      "version": "12.1.0",
+      "groundTruth": "BENIGN",
+      "category": "cli",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:33.791Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-009",
+      "name": "rimraf",
+      "version": "5.0.7",
+      "groundTruth": "BENIGN",
+      "category": "cli",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:35.324Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-010",
+      "name": "mkdirp",
+      "version": "3.0.1",
+      "groundTruth": "BENIGN",
+      "category": "cli",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:36.150Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-011",
+      "name": "inquirer",
+      "version": "8.2.6",
+      "groundTruth": "BENIGN",
+      "category": "cli",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:37.907Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-012",
+      "name": "lodash",
+      "version": "4.17.21",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:41.332Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "BN-013",
+      "name": "debug",
+      "version": "4.3.4",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:42.136Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-014",
+      "name": "dotenv",
+      "version": "16.4.5",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:43.240Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-015",
+      "name": "uuid",
+      "version": "9.0.1",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:44.574Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-016",
+      "name": "semver",
+      "version": "7.6.2",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:45.982Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-017",
+      "name": "async",
+      "version": "3.2.5",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:47.668Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-018",
+      "name": "glob",
+      "version": "10.3.10",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:48.977Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-019",
+      "name": "ms",
+      "version": "2.1.3",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:49.472Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-020",
+      "name": "path-to-regexp",
+      "version": "0.1.7",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:50.213Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-021",
+      "name": "safe-buffer",
+      "version": "5.2.1",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:50.631Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-022",
+      "name": "inherits",
+      "version": "2.0.4",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:50.981Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-023",
+      "name": "depd",
+      "version": "2.0.0",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:51.441Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-024",
+      "name": "vary",
+      "version": "1.1.2",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:51.883Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-025",
+      "name": "destroy",
+      "version": "1.2.0",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:52.539Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-026",
+      "name": "unpipe",
+      "version": "1.0.0",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:53.002Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-027",
+      "name": "bytes",
+      "version": "3.1.2",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:53.605Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-028",
+      "name": "toidentifier",
+      "version": "1.0.1",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:54.073Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-029",
+      "name": "array-flatten",
+      "version": "2.1.2",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:54.538Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-030",
+      "name": "setprototypeof",
+      "version": "1.2.0",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:54.935Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-031",
+      "name": "media-typer",
+      "version": "0.3.0",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:55.327Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-032",
+      "name": "range-parser",
+      "version": "1.2.1",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:55.813Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-033",
+      "name": "util-deprecate",
+      "version": "1.0.2",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:56.177Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "BN-034",
+      "name": "safer-buffer",
+      "version": "2.1.2",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:57.325Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-035",
+      "name": "decode-uri-component",
+      "version": "0.2.2",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:58.433Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-036",
+      "name": "forwarded",
+      "version": "0.2.0",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:04:59.102Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-037",
+      "name": "ipaddr.js",
+      "version": "2.1.0",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:01.160Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-038",
+      "name": "helmet",
+      "version": "7.1.0",
+      "groundTruth": "BENIGN",
+      "category": "security",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:05.518Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "BN-039",
+      "name": "xss",
+      "version": "1.0.15",
+      "groundTruth": "BENIGN",
+      "category": "security",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:07.319Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-040",
+      "name": "cors",
+      "version": "2.8.5",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:08.370Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-041",
+      "name": "body-parser",
+      "version": "1.20.2",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:10.098Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "BN-042",
+      "name": "cookie-parser",
+      "version": "1.4.6",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:10.926Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-043",
+      "name": "morgan",
+      "version": "1.10.0",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:11.783Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "BN-044",
+      "name": "multer",
+      "version": "1.4.5-lts.1",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:12.874Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-045",
+      "name": "compression",
+      "version": "1.7.4",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:13.617Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "BN-046",
+      "name": "serve-static",
+      "version": "1.15.0",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:14.514Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-047",
+      "name": "finalhandler",
+      "version": "1.2.0",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:15.268Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "BN-048",
+      "name": "ws",
+      "version": "8.14.2",
+      "groundTruth": "BENIGN",
+      "category": "network",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:17.372Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-049",
+      "name": "redis",
+      "version": "4.6.12",
+      "groundTruth": "BENIGN",
+      "category": "network",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:19.591Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-050",
+      "name": "jsonwebtoken",
+      "version": "9.0.2",
+      "groundTruth": "BENIGN",
+      "category": "crypto",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:21.843Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-051",
+      "name": "bcrypt",
+      "version": "5.1.1",
+      "groundTruth": "BENIGN",
+      "category": "crypto",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:23.926Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-052",
+      "name": "mongoose",
+      "version": "8.0.3",
+      "groundTruth": "BENIGN",
+      "category": "database",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:44.766Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "BN-053",
+      "name": "joi",
+      "version": "17.11.0",
+      "groundTruth": "BENIGN",
+      "category": "validation",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:05:47.417Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-054",
+      "name": "zod",
+      "version": "3.22.4",
+      "groundTruth": "BENIGN",
+      "category": "validation",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:04.341Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-055",
+      "name": "cheerio",
+      "version": "1.0.0-rc.12",
+      "groundTruth": "BENIGN",
+      "category": "parser",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:06.521Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-056",
+      "name": "marked",
+      "version": "11.1.1",
+      "groundTruth": "BENIGN",
+      "category": "parser",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:09.378Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-057",
+      "name": "highlight.js",
+      "version": "11.9.0",
+      "groundTruth": "BENIGN",
+      "category": "parser",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:17.270Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "BN-058",
+      "name": "winston",
+      "version": "3.13.0",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:18.763Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-059",
+      "name": "moment",
+      "version": "2.30.1",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:21.906Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "BN-060",
+      "name": "bluebird",
+      "version": "3.7.2",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:24.515Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-061",
+      "name": "iconv-lite",
+      "version": "0.6.3",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:26.334Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-062",
+      "name": "accepts",
+      "version": "1.3.8",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:27.004Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-063",
+      "name": "etag",
+      "version": "1.8.1",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:27.487Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-064",
+      "name": "http-errors",
+      "version": "2.0.0",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:27.995Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-065",
+      "name": "raw-body",
+      "version": "2.5.2",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "UNKNOWN",
+      "evidenceDecision": null
+    },
+    {
+      "id": "BN-066",
+      "name": "type-is",
+      "version": "1.6.18",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:29.201Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-067",
+      "name": "content-type",
+      "version": "1.0.5",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:29.627Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-068",
+      "name": "proxy-addr",
+      "version": "2.0.0",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:30.169Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-069",
+      "name": "send",
+      "version": "0.18.0",
+      "groundTruth": "BENIGN",
+      "category": "middleware",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:31.501Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(80) | Path(1) -> Final(80)"
+      }
+    },
+    {
+      "id": "BN-070",
+      "name": "express-rate-limit",
+      "version": "7.1.4",
+      "groundTruth": "BENIGN",
+      "category": "security",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:32.888Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-071",
+      "name": "hpp",
+      "version": "0.2.3",
+      "groundTruth": "BENIGN",
+      "category": "security",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:33.359Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-072",
+      "name": "express-mongo-sanitize",
+      "version": "2.2.0",
+      "groundTruth": "BENIGN",
+      "category": "security",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "PRESENCE",
+        "intent": "UNKNOWN",
+        "confidence": 0.14,
+        "risk": 0.4,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "PRESENCE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.14",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.4",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 1,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:33.892Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    },
+    {
+      "id": "BN-073",
+      "name": "json5",
+      "version": "2.2.3",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "UNKNOWN",
+      "evidenceDecision": null
+    },
+    {
+      "id": "BN-074",
+      "name": "underscore",
+      "version": "1.13.6",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:36.516Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(0) | Path(1) -> Final(0)"
+      }
+    },
+    {
+      "id": "BN-075",
+      "name": "word-wrap",
+      "version": "1.2.5",
+      "groundTruth": "BENIGN",
+      "category": "utility",
+      "verdict": "PASS",
+      "evidenceDecision": {
+        "evidenceClass": "NONE",
+        "intent": "UNKNOWN",
+        "confidence": 0.04000000000000001,
+        "risk": 0,
+        "verdict": "PASS",
+        "reasons": [
+          {
+            "factor": "evidenceClass",
+            "value": "NONE",
+            "weight": 0.3
+          },
+          {
+            "factor": "intent",
+            "value": "UNKNOWN",
+            "weight": 0.25
+          },
+          {
+            "factor": "confidence",
+            "value": "0.04",
+            "weight": 0.15
+          },
+          {
+            "factor": "risk",
+            "value": "0.0",
+            "weight": 0.15
+          },
+          {
+            "factor": "activation",
+            "value": "UNKNOWN",
+            "weight": 0.08
+          },
+          {
+            "factor": "persona",
+            "value": "UNKNOWN",
+            "weight": 0.07
+          }
+        ],
+        "provenance": {
+          "evidencePathCount": 0,
+          "capabilityFindingCount": 0,
+          "hasCausalEvidence": false,
+          "hasMaliciousIntent": false,
+          "activationContext": "UNKNOWN",
+          "packagePersona": "UNKNOWN",
+          "timestamp": "2026-08-21T03:06:36.973Z"
+        }
+      },
+      "edVerdict": "PASS",
+      "rationale": {
+        "reason": "Audit complete.",
+        "detail": "Base(50) | Path(1) -> Final(50)"
+      }
+    }
+  ],
+  "metrics": {
+    "detection": 5,
+    "detectionRate": 9.1,
+    "blockFP": 0,
+    "blockFPRate": 0,
+    "highPlusFP": 0,
+    "highPlusFPRate": 0,
+    "totalFP": 3,
+    "totalFPRate": 4,
+    "edOverrides": 0
+  }
+}

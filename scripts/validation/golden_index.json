@@ -1,0 +1,16 @@
+{
+  "title": "Sentinel Cloud Engine Golden Masters (pre-unification)",
+  "tag": "pre-unification-v1",
+  "commit": "c2c947a854774f8013cdbadf1558643ea4940d01",
+  "engineVersion": 2,
+  "scanner": "PRScannerService",
+  "generatedAt": "2026-07-30T06:26:04.281Z",
+  "prs": [
+    { "pr": 9,  "branch": "fix/dependency-resolution",     "file": "golden/pr9.json" },
+    { "pr": 10, "branch": "test/malicious-build-signals",   "file": "golden/pr10.json" },
+    { "pr": 12, "branch": "feature/health-check-hook",      "file": "golden/pr12.json" },
+    { "pr": 14, "branch": "feat/telemetry-optimization",    "file": "golden/pr14.json" },
+    { "pr": 15, "branch": "feat/dynamic-templates",         "file": "golden/pr15.json" },
+    { "pr": 99, "branch": "test-force-merge",               "file": "golden/pr99.json" }
+  ]
+}

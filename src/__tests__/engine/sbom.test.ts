@@ -1,0 +1,500 @@
+import { describe, it, expect } from 'vitest';
+import { generateSBOM } from '../../lib/scanner/sbom';
+
+function makePackageJson(
+  name = 'myapp',
+  version = '1.0.0',
+  license = 'MIT',
+  deps: Record<string, string> = {},
+  devDeps: Record<string, string> = {}
+): string {
+  const pkg: Record<string, unknown> = { name, version, license };
+  if (Object.keys(deps).length) pkg.dependencies = deps;
+  if (Object.keys(devDeps).length) pkg.devDependencies = devDeps;
+  return JSON.stringify(pkg, null, 2);
+}
+
+function makePackageLock(name = 'myapp', version = '1.0.0', packages: Record<string, { version: string; integrity?: string; license?: string }> = {}): string {
+  return JSON.stringify({ name, version, lockfileVersion: 3, packages: { '': { name, version }, ...Object.fromEntries(Object.entries(packages).map(([k, v]) => [`node_modules/${k}`, v])) } }, null, 2);
+}
+
+describe('SBOM Generator', () => {
+  // ---- CycloneDX Generation ----
+  describe('CycloneDX from package.json', () => {
+    it('generates valid CycloneDX JSON from package.json', () => {
+      const content = makePackageJson('myapp', '2.0.0', 'MIT', { axios: '^1.6.0', lodash: '^4.17.21' }, { vitest: '^1.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'myapp', '2.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(result.format).toBe('cyclonedx');
+      expect(bom.bomFormat).toBe('CycloneDX');
+      expect(bom.specVersion).toBe('1.5');
+      expect(bom.$schema).toBe('http://cyclonedx.org/schema/bom-1.5.schema.json');
+      expect(result.components).toBe(3);
+    });
+
+    it('includes correct metadata fields', () => {
+      const content = makePackageJson('sentinel-web', '0.1.0', 'MIT', { next: '^14.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'sentinel-web', '0.1.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.metadata.component.name).toBe('sentinel-web');
+      expect(bom.metadata.component.version).toBe('0.1.0');
+      expect(bom.metadata.component.purl).toBe('pkg:npm/sentinel-web@0.1.0');
+      expect(bom.metadata.component.type).toBe('application');
+      expect(bom.metadata.tools).toHaveLength(1);
+      expect(bom.metadata.tools[0].vendor).toBe('Sentinel');
+      expect(bom.metadata.timestamp).toBeDefined();
+      expect(new Date(bom.metadata.timestamp).toISOString()).toBe(bom.metadata.timestamp);
+    });
+
+    it('generates correct PURLs for components', () => {
+      const content = makePackageJson('app', '1.0.0', 'ISC', { axios: '1.6.0', '@babel/core': '7.24.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      const axiosComp = bom.components.find((c: { name: string }) => c.name === 'axios');
+      expect(axiosComp.purl).toBe('pkg:npm/axios@1.6.0');
+
+      const babelComp = bom.components.find((c: { name: string }) => c.name === '@babel/core');
+      expect(babelComp.purl).toBe('pkg:npm/@babel/core@7.24.0');
+    });
+
+    it('includes license information from common packages', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { express: '4.18.2', react: '18.2.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      const expressComp = bom.components.find((c: { name: string }) => c.name === 'express');
+      expect(expressComp.licenses[0].license.id).toBe('MIT');
+    });
+
+    it('generates dependencies array linking root to all components', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { a: '1.0.0', b: '2.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.dependencies).toHaveLength(1);
+      expect(bom.dependencies[0].ref).toBe('pkg:npm/app@1.0.0');
+      expect(bom.dependencies[0].dependsOn).toContain('pkg:npm/a@1.0.0');
+      expect(bom.dependencies[0].dependsOn).toContain('pkg:npm/b@2.0.0');
+    });
+  });
+
+  // ---- Lockfile Parsing ----
+  describe('Lockfile parsing', () => {
+    it('parses package-lock.json with integrity hashes', () => {
+      const lock = makePackageLock('app', '1.0.0', {
+        axios: { version: '1.6.0', integrity: 'sha512-abcdef1234567890' },
+        lodash: { version: '4.17.21', integrity: 'sha384-xyz9876543210' },
+      });
+      const result = generateSBOM({ 'package-lock.json': lock }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(result.components).toBeGreaterThanOrEqual(2);
+      const axiosComp = bom.components.find((c: { name: string }) => c.name === 'axios');
+      expect(axiosComp).toBeDefined();
+      expect(axiosComp.hashes).toBeDefined();
+      expect(axiosComp.hashes[0].alg).toBe('SHA-512');
+      expect(axiosComp.hashes[0].content).toBe('abcdef1234567890');
+    });
+
+    it('parses yarn.lock with resolved versions', () => {
+      const yarnLock = `# THIS IS AN AUTOGENERATED FILE. DO NOT EDIT THIS FILE DIRECTLY.
+# yarn lockfile v1
+
+axios@^1.6.0:
+  version "1.6.0"
+  resolved "https://registry.yarnpkg.com/axios/-/axios-1.6.0.tgz"
+  integrity sha512-abc123
+
+lodash@^4.17.21:
+  version "4.17.21"
+  integrity sha512-xyz789
+`;
+      const result = generateSBOM({ 'yarn.lock': yarnLock }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      const axiosComp = bom.components.find((c: { name: string }) => c.name === 'axios');
+      expect(axiosComp).toBeDefined();
+      expect(axiosComp.version).toBe('1.6.0');
+    });
+
+    it('parses pnpm-lock.yaml correctly', () => {
+      const pnpmLock = `lockfileVersion: '6.0'
+
+packages:
+  /axios@1.6.0:
+    resolution: {integrity: sha512-abc123}
+    dev: false
+
+importers:
+  .:
+    dependencies:
+      axios:
+        specifier: ^1.6.0
+        version: 1.6.0
+`;
+      const result = generateSBOM({ 'pnpm-lock.yaml': pnpmLock }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(result.components).toBeGreaterThanOrEqual(1);
+      const axiosComp = bom.components.find((c: { name: string }) => c.name === 'axios');
+      expect(axiosComp).toBeDefined();
+    });
+
+    it('deduplicates when both package.json and package-lock.json are provided', () => {
+      const pkg = makePackageJson('app', '1.0.0', 'MIT', { axios: '1.6.0' });
+      const lock = makePackageLock('app', '1.0.0', { axios: { version: '1.6.0', integrity: 'sha512-abc' } });
+      const result = generateSBOM({ 'package.json': pkg, 'package-lock.json': lock }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.components.filter((c: { name: string }) => c.name === 'axios')).toHaveLength(1);
+    });
+  });
+
+  // ---- Non-npm Manifests ----
+  describe('Other manifest formats', () => {
+    it('parses requirements.txt', () => {
+      const reqTxt = `requests==2.28.1
+flask==2.3.0
+numpy>=1.24.0
+# this is a comment
+`;
+      const result = generateSBOM({ 'requirements.txt': reqTxt }, 'my-python-app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(result.components).toBe(3);
+      const requestsComp = bom.components.find((c: { name: string }) => c.name === 'requests');
+      expect(requestsComp).toBeDefined();
+      expect(requestsComp.version).toBe('2.28.1');
+      expect(requestsComp.purl).toBe('pkg:pypi/requests@2.28.1');
+    });
+
+    it('parses go.mod', () => {
+      const goMod = `module mymodule
+
+go 1.21
+
+require (
+    github.com/gin-gonic/gin v1.9.0
+    github.com/lib/pq v1.10.9
+)
+`;
+      const result = generateSBOM({ 'go.mod': goMod }, 'mymodule', '0.1.0');
+      const bom = JSON.parse(result.content);
+
+      expect(result.components).toBe(2);
+      const ginComp = bom.components.find((c: { name: string }) => c.name === 'github.com/gin-gonic/gin');
+      expect(ginComp).toBeDefined();
+      expect(ginComp.version).toBe('1.9.0');
+    });
+
+    it('parses Cargo.toml', () => {
+      const cargoToml = `[package]
+name = "myapp"
+version = "0.1.0"
+
+[dependencies]
+serde = "1.0"
+tokio = { version = "1.35", features = ["full"] }
+`;
+      const result = generateSBOM({ 'Cargo.toml': cargoToml }, 'myapp', '0.1.0');
+      const bom = JSON.parse(result.content);
+
+      expect(result.components).toBe(2);
+      const serdeComp = bom.components.find((c: { name: string }) => c.name === 'serde');
+      expect(serdeComp).toBeDefined();
+      expect(serdeComp.version).toBe('1.0');
+    });
+  });
+
+  // ---- SPDX Output ----
+  describe('SPDX output format', () => {
+    it('generates valid SPDX 2.3 tag:value format', () => {
+      const content = makePackageJson('myapp', '1.0.0', 'MIT', { axios: '1.6.0' });
+      const result = generateSBOM({ 'package.json': content }, 'myapp', '1.0.0', 'spdx');
+
+      expect(result.format).toBe('spdx');
+      expect(result.content).toContain('SPDXVersion: SPDX-2.3');
+      expect(result.content).toContain('DataLicense: CC0-1.0');
+      expect(result.content).toContain('SPDXID: SPDXRef-DOCUMENT');
+    });
+
+    it('includes package information for each component', () => {
+      const content = makePackageJson('myapp', '1.0.0', 'MIT', { axios: '1.6.0', lodash: '4.17.21' });
+      const result = generateSBOM({ 'package.json': content }, 'myapp', '1.0.0', 'spdx');
+
+      expect(result.content).toContain('PackageName: axios');
+      expect(result.content).toContain('PackageName: lodash');
+      expect(result.content).toContain('PackageLicenseConcluded: MIT');
+    });
+
+    it('includes relationships between root and components', () => {
+      const content = makePackageJson('myapp', '1.0.0', 'MIT', { axios: '1.6.0' });
+      const result = generateSBOM({ 'package.json': content }, 'myapp', '1.0.0', 'spdx');
+
+      expect(result.content).toContain('DESCRIBES');
+      expect(result.content).toContain('DEPENDS_ON');
+    });
+
+    it('includes checksums when hashes are available', () => {
+      const lock = makePackageLock('app', '1.0.0', {
+        axios: { version: '1.6.0', integrity: 'sha512-abc123def456' },
+      });
+      const result = generateSBOM({ 'package-lock.json': lock }, 'app', '1.0.0', 'spdx');
+
+      expect(result.content).toContain('PackageChecksum: SHA-512:abc123def456');
+    });
+  });
+
+  // ---- License Detection ----
+  describe('License detection', () => {
+    it('detects license from package.json license field', () => {
+      const content = makePackageJson('app', '1.0.0', 'Apache-2.0', {});
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.metadata.component.licenses[0].license.id).toBe('Apache-2.0');
+    });
+
+    it('normalizes SPDX license IDs', () => {
+      const content = makePackageJson('app', '1.0.0', 'Apache 2.0', {});
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.metadata.component.licenses[0].license.id).toBe('Apache-2.0');
+    });
+
+    it('returns NOASSERTION when license is unknown', () => {
+      const pkg = { name: 'app', version: '1.0.0' };
+      const content = JSON.stringify(pkg);
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.metadata.component.licenses[0].license.id).toBe('NOASSERTION');
+    });
+
+    it('handles license as type object', () => {
+      const pkg = { name: 'app', version: '1.0.0', license: { type: 'MIT', url: 'https://opensource.org/licenses/MIT' } };
+      const content = JSON.stringify(pkg);
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.metadata.component.licenses[0].license.id).toBe('MIT');
+    });
+
+    it('maps GPL variants to SPDX identifiers', () => {
+      const content = makePackageJson('app', '1.0.0', 'GPL-3.0', {});
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.metadata.component.licenses[0].license.id).toBe('GPL-3.0-only');
+    });
+  });
+
+  // ---- Edge Cases ----
+  describe('Edge cases', () => {
+    it('handles empty dependencies gracefully', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', {});
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(result.components).toBe(0);
+      expect(bom.components).toHaveLength(0);
+    });
+
+    it('handles missing version gracefully', () => {
+      const pkg = { name: 'app' };
+      const content = JSON.stringify(pkg);
+      const result = generateSBOM({ 'package.json': content }, 'app');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.metadata.component.version).toBe('0.0.0');
+    });
+
+    it('handles malformed JSON without throwing', () => {
+      const result = generateSBOM({ 'package.json': '{ invalid json }' }, 'app', '1.0.0');
+      expect(result.components).toBe(0);
+    });
+
+    it('handles empty manifest files object', () => {
+      const result = generateSBOM({}, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(result.components).toBe(0);
+      expect(bom.metadata.component.name).toBe('app');
+    });
+
+    it('handles empty file content gracefully', () => {
+      const result = generateSBOM({ 'package.json': '' }, 'app', '1.0.0');
+      expect(result.components).toBe(0);
+    });
+
+    it('handles contents that do not match any known manifest type', () => {
+      const result = generateSBOM({ 'random.txt': 'some random content' }, 'app', '1.0.0');
+      expect(result.components).toBe(0);
+    });
+
+    it('handles scoped package names correctly', () => {
+      const pkg = {
+        name: '@scope/app',
+        version: '1.0.0',
+        license: 'MIT',
+        dependencies: { '@scope/lib': '^2.0.0' },
+      };
+      const content = JSON.stringify(pkg);
+      const result = generateSBOM({ 'package.json': content }, '@scope/app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      const scopeComp = bom.components.find((c: { name: string }) => c.name === '@scope/lib');
+      expect(scopeComp).toBeDefined();
+      expect(scopeComp.purl).toContain('@scope/lib');
+    });
+
+    it('deduplicates components with same purl across manifests', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { axios: '1.6.0' });
+      const result = generateSBOM({ 'package.json': content, 'extra.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.components.filter((c: { name: string }) => c.name === 'axios')).toHaveLength(1);
+    });
+  });
+
+  // ---- Vulnerability Enrichment ----
+  describe('Vulnerability enrichment', () => {
+    it('detects known CVEs for vulnerable packages', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { axios: '1.5.0', lodash: '4.17.20' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.vulnerabilities).toBeDefined();
+      expect(bom.vulnerabilities.length).toBeGreaterThanOrEqual(2);
+      const cveIds = bom.vulnerabilities.map((v: { id: string }) => v.id);
+      expect(cveIds).toContain('CVE-2023-45857');
+      expect(cveIds).toContain('CVE-2020-28500');
+    });
+
+    it('includes vulnerability ratings with CVSS scores', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { minimist: '1.2.5' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      const vuln = bom.vulnerabilities.find((v: { id: string }) => v.id === 'CVE-2021-44906');
+      expect(vuln).toBeDefined();
+      expect(vuln.ratings[0].score).toBe(9.8);
+      expect(vuln.ratings[0].severity).toBe('CRITICAL');
+      expect(vuln.ratings[0].method).toBe('CVSSv3');
+    });
+
+    it('does not add vulnerabilities array if no CVEs found', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { uuid: '9.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom.vulnerabilities).toBeUndefined();
+    });
+  });
+
+  // ---- Schema Structure ----
+  describe('Schema validation (structural)', () => {
+    it('has all required CycloneDX top-level fields', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { react: '18.2.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      expect(bom).toHaveProperty('$schema');
+      expect(bom).toHaveProperty('bomFormat');
+      expect(bom).toHaveProperty('specVersion');
+      expect(bom).toHaveProperty('version');
+      expect(bom).toHaveProperty('metadata');
+      expect(bom).toHaveProperty('components');
+      expect(bom).toHaveProperty('dependencies');
+    });
+
+    it('every component has required fields', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { a: '1.0.0', b: '2.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      for (const comp of bom.components) {
+        expect(comp).toHaveProperty('type');
+        expect(comp).toHaveProperty('name');
+        expect(comp).toHaveProperty('version');
+        expect(comp).toHaveProperty('purl');
+        expect(comp).toHaveProperty('licenses');
+        expect(comp).toHaveProperty('evidence');
+      }
+    });
+
+    it('every dependency entry has ref and dependsOn', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { a: '1.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+      const bom = JSON.parse(result.content);
+
+      for (const dep of bom.dependencies) {
+        expect(dep).toHaveProperty('ref');
+        expect(dep).toHaveProperty('dependsOn');
+        expect(Array.isArray(dep.dependsOn)).toBe(true);
+      }
+    });
+  });
+
+  // ---- Result Structure ----
+  describe('Result structure', () => {
+    it('returns correct component and dependency counts', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { a: '1.0.0', b: '2.0.0', c: '3.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+
+      expect(result.components).toBe(3);
+      expect(result.dependencies).toBe(3);
+    });
+
+    it('returns content as parsable JSON when format is cyclonedx', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { a: '1.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0');
+
+      expect(result.format).toBe('cyclonedx');
+      expect(() => JSON.parse(result.content)).not.toThrow();
+    });
+
+    it('returns content as string when format is spdx', () => {
+      const content = makePackageJson('app', '1.0.0', 'MIT', { a: '1.0.0' });
+      const result = generateSBOM({ 'package.json': content }, 'app', '1.0.0', 'spdx');
+
+      expect(result.format).toBe('spdx');
+      expect(typeof result.content).toBe('string');
+    });
+  });
+
+  // ---- Performance ----
+  describe('Performance', () => {
+    it('generates SBOM in under 500ms for a realistic manifest', () => {
+      const largeDeps: Record<string, string> = {};
+      for (let i = 0; i < 100; i++) {
+        largeDeps[`pkg-${i}`] = `${i}.0.0`;
+      }
+      const content = makePackageJson('big-app', '1.0.0', 'MIT', largeDeps);
+      const start = performance.now();
+      const result = generateSBOM({ 'package.json': content }, 'big-app', '1.0.0');
+      const elapsed = performance.now() - start;
+
+      expect(elapsed).toBeLessThan(500);
+      expect(result.components).toBe(100);
+    });
+
+    it('generates SBOM with lockfile in under 500ms', () => {
+      const largePackages: Record<string, { version: string; integrity?: string }> = {};
+      for (let i = 0; i < 100; i++) {
+        largePackages[`pkg-${i}`] = { version: `${i}.0.0`, integrity: `sha512-hash${i}` };
+      }
+      const lock = makePackageLock('big-app', '1.0.0', largePackages);
+      const start = performance.now();
+      const result = generateSBOM({ 'package-lock.json': lock }, 'big-app', '1.0.0');
+      const elapsed = performance.now() - start;
+
+      expect(elapsed).toBeLessThan(500);
+      expect(result.components).toBe(100);
+    });
+  });
+});

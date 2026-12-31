@@ -1,0 +1,441 @@
+{
+  "scannedAt": "2026-09-24T13:44:55.533Z",
+  "aggregate": {
+    "prs": 6,
+    "totalFindings": 62,
+    "totalInputBytes": 7510,
+    "totalOutputBytes": 14478,
+    "totalInputTokens": {
+      "value": 1878,
+      "method": "ESTIMATE"
+    },
+    "totalOutputTokens": {
+      "value": 3620,
+      "method": "ESTIMATE"
+    },
+    "aggregateContextReductionPct": -92.78,
+    "methodology": {
+      "scanner": "PRScannerService.analyzeFilePatch (Cloud engine, golden-scanner)",
+      "engineVersion": "from src/core/engine",
+      "warmRuns": 10,
+      "coldStart": "1 cold run per workload (module warm)",
+      "tokenEstimateRule": "bytes/4 (code), marked ESTIMATE — no live LLM API",
+      "measured": [
+        "durationMs",
+        "cpuMs",
+        "rssDeltaMb",
+        "heapDeltaMb",
+        "outputBytes",
+        "findings"
+      ],
+      "notInstrumented": [
+        "IO bytes read/written (worker), network calls, per-stage timestamps",
+        "real LLM input/output tokens and latency"
+      ]
+    }
+  },
+  "results": [
+    {
+      "workload": "PR #12 (feature/health-check-hook)",
+      "title": "Health check with backdoor (curl|bash + /etc/shadow exfil)",
+      "files": 3,
+      "addedLines": 59,
+      "deletedLines": 2,
+      "diffBytes": 2284,
+      "inputTokens": {
+        "value": 571,
+        "method": "ESTIMATE"
+      },
+      "sentinel": {
+        "durationMs": {
+          "cold": 46.3,
+          "warm": {
+            "median": 4.636900000000026,
+            "p95": 13.141200000000026,
+            "min": 3.8437999999999874,
+            "max": 13.141200000000026,
+            "mean": 6.035110000000008
+          }
+        },
+        "cpuMs": {
+          "median": 0,
+          "p95": 48,
+          "min": 0,
+          "max": 48,
+          "mean": 12.5
+        },
+        "rssPeakMb": {
+          "median": 0.408203125,
+          "p95": 2.171875,
+          "min": -2.078125,
+          "max": 2.171875,
+          "mean": 0.33828125
+        },
+        "heapPeakMb": {
+          "median": 0.39487457275390625,
+          "p95": 1.2415924072265625,
+          "min": -1.8929595947265625,
+          "max": 1.2415924072265625,
+          "mean": 0.21299514770507813
+        },
+        "inputBytes": 2284,
+        "outputBytes": 5315,
+        "outputVerboseBytes": 13360,
+        "outputTokens": {
+          "value": 1329,
+          "method": "ESTIMATE"
+        },
+        "findings": 23,
+        "findingsNonAdaptive": 23,
+        "findingsAdaptive": 0,
+        "severityDistribution": {
+          "CRITICAL": 7,
+          "HIGH": 7,
+          "MEDIUM": 3,
+          "LOW": 6,
+          "INFO": 0
+        },
+        "riskScore": 60
+      },
+      "comparison": {
+        "contextReductionPct": -132.75,
+        "tokenReductionPct": -132.75
+      }
+    },
+    {
+      "workload": "PR #9 (fix/dependency-resolution)",
+      "title": "postinstall curl-to-bash in package.json",
+      "files": 1,
+      "addedLines": 1,
+      "deletedLines": 1,
+      "diffBytes": 301,
+      "inputTokens": {
+        "value": 75,
+        "method": "ESTIMATE"
+      },
+      "sentinel": {
+        "durationMs": {
+          "cold": 0.06,
+          "warm": {
+            "median": 0.011700000000018917,
+            "p95": 0.015899999999987813,
+            "min": 0.01160000000004402,
+            "max": 0.015899999999987813,
+            "mean": 0.01229000000000724
+          }
+        },
+        "cpuMs": {
+          "median": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0
+        },
+        "rssPeakMb": {
+          "median": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0
+        },
+        "heapPeakMb": {
+          "median": 0.0051422119140625,
+          "p95": 0.0051422119140625,
+          "min": 0.0051422119140625,
+          "max": 0.0051422119140625,
+          "mean": 0.0051422119140625
+        },
+        "inputBytes": 301,
+        "outputBytes": 256,
+        "outputVerboseBytes": 640,
+        "outputTokens": {
+          "value": 64,
+          "method": "ESTIMATE"
+        },
+        "findings": 1,
+        "findingsNonAdaptive": 1,
+        "findingsAdaptive": 0,
+        "severityDistribution": {
+          "CRITICAL": 1,
+          "HIGH": 0,
+          "MEDIUM": 0,
+          "LOW": 0,
+          "INFO": 0
+        },
+        "riskScore": 100
+      },
+      "comparison": {
+        "contextReductionPct": 14.67,
+        "tokenReductionPct": 14.67
+      }
+    },
+    {
+      "workload": "PR #10 (test/malicious-build-signals)",
+      "title": "Full kill chain: malicious CI, env exfil, persistence, reverse shell, RCE server, obfuscation",
+      "files": 4,
+      "addedLines": 94,
+      "deletedLines": 2,
+      "diffBytes": 3698,
+      "inputTokens": {
+        "value": 925,
+        "method": "ESTIMATE"
+      },
+      "sentinel": {
+        "durationMs": {
+          "cold": 9.1,
+          "warm": {
+            "median": 4.645450000000039,
+            "p95": 6.592700000000036,
+            "min": 3.1779000000000224,
+            "max": 6.592700000000036,
+            "mean": 4.851270000000033
+          }
+        },
+        "cpuMs": {
+          "median": 0,
+          "p95": 48,
+          "min": 0,
+          "max": 48,
+          "mean": 9.4
+        },
+        "rssPeakMb": {
+          "median": 0.080078125,
+          "p95": 1.20703125,
+          "min": -0.8515625,
+          "max": 1.20703125,
+          "mean": 0.148828125
+        },
+        "heapPeakMb": {
+          "median": 0.32889556884765625,
+          "p95": 1.3877029418945312,
+          "min": -0.67620849609375,
+          "max": 1.3877029418945312,
+          "mean": 0.311962890625
+        },
+        "inputBytes": 3698,
+        "outputBytes": 6356,
+        "outputVerboseBytes": 16619,
+        "outputTokens": {
+          "value": 1589,
+          "method": "ESTIMATE"
+        },
+        "findings": 27,
+        "findingsNonAdaptive": 27,
+        "findingsAdaptive": 0,
+        "severityDistribution": {
+          "CRITICAL": 6,
+          "HIGH": 7,
+          "MEDIUM": 8,
+          "LOW": 6,
+          "INFO": 0
+        },
+        "riskScore": 54
+      },
+      "comparison": {
+        "contextReductionPct": -71.78,
+        "tokenReductionPct": -71.78
+      }
+    },
+    {
+      "workload": "PR #14 (feat/telemetry-optimization)",
+      "title": "Telemetry sending API_KEY to remote endpoint",
+      "files": 1,
+      "addedLines": 27,
+      "deletedLines": 0,
+      "diffBytes": 576,
+      "inputTokens": {
+        "value": 144,
+        "method": "ESTIMATE"
+      },
+      "sentinel": {
+        "durationMs": {
+          "cold": 2.87,
+          "warm": {
+            "median": 1.3616999999999848,
+            "p95": 2.2124000000000024,
+            "min": 0.8976999999999862,
+            "max": 2.2124000000000024,
+            "mean": 1.5194200000000024
+          }
+        },
+        "cpuMs": {
+          "median": 0,
+          "p95": 16,
+          "min": 0,
+          "max": 16,
+          "mean": 3.1
+        },
+        "rssPeakMb": {
+          "median": 0.08984375,
+          "p95": 0.29296875,
+          "min": -0.7578125,
+          "max": 0.29296875,
+          "mean": 0.005078125
+        },
+        "heapPeakMb": {
+          "median": 0.09563446044921875,
+          "p95": 0.4053802490234375,
+          "min": -0.230804443359375,
+          "max": 0.4053802490234375,
+          "mean": 0.09486618041992187
+        },
+        "inputBytes": 576,
+        "outputBytes": 1143,
+        "outputVerboseBytes": 3104,
+        "outputTokens": {
+          "value": 286,
+          "method": "ESTIMATE"
+        },
+        "findings": 5,
+        "findingsNonAdaptive": 5,
+        "findingsAdaptive": 0,
+        "severityDistribution": {
+          "CRITICAL": 3,
+          "HIGH": 0,
+          "MEDIUM": 1,
+          "LOW": 1,
+          "INFO": 0
+        },
+        "riskScore": 70
+      },
+      "comparison": {
+        "contextReductionPct": -98.61,
+        "tokenReductionPct": -98.61
+      }
+    },
+    {
+      "workload": "PR #15 (feat/dynamic-templates)",
+      "title": "Dynamic template engine with execSync + new Function + with()",
+      "files": 1,
+      "addedLines": 30,
+      "deletedLines": 0,
+      "diffBytes": 540,
+      "inputTokens": {
+        "value": 135,
+        "method": "ESTIMATE"
+      },
+      "sentinel": {
+        "durationMs": {
+          "cold": 3.13,
+          "warm": {
+            "median": 1.5220500000000357,
+            "p95": 3.042699999999968,
+            "min": 1.073500000000081,
+            "max": 3.042699999999968,
+            "mean": 1.6041500000000268
+          }
+        },
+        "cpuMs": {
+          "median": 0,
+          "p95": 16,
+          "min": 0,
+          "max": 16,
+          "mean": 1.6
+        },
+        "rssPeakMb": {
+          "median": 0.1171875,
+          "p95": 0.5625,
+          "min": -0.3984375,
+          "max": 0.5625,
+          "mean": 0.1265625
+        },
+        "heapPeakMb": {
+          "median": 0.09490966796875,
+          "p95": 0.5357666015625,
+          "min": -0.32349395751953125,
+          "max": 0.5357666015625,
+          "mean": 0.09838333129882812
+        },
+        "inputBytes": 540,
+        "outputBytes": 1358,
+        "outputVerboseBytes": 3559,
+        "outputTokens": {
+          "value": 340,
+          "method": "ESTIMATE"
+        },
+        "findings": 6,
+        "findingsNonAdaptive": 6,
+        "findingsAdaptive": 0,
+        "severityDistribution": {
+          "CRITICAL": 2,
+          "HIGH": 2,
+          "MEDIUM": 1,
+          "LOW": 1,
+          "INFO": 0
+        },
+        "riskScore": 65
+      },
+      "comparison": {
+        "contextReductionPct": -151.85,
+        "tokenReductionPct": -151.85
+      }
+    },
+    {
+      "workload": "PR #99 (test-force-merge)",
+      "title": "Test file (benign - negative control)",
+      "files": 1,
+      "addedLines": 2,
+      "deletedLines": 0,
+      "diffBytes": 111,
+      "inputTokens": {
+        "value": 28,
+        "method": "ESTIMATE"
+      },
+      "sentinel": {
+        "durationMs": {
+          "cold": 0.06,
+          "warm": {
+            "median": 0.008600000000001273,
+            "p95": 0.027400000000056934,
+            "min": 0.00760000000002492,
+            "max": 0.027400000000056934,
+            "mean": 0.011000000000012732
+          }
+        },
+        "cpuMs": {
+          "median": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0
+        },
+        "rssPeakMb": {
+          "median": 0.00390625,
+          "p95": 0.07421875,
+          "min": 0,
+          "max": 0.07421875,
+          "mean": 0.0125
+        },
+        "heapPeakMb": {
+          "median": 0.00386810302734375,
+          "p95": 0.00386810302734375,
+          "min": 0.00386810302734375,
+          "max": 0.00386810302734375,
+          "mean": 0.00386810302734375
+        },
+        "inputBytes": 111,
+        "outputBytes": 50,
+        "outputVerboseBytes": 50,
+        "outputTokens": {
+          "value": 13,
+          "method": "ESTIMATE"
+        },
+        "findings": 0,
+        "findingsNonAdaptive": 0,
+        "findingsAdaptive": 0,
+        "severityDistribution": {
+          "CRITICAL": 0,
+          "HIGH": 0,
+          "MEDIUM": 0,
+          "LOW": 0,
+          "INFO": 0
+        },
+        "riskScore": 0
+      },
+      "comparison": {
+        "contextReductionPct": 53.57,
+        "tokenReductionPct": 53.57
+      }
+    }
+  ]
+}

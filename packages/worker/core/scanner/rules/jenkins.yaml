@@ -1,0 +1,74 @@
+##
+## Sentinel: Jenkins Pipeline Scanner Rules
+##
+## Detects malicious and misconfigured Jenkinsfile patterns.
+##
+
+- id: "jenkins-shared-lib-injection"
+  name: "Dynamic Shared Library Loading"
+  category: "supply-chain"
+  severity: 10
+  pattern: "library\\s+['\"][^'\"]+['\"]\\s*\\n"
+  description: >
+    Jenkins pipeline loads an external shared library.
+    If the library source is compromised, all pipeline runs execute attacker code.
+    Classic vector: typosquatting library names or using untrusted SCM sources.
+  impact: "Full pipeline compromise via shared library. Attacker code runs with pipeline permissions."
+
+- id: "jenkins-sh-curl-pipe"
+  name: "Shell Download-and-Execute"
+  category: "ci-supply-chain"
+  severity: 10
+  pattern: "sh\\s+['\"].*(curl|wget).*(\\||bash|sh)"
+  description: >
+    Pipeline downloads code from the internet and pipes it to shell.
+    This runs arbitrary code on the Jenkins node with full access to secrets.
+  impact: "RCE on Jenkins agent. Secrets and credentials can be exfiltrated."
+
+- id: "jenkins-withCredentials-exposure"
+  name: "Credential Exposure in Shell Step"
+  category: "ci-secret-leak"
+  severity: 9
+  pattern: "withCredentials\\(\\[.*\\]\\)\\s*\\{[^}]*(?:echo|print|curl)"
+  description: >
+    A withCredentials block contains commands that echo, print, or send creds
+    to an external server. This leaks credentials to logs or remote hosts.
+  impact: "Credential exfiltration leads to downstream account compromise."
+
+- id: "jenkins-env-injection"
+  name: "Environment Variable Injection via Params"
+  category: "injection"
+  severity: 9
+  pattern: "\\$\\{params\\.\\w+\\}|\\$params\\.\\w+"
+  description: >
+    Pipeline interpolates user-supplied parameters directly into shell steps.
+    An attacker who can trigger a build with crafted parameters can inject commands.
+  impact: "RCE via parameter injection. Build trigger parameters are attacker-controlled."
+
+- id: "jenkins-agent-any"
+  name: "Build on Any Available Agent"
+  category: "ci-misconfig"
+  severity: 6
+  pattern: "agent\\s+any"
+  description: >
+    Pipeline runs on 'any' available agent without label restriction.
+    Increases attack surface if ephemeral or shared agents are registered.
+
+- id: "jenkins-publish-to-external"
+  name: "Unverified Artifact Publishing"
+  category: "ci-supply-chain"
+  severity: 8
+  pattern: "sh\\s+['\"].*(npm publish|docker push|mvn deploy)"
+  description: >
+    Pipeline publishes artifacts to external registries.
+    Without gated approvals, a compromised pipeline can trojanize
+    downstream consumers.
+
+- id: "jenkins-scm-poller-trigger"
+  name: "Unrestricted SCM Polling Trigger"
+  category: "ci-misconfig"
+  severity: 5
+  pattern: "triggers\\s*\\{[^}]*pollSCM"
+  description: >
+    Pipeline auto-triggers on SCM changes without human approval.
+    Combined with fork/PR attacks, this can auto-deploy malicious code.

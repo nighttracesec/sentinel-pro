@@ -1,0 +1,64 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sentinel M0 Production Baseline Anchor (Audited Provenance)",
+  "anchorId": "M0-RELEASE-V1.1.0-ANCHOR",
+  "auditedAt": "2026-09-03T20:15:00Z",
+  "immutableRelease": {
+    "commit": "e629a7848eaee88db2881f11d4de1bd9a2b58478",
+    "tag": "v1.1.0",
+    "url": "https://github.com/javier20dev25/sentinel-cloud/releases/tag/v1.1.0",
+    "status": "IMMUTABLE_ANCHOR — zero modifications permitted"
+  },
+  "m0Engine": {
+    "hash": "3a2736a63ebf35a06b33872d181d074ebff627c2b7805b119e0ca82bd37e972f",
+    "path": "packages/worker/core/scanner",
+    "modulesCount": 35
+  },
+  "policy": {
+    "timeoutMs": 5000,
+    "maxEntryBytes": 524288,
+    "workers": 8,
+    "archivePolicy": "tarball-512KB-entry-skip-node_modules",
+    "ruleSet": "b4-production-freeze",
+    "canonicalSha256": "66490ec3b1ccc0decc9e3fd41686abd0302bf11e846149f723ef74dee0c0af5c",
+    "legacyShortId": "15daedce452aa308"
+  },
+  "baselineMetrics": {
+    "officialCanonical": {
+      "status": "OFFICIAL_M0_BASELINE",
+      "sourceFile": "scratch/benchmark/output/B5_COMPOSITE_FROZEN_BASELINE.json",
+      "sourceSha256": "cda60dae76117e8c",
+      "universeTotal": 13444,
+      "scannableUniverse": 12111,
+      "noArtifact": 1333,
+      "tp": 4582,
+      "fp": 434,
+      "fn": 705,
+      "tn": 6390,
+      "f1": "88.94%",
+      "fpr": "6.36%",
+      "precision": "91.35%",
+      "recall": "86.67%",
+      "role": "The authoritative ground truth for all marginal metrics (MC_all, MC_resolved, marginal precision). Denominator FN_M0 = 705."
+    },
+    "controlReplay": {
+      "status": "HISTORICAL_STRESS_REPLAY",
+      "sourceFile": "scratch/benchmark/output/b5-v3-control-final-report.json",
+      "universeTotal": 13444,
+      "validScanned": 12079,
+      "noArtifacts": 1365,
+      "tp": 4618,
+      "fp": 509,
+      "fn": 654,
+      "tn": 6298,
+      "f1": "88.82%",
+      "fpr": "7.48%",
+      "role": "Single-pass empirical stress run without subprocess isolation. The +32 NA difference (1365 vs 1333) demonstrates runner load timeout inflation, which M1.1-A hardens with process isolation."
+    }
+  },
+  "researchRules": [
+    "M0 is permanently frozen — never weaken or modify production core for experimental gain",
+    "M1 / Sentinel-X research must be developed exclusively on branches branched from this anchor",
+    "Official marginal metrics must use the officialCanonical baseline (12,111 scannable / 1,333 NA) as reference"
+  ]
+}

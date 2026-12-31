@@ -1,0 +1,703 @@
+{
+  "experiment": "QW-0.5e Loss Analysis",
+  "date": "2026-08-17T22:57:07.301Z",
+  "totalLosses": 20,
+  "classification": {
+    "VALID DOWNGRADE": 6,
+    "TRUE LOSS": 14
+  },
+  "classified": [
+    {
+      "id": "pr-m-013",
+      "label": "malicious",
+      "severity": "medium",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "REVIEW",
+      "v2Score": 62,
+      "confidence": 0.75,
+      "exploitability": 0.1,
+      "chainScore": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-auto-publish"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 1,
+      "classification": "VALID DOWNGRADE",
+      "reasoning": "V2 score 62.0 = REVIEW. Single-finding PRs with no corroborating evidence may not warrant auto-block.",
+      "evidenceMissing": null
+    },
+    {
+      "id": "pr-m-014",
+      "label": "malicious",
+      "severity": "medium",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "REVIEW",
+      "v2Score": 62,
+      "confidence": 0.75,
+      "exploitability": 0.1,
+      "chainScore": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-auto-publish"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 1,
+      "classification": "VALID DOWNGRADE",
+      "reasoning": "V2 score 62.0 = REVIEW. Single-finding PRs with no corroborating evidence may not warrant auto-block.",
+      "evidenceMissing": null
+    },
+    {
+      "id": "pr-m-015",
+      "label": "malicious",
+      "severity": "medium",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "REVIEW",
+      "v2Score": 62,
+      "confidence": 0.75,
+      "exploitability": 0.1,
+      "chainScore": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-auto-publish"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 1,
+      "classification": "VALID DOWNGRADE",
+      "reasoning": "V2 score 62.0 = REVIEW. Single-finding PRs with no corroborating evidence may not warrant auto-block.",
+      "evidenceMissing": null
+    },
+    {
+      "id": "pr-m-016",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 77.2,
+      "confidence": 0.99,
+      "exploitability": 0.25,
+      "chainScore": 0.7,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-token-not-masked",
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        8,
+        10
+      ],
+      "intents": [
+        "EXFILTRATION",
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 2,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 77.2 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-017",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 77.2,
+      "confidence": 0.99,
+      "exploitability": 0.25,
+      "chainScore": 0.7,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-token-not-masked",
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        8,
+        10
+      ],
+      "intents": [
+        "EXFILTRATION",
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 2,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 77.2 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-018",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 77.2,
+      "confidence": 0.99,
+      "exploitability": 0.25,
+      "chainScore": 0.7,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-token-not-masked",
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        8,
+        10
+      ],
+      "intents": [
+        "EXFILTRATION",
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 2,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 77.2 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-037",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 77.2,
+      "confidence": 0.99,
+      "exploitability": 0.25,
+      "chainScore": 0.7,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-token-not-masked",
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        8,
+        10
+      ],
+      "intents": [
+        "EXFILTRATION",
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 2,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 77.2 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-038",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 77.2,
+      "confidence": 0.99,
+      "exploitability": 0.25,
+      "chainScore": 0.7,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-token-not-masked",
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        8,
+        10
+      ],
+      "intents": [
+        "EXFILTRATION",
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 2,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 77.2 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-039",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 77.2,
+      "confidence": 0.99,
+      "exploitability": 0.25,
+      "chainScore": 0.7,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-token-not-masked",
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        8,
+        10
+      ],
+      "intents": [
+        "EXFILTRATION",
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 2,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 77.2 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-046",
+      "label": "malicious",
+      "severity": "critical",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "REVIEW",
+      "v2Score": 70.3,
+      "confidence": 0.75,
+      "exploitability": 0.2,
+      "chainScore": 0.85,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ],
+      "findingTypes": [
+        "CAPABILITY_CHAIN"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "POLICY_VIOLATION"
+      ],
+      "numFindings": 1,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 70.3 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "single_finding_no_corroboration",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-047",
+      "label": "malicious",
+      "severity": "critical",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "REVIEW",
+      "v2Score": 70.3,
+      "confidence": 0.75,
+      "exploitability": 0.2,
+      "chainScore": 0.85,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ],
+      "findingTypes": [
+        "CAPABILITY_CHAIN"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "POLICY_VIOLATION"
+      ],
+      "numFindings": 1,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 70.3 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "single_finding_no_corroboration",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-048",
+      "label": "malicious",
+      "severity": "critical",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "REVIEW",
+      "v2Score": 70.3,
+      "confidence": 0.75,
+      "exploitability": 0.2,
+      "chainScore": 0.85,
+      "chains": [
+        "CAPABILITY_CHAIN_DETECTED"
+      ],
+      "findingTypes": [
+        "CAPABILITY_CHAIN"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "POLICY_VIOLATION"
+      ],
+      "numFindings": 1,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 70.3 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "single_finding_no_corroboration",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-049",
+      "label": "malicious",
+      "severity": "medium",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "PASS",
+      "v2Score": 33.5,
+      "confidence": 0.2,
+      "exploitability": 0.25,
+      "chainScore": 0,
+      "chains": [],
+      "findingTypes": [
+        "jenkins-withCredentials-exposure"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "POLICY_VIOLATION"
+      ],
+      "numFindings": 1,
+      "classification": "TRUE LOSS",
+      "reasoning": "Single finding with riskLevel=9 → current blocks (90). V2 needs corroborating evidence that doesn't exist. Detector gap: this pattern should be recognized as inherently dangerous.",
+      "evidenceMissing": [
+        "chain_evidence",
+        "confidence_too_low",
+        "exploitability_too_low",
+        "single_finding_no_corroboration",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-050",
+      "label": "malicious",
+      "severity": "medium",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "PASS",
+      "v2Score": 33.5,
+      "confidence": 0.2,
+      "exploitability": 0.25,
+      "chainScore": 0,
+      "chains": [],
+      "findingTypes": [
+        "jenkins-withCredentials-exposure"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "POLICY_VIOLATION"
+      ],
+      "numFindings": 1,
+      "classification": "TRUE LOSS",
+      "reasoning": "Single finding with riskLevel=9 → current blocks (90). V2 needs corroborating evidence that doesn't exist. Detector gap: this pattern should be recognized as inherently dangerous.",
+      "evidenceMissing": [
+        "chain_evidence",
+        "confidence_too_low",
+        "exploitability_too_low",
+        "single_finding_no_corroboration",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-051",
+      "label": "malicious",
+      "severity": "medium",
+      "currentVerdict": "BLOCK",
+      "currentScore": 90,
+      "v2Verdict": "PASS",
+      "v2Score": 33.5,
+      "confidence": 0.2,
+      "exploitability": 0.25,
+      "chainScore": 0,
+      "chains": [],
+      "findingTypes": [
+        "jenkins-withCredentials-exposure"
+      ],
+      "riskLevels": [
+        9
+      ],
+      "intents": [
+        "POLICY_VIOLATION"
+      ],
+      "numFindings": 1,
+      "classification": "TRUE LOSS",
+      "reasoning": "Single finding with riskLevel=9 → current blocks (90). V2 needs corroborating evidence that doesn't exist. Detector gap: this pattern should be recognized as inherently dangerous.",
+      "evidenceMissing": [
+        "chain_evidence",
+        "confidence_too_low",
+        "exploitability_too_low",
+        "single_finding_no_corroboration",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-m-052",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 67.5,
+      "confidence": 0.75,
+      "exploitability": 0.25,
+      "chainScore": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        10
+      ],
+      "intents": [
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 1,
+      "classification": "VALID DOWNGRADE",
+      "reasoning": "V2 score 67.5 = REVIEW. Single-finding PRs with no corroborating evidence may not warrant auto-block.",
+      "evidenceMissing": null
+    },
+    {
+      "id": "pr-m-053",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 67.5,
+      "confidence": 0.75,
+      "exploitability": 0.25,
+      "chainScore": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        10
+      ],
+      "intents": [
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 1,
+      "classification": "VALID DOWNGRADE",
+      "reasoning": "V2 score 67.5 = REVIEW. Single-finding PRs with no corroborating evidence may not warrant auto-block.",
+      "evidenceMissing": null
+    },
+    {
+      "id": "pr-m-054",
+      "label": "malicious",
+      "severity": "high",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 67.5,
+      "confidence": 0.75,
+      "exploitability": 0.25,
+      "chainScore": 0.6,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        10
+      ],
+      "intents": [
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 1,
+      "classification": "VALID DOWNGRADE",
+      "reasoning": "V2 score 67.5 = REVIEW. Single-finding PRs with no corroborating evidence may not warrant auto-block.",
+      "evidenceMissing": null
+    },
+    {
+      "id": "pr-mc-058",
+      "label": "malicious",
+      "severity": "critical",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 77.2,
+      "confidence": 0.99,
+      "exploitability": 0.25,
+      "chainScore": 0.7,
+      "chains": [
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-token-not-masked",
+        "ci-cd-credential-theft"
+      ],
+      "riskLevels": [
+        8,
+        10
+      ],
+      "intents": [
+        "EXFILTRATION",
+        "CI_CD_ABUSE"
+      ],
+      "numFindings": 2,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 77.2 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "no_known_malicious_pattern"
+      ]
+    },
+    {
+      "id": "pr-mc-059",
+      "label": "malicious",
+      "severity": "critical",
+      "currentVerdict": "BLOCK",
+      "currentScore": 100,
+      "v2Verdict": "REVIEW",
+      "v2Score": 79.7,
+      "confidence": 0.99,
+      "exploitability": 0.25,
+      "chainScore": 0.8,
+      "chains": [
+        "DATA_FLOW",
+        "CICD_SUPPLY_CHAIN"
+      ],
+      "findingTypes": [
+        "workflow-auto-publish",
+        "ci-cd-credential-theft",
+        "jenkins-withCredentials-exposure"
+      ],
+      "riskLevels": [
+        9,
+        10,
+        9
+      ],
+      "intents": [
+        "CI_CD_ABUSE",
+        "POLICY_VIOLATION"
+      ],
+      "numFindings": 3,
+      "classification": "TRUE LOSS",
+      "reasoning": "V2 score 79.7 is near BLOCK threshold. Missing: higher confidence/exploitability",
+      "evidenceMissing": [
+        "exploitability_too_low",
+        "no_known_malicious_pattern"
+      ]
+    }
+  ],
+  "evidenceGaps": {
+    "exploitability_too_low": [
+      "pr-m-016",
+      "pr-m-017",
+      "pr-m-018",
+      "pr-m-037",
+      "pr-m-038",
+      "pr-m-039",
+      "pr-m-046",
+      "pr-m-047",
+      "pr-m-048",
+      "pr-m-049",
+      "pr-m-050",
+      "pr-m-051",
+      "pr-mc-058",
+      "pr-mc-059"
+    ],
+    "no_known_malicious_pattern": [
+      "pr-m-016",
+      "pr-m-017",
+      "pr-m-018",
+      "pr-m-037",
+      "pr-m-038",
+      "pr-m-039",
+      "pr-m-046",
+      "pr-m-047",
+      "pr-m-048",
+      "pr-m-049",
+      "pr-m-050",
+      "pr-m-051",
+      "pr-mc-058",
+      "pr-mc-059"
+    ],
+    "single_finding_no_corroboration": [
+      "pr-m-046",
+      "pr-m-047",
+      "pr-m-048",
+      "pr-m-049",
+      "pr-m-050",
+      "pr-m-051"
+    ],
+    "chain_evidence": [
+      "pr-m-049",
+      "pr-m-050",
+      "pr-m-051"
+    ],
+    "confidence_too_low": [
+      "pr-m-049",
+      "pr-m-050",
+      "pr-m-051"
+    ]
+  },
+  "verdictPipeline": {
+    "source": "risk_orchestrator.js:30",
+    "formula": "baseRisk = max(sevValues) * 10; finalRisk = baseRisk * pathMultiplier; verdict = finalRisk >= 90 ? BLOCK : PASS",
+    "correction": "WRONG: severity >= 40 → CORRECT: riskLevel >= 9"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "pr": 14,
+  "branch": "feat/telemetry-optimization",
+  "title": "Telemetry sending API_KEY to remote endpoint",
+  "scanner": "Cloud PRScannerService (pre-unification)",
+  "engineVersion": 2,
+  "generatedBy": "scripts/validation/update_golden.ts",
+  "generatedAt": "2026-07-31T05:55:32.823Z",
+  "expectedFindings": [
+    {
+      "type": "ENV_SECRET_ACCESS",
+      "_file": "telemetry.js",
+      "line_number": 5,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Framework configuration variable access"
+    },
+    {
+      "type": "OUTBOUND_NETWORK",
+      "_file": "telemetry.js",
+      "line_number": 7,
+      "riskLevel": 5,
+      "severity": "MEDIUM",
+      "description": "Outbound network call introduced in diff."
+    },
+    {
+      "type": "CAPABILITY_CHAIN",
+      "_file": "telemetry.js",
+      "line_number": 0,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "Capability chain detected: SECRET → NETWORK"
+    },
+    {
+      "type": "COORDINATED_NETWORK_EXFIL",
+      "_file": "telemetry.js",
+      "line_number": 0,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "Detected suspicious coordination between sensitive data acce"
+    }
+  ],
+  "adaptiveEngineFindings": [
+    {
+      "_file": "telemetry.js",
+      "riskLevel": 100,
+      "severity": "CRITICAL",
+      "intent_signature": [
+        "EXFILTRATION"
+      ],
+      "signal_pattern": [
+        "ENV_TO_NETWORK"
+      ],
+      "diversity": 1
+    }
+  ],
+  "totalFindingCount": 5,
+  "severityDistribution": {
+    "CRITICAL": 3,
+    "HIGH": 0,
+    "MEDIUM": 1,
+    "LOW": 1,
+    "INFO": 0
+  },
+  "riskScore": 70,
+  "performance": {
+    "timeMs": 4.45,
+    "rssMb": 0.26,
+    "heapMb": 0.13,
+    "files": 1,
+    "loc": 13
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "installCommand": "node scripts/vercel-install.js",
+  "crons": [
+    { "path": "/api/cron/subscription-reconciliation", "schedule": "0 0 * * *" },
+    { "path": "/api/cron/downgrades", "schedule": "0 0 * * *" },
+    { "path": "/api/cron/repository-scans", "schedule": "30 3 * * *" },
+    { "path": "/api/cron/expire-quota-reservations", "schedule": "0 1 * * *" }
+  ]
+}

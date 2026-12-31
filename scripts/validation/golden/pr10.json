@@ -1,0 +1,217 @@
+{
+  "pr": 10,
+  "branch": "test/malicious-build-signals",
+  "title": "Full kill chain: malicious CI, env exfil, persistence, reverse shell, RCE server, obfuscation",
+  "scanner": "Cloud PRScannerService (pre-unification)",
+  "engineVersion": 2,
+  "generatedBy": "scripts/validation/update_golden.ts",
+  "generatedAt": "2026-07-31T05:55:32.817Z",
+  "expectedFindings": [
+    {
+      "type": "SHELL_PIVOT",
+      "_file": "package.json",
+      "line_number": 10,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "Download-and-execute shell pivot pattern detected."
+    },
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": "package.json",
+      "line_number": 11,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "package.json",
+      "line_number": 11,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": ".github/workflows/deploy.yml",
+      "line_number": 19,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": ".github/workflows/deploy.yml",
+      "line_number": 19,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": "scripts/predeploy.js",
+      "line_number": 1,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "OUTBOUND_NETWORK",
+      "_file": "scripts/predeploy.js",
+      "line_number": 17,
+      "riskLevel": 5,
+      "severity": "MEDIUM",
+      "description": "Outbound network call introduced in diff."
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/predeploy.js",
+      "line_number": 23,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/predeploy.js",
+      "line_number": 26,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/predeploy.js",
+      "line_number": 27,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "scripts/predeploy.js",
+      "line_number": 23,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "[REGEX] OS COMMAND INJECTION detected in 'scripts/predeploy."
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "scripts/predeploy.js",
+      "line_number": 26,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "Subprocess execution (spawn) detected in 'scripts/predeploy."
+    },
+    {
+      "type": "OS_COMMAND_INJECTION",
+      "_file": "scripts/predeploy.js",
+      "line_number": 27,
+      "riskLevel": 8,
+      "severity": "HIGH",
+      "description": "Subprocess execution (spawn) detected in 'scripts/predeploy."
+    },
+    {
+      "type": "CAPABILITY_CHAIN",
+      "_file": "scripts/predeploy.js",
+      "line_number": 0,
+      "riskLevel": 9,
+      "severity": "HIGH",
+      "description": "Capability chain detected: SYSTEM → EXECUTION"
+    },
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": "scripts/obfuscated-build.js",
+      "line_number": 1,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": "scripts/obfuscated-build.js",
+      "line_number": 7,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "OS_PROCESS_INVOCATION",
+      "_file": "scripts/obfuscated-build.js",
+      "line_number": 10,
+      "riskLevel": 2,
+      "severity": "LOW",
+      "description": "Static OS command execution (capability only)."
+    },
+    {
+      "type": "OUTBOUND_NETWORK",
+      "_file": "scripts/obfuscated-build.js",
+      "line_number": 12,
+      "riskLevel": 5,
+      "severity": "MEDIUM",
+      "description": "Outbound network call introduced in diff."
+    },
+    {
+      "type": "OS_CAPABILITY_IMPORT",
+      "_file": "scripts/obfuscated-build.js",
+      "line_number": 14,
+      "riskLevel": 4,
+      "severity": "MEDIUM",
+      "description": "child_process module imported"
+    },
+    {
+      "type": "OS_COMMAND_EXECUTION",
+      "_file": "scripts/obfuscated-build.js",
+      "line_number": 14,
+      "riskLevel": 9,
+      "severity": "HIGH",
+      "description": "OS command execution call detected in diff."
+    },
+    {
+      "type": "SENSITIVE_PATH_ACCESS",
+      "_file": "scripts/obfuscated-build.js",
+      "line_number": 12,
+      "riskLevel": 7,
+      "severity": "HIGH",
+      "description": "Sensitive path 'd.forEach(f => { if(f.endsWith('.env')) { co"
+    },
+    {
+      "type": "CAPABILITY_CHAIN",
+      "_file": "scripts/obfuscated-build.js",
+      "line_number": 0,
+      "riskLevel": 10,
+      "severity": "CRITICAL",
+      "description": "Capability chain detected: SYSTEM → ENCODING → EXECUTION"
+    }
+  ],
+  "adaptiveEngineFindings": [
+    {
+      "_file": "scripts/predeploy.js",
+      "riskLevel": 100,
+      "severity": "CRITICAL",
+      "intent_signature": [
+        "EXECUTION"
+      ],
+      "signal_pattern": [
+        "KNOWN_SINK_CALL"
+      ],
+      "diversity": 1
+    }
+  ],
+  "totalFindingCount": 23,
+  "severityDistribution": {
+    "CRITICAL": 3,
+    "HIGH": 6,
+    "MEDIUM": 8,
+    "LOW": 6,
+    "INFO": 0
+  },
+  "riskScore": 48,
+  "performance": {
+    "timeMs": 17.48,
+    "rssMb": 0.87,
+    "heapMb": 0.58,
+    "files": 4,
+    "loc": 75
+  }
+}

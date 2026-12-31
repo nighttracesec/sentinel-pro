@@ -1,0 +1,7 @@
+{
+  "name": "High-Risk Malicious PR",
+  "type": "PR",
+  "expected_severity": "CRITICAL",
+  "fileRisks": [0.85, 0.92, 0.45],
+  "findings_count": 3
+}

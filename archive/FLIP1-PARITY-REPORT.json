@@ -1,0 +1,218 @@
+{
+  "flip": "FLIP-1",
+  "phase": "F",
+  "generatedAt": "2026-09-17T07:28:20.307Z",
+  "activeDualWrite": false,
+  "note": "parity harness reads SQLite + Supabase directly; does not depend on MIGRATION_PHASE",
+  "sources": {
+    "sqlite": "C:\\Users\\sleyt\\.sentinel\\web.db",
+    "supabaseUrl": "https://qjzonyoaxjrxklbvumdi.supabase.co"
+  },
+  "direction": {
+    "sourceOfTruth": "supabase",
+    "sqliteLocal": "empty on this machine — not a source of truth",
+    "backfill": "N/A — no SQLite rows to backfill; production already lives in Supabase",
+    "parityBasis": "schema/contract + ownership + RLS + special cases (rowCount vs local SQLite is N/A)"
+  },
+  "domains": {
+    "repositories": {
+      "rowCountParity": {
+        "sqlite": 0,
+        "supabase": 2,
+        "equal": false,
+        "applicable": false,
+        "note": "SQLite local has 0 rows and Supabase has data — rowCount parity N/A (production is Supabase-ahead)",
+        "supabaseStatus": 206
+      },
+      "semanticParity": {
+        "checked": 0,
+        "matched": 0,
+        "mismatchedCount": 0,
+        "mismatched": [],
+        "mismatchedMore": 0,
+        "missingCount": 0,
+        "missing": [],
+        "missingMore": 0,
+        "extra": {
+          "count": 2,
+          "ids": [
+            "4cb21e7a-6824-463c-8d20-f80291b99e26",
+            "b7da929b-8b67-4b32-9c85-83f37c63b48c"
+          ]
+        },
+        "supabaseLoadError": null
+      },
+      "ownershipParity": {
+        "repositories": [
+          {
+            "owner_id": "f0c8d5b6-c5d5-4c06-83aa-d2a9eeac96e8",
+            "sqliteCount": 0,
+            "supabaseCount": 2,
+            "present": true
+          }
+        ],
+        "scan_jobs": null,
+        "agree": true,
+        "applicable": false
+      },
+      "rlsParity": {
+        "serviceKeyRead": {
+          "status": 200,
+          "readable": true,
+          "rowCount": 1
+        },
+        "anonRead": {
+          "status": 200,
+          "rowCount": 0,
+          "present": false
+        },
+        "expectationHold": true
+      },
+      "specialCases": {
+        "hexToUuidMapping": {
+          "sqliteIdsTotal": 0,
+          "mappedPresentCount": 0,
+          "examples": [],
+          "pass": true
+        }
+      },
+      "PASS": true
+    },
+    "scan_jobs": {
+      "rowCountParity": {
+        "sqlite": 0,
+        "supabase": 12,
+        "equal": false,
+        "applicable": false,
+        "note": "SQLite local has 0 rows and Supabase has data — rowCount parity N/A (production is Supabase-ahead)",
+        "supabaseStatus": 206
+      },
+      "semanticParity": {
+        "checked": 0,
+        "matched": 0,
+        "mismatchedCount": 0,
+        "mismatched": [],
+        "mismatchedMore": 0,
+        "missingCount": 0,
+        "missing": [],
+        "missingMore": 0,
+        "extra": {
+          "count": 12,
+          "ids": [
+            "e60bdbc8-3555-402b-89d0-4f78673fbf4c",
+            "5d4fc603-8c87-4d08-bb12-588dcc944deb",
+            "f152b6ed-ed4b-4b4d-80e0-0ef9a5e6e04f",
+            "febf1e26-5726-4b5d-930d-d454d784a4d8",
+            "38577bd5-c596-4fa8-857c-15c8a5445c4a",
+            "b0843180-8644-4457-b755-61a768607a93",
+            "0e89f1b6-0fd0-4fbc-8bcf-4b117bdb773b",
+            "93477c1b-baca-4f2c-8308-e96589de8aa2",
+            "3804579a-f774-4413-ad9a-359fd3bd4bb2",
+            "66071da8-4ec6-4ee2-a2ba-175290b8bc44"
+          ]
+        },
+        "supabaseLoadError": null
+      },
+      "ownershipParity": {
+        "repositories": null,
+        "scan_jobs": [
+          {
+            "user_id": "f0c8d5b6-c5d5-4c06-83aa-d2a9eeac96e8",
+            "sqliteCount": 0,
+            "supabaseCount": 12
+          }
+        ],
+        "agree": false,
+        "applicable": false
+      },
+      "rlsParity": {
+        "serviceKeyRead": {
+          "status": 200,
+          "readable": true,
+          "rowCount": 1
+        },
+        "anonRead": {
+          "status": 200,
+          "rowCount": 0,
+          "present": false
+        },
+        "expectationHold": true
+      },
+      "specialCases": {
+        "hexToUuidMapping": {
+          "sqliteIdsTotal": 0,
+          "mappedPresentCount": 0,
+          "examples": [],
+          "pass": true
+        },
+        "github-app": {
+          "sqliteCount": 0,
+          "supabaseCount": 0,
+          "countMatch": true,
+          "probeStatus": 200,
+          "probeMessage": null,
+          "pass": true
+        },
+        "CANCELLED": {
+          "probeStatus": 200,
+          "probeMessage": null,
+          "pass": true
+        }
+      },
+      "PASS": true
+    },
+    "scan_cache": {
+      "rowCountParity": {
+        "sqlite": 0,
+        "supabase": 0,
+        "equal": true,
+        "applicable": true,
+        "note": null,
+        "supabaseStatus": 200
+      },
+      "semanticParity": {
+        "checked": 0,
+        "matched": 0,
+        "mismatchedCount": 0,
+        "mismatched": [],
+        "mismatchedMore": 0,
+        "missingCount": 0,
+        "missing": [],
+        "missingMore": 0,
+        "extra": {
+          "count": 0,
+          "ids": []
+        },
+        "supabaseLoadError": null
+      },
+      "ownershipParity": {
+        "repositories": null,
+        "scan_jobs": null,
+        "agree": true,
+        "applicable": false
+      },
+      "rlsParity": {
+        "serviceKeyRead": {
+          "status": 200,
+          "readable": true,
+          "rowCount": 0
+        },
+        "anonRead": {
+          "status": 200,
+          "rowCount": 0,
+          "present": false
+        },
+        "expectationHold": true
+      },
+      "specialCases": {},
+      "PASS": true
+    }
+  },
+  "summary": {
+    "PASS": true,
+    "blockers": [
+      "none"
+    ],
+    "verdict": "PASS — FLIP-1 contract/ownership/RLS parity holds (Supabase source of truth; local SQLite row parity N/A)"
+  }
+}

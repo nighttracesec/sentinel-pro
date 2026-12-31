@@ -1,0 +1,7 @@
+{
+  "name": "anchor-test",
+  "version": "1.0.0",
+  "dependencies": {
+    "axois": "^1.6.0"
+  }
+}

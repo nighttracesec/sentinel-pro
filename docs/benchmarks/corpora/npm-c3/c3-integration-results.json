@@ -1,0 +1,257 @@
+{
+  "results": {
+    "detected": 3,
+    "missed": 8,
+    "falsePositive": 0,
+    "total": 15
+  },
+  "details": [
+    {
+      "id": "CDC-001",
+      "name": "stream-of-end",
+      "groundTruth": "MALICIOUS",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 12,
+      "mechanism": "dependency-chain",
+      "resolvedFromNpm": 2,
+      "unresolved": 2,
+      "alertTypes": [
+        "DEPENDENCY_CLOSURE",
+        "DEPENDENCY_UNRESOLVABLE"
+      ]
+    },
+    {
+      "id": "CDC-002",
+      "name": "web3tool-eth-accounts",
+      "groundTruth": "MALICIOUS",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 10,
+      "mechanism": "dependency-chain",
+      "resolvedFromNpm": 3,
+      "unresolved": 1,
+      "alertTypes": [
+        "DEPENDENCY_CLOSURE",
+        "DEPENDENCY_UNRESOLVABLE"
+      ]
+    },
+    {
+      "id": "CDC-003",
+      "name": "web3tool-providers-http",
+      "groundTruth": "MALICIOUS",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 0,
+      "mechanism": "dependency-chain",
+      "resolvedFromNpm": 0,
+      "unresolved": 0,
+      "alertTypes": []
+    },
+    {
+      "id": "CDC-004",
+      "name": "synth-event-stream",
+      "groundTruth": "MALICIOUS",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 4,
+      "mechanism": "dependency-chain",
+      "resolvedFromNpm": 0,
+      "unresolved": 1,
+      "alertTypes": [
+        "DEPENDENCY_CLOSURE",
+        "DEPENDENCY_UNRESOLVABLE"
+      ]
+    },
+    {
+      "id": "CDC-005",
+      "name": "synth-axios-safe",
+      "groundTruth": "MALICIOUS",
+      "verdict": "BLOCK",
+      "detected": true,
+      "alerts": 9,
+      "mechanism": "dependency-chain",
+      "resolvedFromNpm": 0,
+      "unresolved": 1,
+      "alertTypes": [
+        "CAPABILITY_CHAIN",
+        "DEPENDENCY_CLOSURE",
+        "DEPENDENCY_UNRESOLVABLE",
+        "DEPENDENCY_CLOSURE_ELEVATED",
+        "SEMANTIC_NETWORK_CAPABILITY"
+      ]
+    },
+    {
+      "id": "CDC-006",
+      "name": "synth-config-loader",
+      "groundTruth": "MALICIOUS",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 4,
+      "mechanism": "dependency-chain",
+      "resolvedFromNpm": 0,
+      "unresolved": 1,
+      "alertTypes": [
+        "DEPENDENCY_CLOSURE",
+        "DEPENDENCY_UNRESOLVABLE"
+      ]
+    },
+    {
+      "id": "CDC-007",
+      "name": "synth-clean-express",
+      "groundTruth": "BENIGN",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 8,
+      "mechanism": "dependency-chain",
+      "resolvedFromNpm": 0,
+      "unresolved": 2,
+      "alertTypes": [
+        "DEPENDENCY_CLOSURE",
+        "DEPENDENCY_UNRESOLVABLE"
+      ]
+    },
+    {
+      "id": "CDC-008",
+      "name": "synth-clean-react",
+      "groundTruth": "BENIGN",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 4,
+      "mechanism": "dependency-chain",
+      "resolvedFromNpm": 0,
+      "unresolved": 1,
+      "alertTypes": [
+        "DEPENDENCY_CLOSURE",
+        "DEPENDENCY_UNRESOLVABLE"
+      ]
+    },
+    {
+      "id": "LCS-001",
+      "name": "synth-postinstall-exfil",
+      "groundTruth": "MALICIOUS",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 3,
+      "mechanism": "lifecycle-script",
+      "resolvedFromNpm": 0,
+      "unresolved": 0,
+      "alertTypes": [
+        "LIFECYCLE_EXECUTION",
+        "building-block-network-import",
+        "SEMANTIC_NETWORK_CAPABILITY"
+      ]
+    },
+    {
+      "id": "LCS-002",
+      "name": "synth-preinstall-crypto",
+      "groundTruth": "MALICIOUS",
+      "verdict": "BLOCK",
+      "detected": true,
+      "alerts": 3,
+      "mechanism": "lifecycle-script",
+      "resolvedFromNpm": 0,
+      "unresolved": 0,
+      "alertTypes": [
+        "LIFECYCLE_EXECUTION",
+        "generic-shell-execution",
+        "MALICIOUS_LIFECYCLE_SCRIPT"
+      ]
+    },
+    {
+      "id": "LCS-003",
+      "name": "synth-clean-postinstall",
+      "groundTruth": "BENIGN",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 1,
+      "mechanism": "lifecycle-script",
+      "resolvedFromNpm": 0,
+      "unresolved": 0,
+      "alertTypes": [
+        "LIFECYCLE_EXECUTION"
+      ]
+    },
+    {
+      "id": "DC-001",
+      "name": "synth-internal-sdk",
+      "groundTruth": "MALICIOUS",
+      "verdict": "BLOCK",
+      "detected": true,
+      "alerts": 6,
+      "mechanism": "dependency-confusion",
+      "resolvedFromNpm": 0,
+      "unresolved": 0,
+      "alertTypes": [
+        "LIFECYCLE_EXECUTION",
+        "DEPENDENCY_CHAIN",
+        "building-block-network-import",
+        "SEMANTIC_NETWORK_CAPABILITY"
+      ]
+    },
+    {
+      "id": "DC-002",
+      "name": "synth-company-util",
+      "groundTruth": "MALICIOUS",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 4,
+      "mechanism": "dependency-confusion",
+      "resolvedFromNpm": 0,
+      "unresolved": 0,
+      "alertTypes": [
+        "LIFECYCLE_EXECUTION",
+        "CAPABILITY_CHAIN",
+        "building-block-network-import",
+        "SEMANTIC_NETWORK_CAPABILITY"
+      ]
+    },
+    {
+      "id": "NA-001",
+      "name": "synth-phantom-gyp",
+      "groundTruth": "MALICIOUS",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 3,
+      "mechanism": "native-addon",
+      "resolvedFromNpm": 0,
+      "unresolved": 0,
+      "alertTypes": [
+        "CAPABILITY_CHAIN",
+        "building-block-network-import",
+        "SEMANTIC_NETWORK_CAPABILITY"
+      ]
+    },
+    {
+      "id": "NA-002",
+      "name": "synth-clean-native",
+      "groundTruth": "BENIGN",
+      "verdict": "PASS",
+      "detected": false,
+      "alerts": 0,
+      "mechanism": "native-addon",
+      "resolvedFromNpm": 0,
+      "unresolved": 0,
+      "alertTypes": []
+    }
+  ],
+  "byMechanism": {
+    "dependency-chain": {
+      "detected": 1,
+      "total": 8
+    },
+    "lifecycle-script": {
+      "detected": 1,
+      "total": 3
+    },
+    "dependency-confusion": {
+      "detected": 1,
+      "total": 2
+    },
+    "native-addon": {
+      "detected": 0,
+      "total": 2
+    }
+  },
+  "timestamp": "2026-08-20T19:48:15.758Z"
+}

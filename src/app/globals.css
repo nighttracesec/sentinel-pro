@@ -1,0 +1,465 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-foreground: #111111;
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f5f5f5;
+  --color-gray-200: #e5e5e5;
+  --color-gray-300: #d4d4d4;
+  --color-gray-400: #a3a3a3;
+  --color-gray-500: #737373;
+  --color-gray-600: #525252;
+  --color-gray-700: #404040;
+  --color-gray-800: #262626;
+  --color-gray-900: #171717;
+  
+  --color-danger: #ef4444;
+  --color-safe: #10b981;
+  --color-info: #3b82f6;
+  --color-warning: #eab308;
+}
+
+@layer base {
+  :root {
+    --background: var(--color-background);
+    --foreground: var(--color-foreground);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #0a0a0a;
+      --foreground: #ededed;
+    }
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+/* --- SENTINEL ELITE ANIMATIONS --- */
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+.scanline-effect {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: rgba(255, 0, 0, 0.1);
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.2);
+  z-index: 9999;
+  pointer-events: none;
+  animation: scanline 8s linear infinite;
+}
+
+@keyframes digital-glitch {
+  0% { transform: translate(0); }
+  10% { transform: translate(-2px, 1px); }
+  20% { transform: translate(2px, -1px); }
+  30% { transform: translate(-1px, 2px); }
+  40% { transform: translate(1px, -2px); }
+  50% { transform: translate(0); }
+}
+
+.glitch-text:hover {
+  animation: digital-glitch 0.2s ease infinite;
+  text-shadow: 1px 0 red, -1px 0 blue;
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.5s ease-out forwards;
+}
+
+@keyframes flicker {
+  0% { opacity: 0.97; }
+  5% { opacity: 0.95; }
+  10% { opacity: 0.9; }
+  15% { opacity: 0.95; }
+  20% { opacity: 0.98; }
+  100% { opacity: 1; }
+}
+
+.animate-flicker {
+  animation: flicker 0.1s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer-bg {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.03), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.forensic-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@keyframes flowRight {
+  0% { transform: translateX(0); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+
+/* --- POKEMON CARD COLLECTIBLE STYLES --- */
+@keyframes pokemon-holo-sweep {
+  0% { background-position: -200% -200%; }
+  50% { background-position: 200% 200%; }
+  100% { background-position: -200% -200%; }
+}
+
+.pokemon-card-glow {
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #0d111a;
+  position: relative;
+}
+
+.pokemon-card-glow:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+.pokemon-holo-overlay {
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.03) 30%,
+    rgba(255, 255, 255, 0.15) 50%,
+    rgba(255, 255, 255, 0.03) 70%,
+    transparent 100%
+  );
+  background-size: 200% 200%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.pokemon-card-glow:hover .pokemon-holo-overlay {
+  opacity: 1;
+  animation: pokemon-holo-sweep 4s linear infinite;
+}
+
+.pokemon-gold-foil {
+  background: linear-gradient(135deg, #f59e0b 0%, #b45309 40%, #fef3c7 70%, #78350f 100%);
+}
+
+.pokemon-emerald-foil {
+  background: linear-gradient(135deg, #a3e635 0%, #15803d 40%, #d9f99d 70%, #166534 100%);
+}
+
+.pokemon-critical-foil {
+  background: linear-gradient(135deg, #ef4444 0%, #991b1b 40%, #fecaca 70%, #7f1d1d 100%);
+}
+
+.pokemon-warning-foil {
+  background: linear-gradient(135deg, #f97316 0%, #9a3412 40%, #ffedd5 70%, #7c2d12 100%);
+}
+
+/* REALISTIC METALLIC CARD FRAMES */
+.pokemon-card-frame-green {
+  background: linear-gradient(145deg, #d9f99d 0%, #84cc16 20%, #4d7c0f 50%, #365314 80%, #a3e635 100%);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.8), inset 0 1px 2px rgba(255,255,255,0.6), inset 0 -2px 4px rgba(0,0,0,0.4);
+}
+
+.pokemon-card-frame-gold {
+  background: linear-gradient(145deg, #fef08a 0%, #eab308 20%, #854d0e 50%, #451a03 80%, #fde047 100%);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.8), inset 0 1px 2px rgba(255,255,255,0.6), inset 0 -2px 4px rgba(0,0,0,0.4);
+}
+
+.pokemon-card-frame-red {
+  background: linear-gradient(145deg, #fca5a5 0%, #ef4444 20%, #991b1b 50%, #450a0a 80%, #f87171 100%);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.8), inset 0 1px 2px rgba(255,255,255,0.6), inset 0 -2px 4px rgba(0,0,0,0.4);
+}
+
+/* REALISTIC GOLD METALLIC REPO CARD FRAME (polished bullion, not flat yellow) */
+.pokemon-card-frame-royal-gold {
+  background:
+    linear-gradient(145deg,
+      #fff8d6 0%,
+      #f5e08a 10%,
+      #ddb94f 22%,
+      #c9a227 35%,
+      #a8791c 52%,
+      #7c5c12 72%,
+      #8a6a1c 84%,
+      #e6cf7e 94%,
+      #f9efb8 100%);
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.85),
+    0 0 22px rgba(212,175,55,0.28),
+    inset 0 1px 2px rgba(255,255,255,0.75),
+    inset 0 -2px 5px rgba(0,0,0,0.35);
+  animation: repo-gold-glow 3.4s ease-in-out infinite;
+}
+
+@keyframes repo-gold-glow {
+  0%, 100% {
+    box-shadow:
+      0 10px 30px rgba(0,0,0,0.85),
+      0 0 18px rgba(212,175,55,0.25),
+      inset 0 1px 2px rgba(255,255,255,0.75),
+      inset 0 -2px 5px rgba(0,0,0,0.35);
+  }
+  50% {
+    box-shadow:
+      0 12px 36px rgba(0,0,0,0.9),
+      0 0 40px rgba(212,175,55,0.55),
+      0 0 70px rgba(212,175,55,0.2),
+      inset 0 1px 2px rgba(255,255,255,0.8),
+      inset 0 -2px 5px rgba(0,0,0,0.35);
+  }
+}
+
+@keyframes repo-gold-shine-sweep {
+  0% { transform: translateX(-160%) rotate(20deg); opacity: 0; }
+  8% { opacity: 0.9; }
+  32% { transform: translateX(160%) rotate(20deg); opacity: 0; }
+  100% { transform: translateX(160%) rotate(20deg); opacity: 0; }
+}
+
+/* Gold shine sweep across the card face on hover/active */
+.repo-card-gold-shimmer::before {
+  content: '';
+  position: absolute;
+  top: -60%;
+  left: -60%;
+  width: 220%;
+  height: 220%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 246, 190, 0.10) 38%,
+    rgba(255, 252, 225, 0.55) 50%,
+    rgba(255, 246, 190, 0.10) 62%,
+    transparent 100%
+  );
+  transform: translateX(-160%) rotate(20deg);
+  pointer-events: none;
+  z-index: 30;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.repo-card-gold-shimmer:hover::before,
+.repo-card-gold-shimmer:active::before {
+  opacity: 1;
+  animation: repo-gold-shine-sweep 1.8s ease-in-out infinite;
+}
+
+/* Darker molten-gold art screen variant of the PR card window */
+.repo-gold-art-screen {
+  background: radial-gradient(circle at center, #3a2e08 0%, #1a1404 60%, #0a0801 100%);
+  background-image: repeating-linear-gradient(0deg, rgba(0,0,0,0.4) 0px, rgba(0,0,0,0.4) 1px, transparent 1px, transparent 3px);
+  border-color: rgba(212,175,55,0.55);
+}
+
+.pokemon-art-screen {
+  background: radial-gradient(circle at center, #0f1c13 0%, #050a07 100%);
+  background-image: repeating-linear-gradient(0deg, rgba(0,0,0,0.4) 0px, rgba(0,0,0,0.4) 1px, transparent 1px, transparent 3px);
+}
+
+.pokemon-foil-panel {
+  background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.05) 50%, rgba(255,255,255,0.25) 100%);
+  backdrop-filter: blur(8px);
+}
+
+.pokemon-btn-metallic {
+  background: linear-gradient(180deg, rgba(255,255,255,0.3) 0%, rgba(0,0,0,0.2) 100%);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,0.6), 0 3px 6px rgba(0,0,0,0.4);
+}
+
+/* DYNAMIC HOLO SHEEN & SCANNING ANIMATIONS */
+@keyframes holo-shine-sweep {
+  0% { transform: translateX(-150%) rotate(25deg); }
+  100% { transform: translateX(150%) rotate(25deg); }
+}
+
+.holo-card-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.holo-card-sheen::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.05) 40%,
+    rgba(255, 255, 255, 0.45) 50%,
+    rgba(255, 255, 255, 0.05) 60%,
+    transparent 100%
+  );
+  transform: translateX(-150%) rotate(25deg);
+  pointer-events: none;
+  z-index: 30;
+  transition: opacity 0.3s ease;
+  opacity: 0;
+}
+
+.holo-card-sheen:hover::before {
+  opacity: 1;
+  animation: holo-shine-sweep 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes vertical-scan-laser {
+  0% { top: 0%; opacity: 0.8; }
+  50% { top: 95%; opacity: 1; }
+  100% { top: 0%; opacity: 0.8; }
+}
+
+.animate-scan-laser {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #22d3ee;
+  box-shadow: 0 0 15px #06b6d4, 0 0 30px #22d3ee;
+  z-index: 25;
+  animation: vertical-scan-laser 1.5s ease-in-out infinite;
+}
+
+@keyframes detonate-burst-gold {
+  0% { box-shadow: 0 0 0px rgba(234, 179, 8, 0); transform: scale(1); }
+  50% { box-shadow: 0 0 45px rgba(234, 179, 8, 0.9), 0 0 90px rgba(234, 179, 8, 0.5); transform: scale(1.04); }
+  100% { box-shadow: 0 0 15px rgba(234, 179, 8, 0.3); transform: scale(1); }
+}
+
+.animate-detonate-clean {
+  animation: detonate-burst-gold 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes detonate-burst-red {
+  0% { box-shadow: 0 0 0px rgba(239, 68, 68, 0); transform: scale(1); }
+  25% { box-shadow: 0 0 50px rgba(239, 68, 68, 0.9), 0 0 100px rgba(239, 68, 68, 0.6); transform: scale(1.05) rotate(1deg); }
+  50% { transform: scale(1.03) rotate(-1deg); }
+  75% { transform: scale(1.05) rotate(1deg); }
+  100% { box-shadow: 0 0 20px rgba(239, 68, 68, 0.4); transform: scale(1); }
+}
+
+.animate-detonate-threat {
+  animation: detonate-burst-red 0.9s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Super Mario Galaxy "Power Star" Cosmic Scan Animation */
+@keyframes star-power-rainbow {
+  0% {
+    filter: hue-rotate(0deg) drop-shadow(0 0 16px rgba(250, 204, 21, 0.85));
+    border-color: #facc15;
+  }
+  20% {
+    filter: hue-rotate(72deg) drop-shadow(0 0 20px rgba(59, 130, 246, 0.9));
+    border-color: #38bdf8;
+  }
+  40% {
+    filter: hue-rotate(144deg) drop-shadow(0 0 22px rgba(168, 85, 247, 0.95));
+    border-color: #c084fc;
+  }
+  60% {
+    filter: hue-rotate(216deg) drop-shadow(0 0 24px rgba(236, 72, 153, 0.9));
+    border-color: #f472b6;
+  }
+  80% {
+    filter: hue-rotate(288deg) drop-shadow(0 0 20px rgba(34, 197, 94, 0.85));
+    border-color: #4ade80;
+  }
+  100% {
+    filter: hue-rotate(360deg) drop-shadow(0 0 16px rgba(250, 204, 21, 0.85));
+    border-color: #facc15;
+  }
+}
+
+@keyframes cosmic-star-sweep {
+  0% {
+    transform: translateX(-150%) translateY(-150%) rotate(35deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.9;
+  }
+  70% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(150%) translateY(150%) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+@keyframes star-particle-twinkle {
+  0%, 100% { transform: scale(0.6) rotate(0deg); opacity: 0.3; }
+  50% { transform: scale(1.25) rotate(180deg); opacity: 1; filter: drop-shadow(0 0 8px #ffffff); }
+}
+
+.animate-star-power-cosmic {
+  animation: star-power-rainbow 2.4s linear infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.animate-star-power-cosmic::before {
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: -100%;
+  width: 300%;
+  height: 300%;
+  background: linear-gradient(
+    135deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.1) 25%,
+    rgba(254, 240, 138, 0.45) 45%,
+    rgba(192, 132, 252, 0.5) 50%,
+    rgba(56, 189, 248, 0.45) 55%,
+    rgba(255, 255, 255, 0.1) 75%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 25;
+  animation: cosmic-star-sweep 1.6s ease-in-out infinite;
+}
+
+.cosmic-star-particle {
+  animation: star-particle-twinkle 1.2s ease-in-out infinite;
+}
+
+
+
+

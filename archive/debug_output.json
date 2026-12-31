@@ -1,0 +1,14 @@
+[
+  {
+    "type": "COMMAND_INJECTION_USER_CONTROLLED",
+    "severity": "CRITICAL",
+    "riskLevel": 10,
+    "message": "User-controlled input passed to os.system in 'test.py' — command injection risk",
+    "evidence": "os.system(cmd + \" > /dev/null 2>&1\")",
+    "line_number": 2,
+    "impact": "Remote code execution via shell command injection",
+    "remediation": "Use subprocess with argument list instead of shell=True and validate all user input",
+    "source_engine": "AST",
+    "context": "PRODUCTION"
+  }
+]
